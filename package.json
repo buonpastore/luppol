@@ -8,8 +8,14 @@
   },
   "devDependencies": {
     "@types/node": "^22.20.7",
+    "@types/qrcode": "^1.5.6",
     "tsx": "^4.23.15",
     "typescript": "5.6",
     "vitest": "^2.1.9"
+  },
+  "dependencies": {
+    "@fontsource/source-sans-3": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.1",
+    "qrcode": "^1.5.4"
   }
 }
