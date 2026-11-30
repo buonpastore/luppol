@@ -6,8 +6,8 @@
   "scripts": {
     "test": "vitest run",
     "book": "tsx book/build.ts && tsx book/cover.ts",
-    "app:dev": "vite --config app/vite.config.ts",
-    "app:build": "vite build --config app/vite.config.ts && node scripts/postbuild.mjs",
+    "app:dev": "tsx scripts/favicon.ts && vite --config app/vite.config.ts",
+    "app:build": "tsx scripts/favicon.ts && vite build --config app/vite.config.ts && node scripts/postbuild.mjs",
     "app:preview": "vite preview --config app/vite.config.ts --port 4173 --strictPort"
   },
   "devDependencies": {

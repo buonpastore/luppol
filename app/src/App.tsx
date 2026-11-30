@@ -4,12 +4,13 @@ import { Calcolatori } from "./pages/Calcolatori";
 import { Stili, Stile } from "./pages/Stili";
 import { Tavola } from "./pages/Tavola";
 import { Libro } from "./pages/Libro";
+import { Hop } from "./components/Hop";
 
 export function App() {
   return (
     <>
       <header className="top">
-        <NavLink to="/diario" className="brand">LUPPOL</NavLink>
+        <NavLink to="/diario" className="brand"><Hop size={26} ink="#f3ecd9" gap="#1d3527" />LUPPOL</NavLink>
         <nav>
           <NavLink to="/calcolatori">Calcolatori</NavLink>
           <NavLink to="/stili">Stili</NavLink>

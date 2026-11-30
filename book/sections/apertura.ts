@@ -1,6 +1,6 @@
 import QRCode from "qrcode";
 import { BRAND, QR_URL, SUBTITLE, TITLE, page } from "../layout";
-import { hopSvg } from "../hop";
+import { hopSvg } from "../../shared/hop";
 
 export async function apertura(): Promise<string[]> {
   const svg = await QRCode.toString(QR_URL, { type: "svg", margin: 0, errorCorrectionLevel: "M", color: { dark: "#000000", light: "#ffffff" } });

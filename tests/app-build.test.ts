@@ -17,4 +17,9 @@ describe("build dell'app", () => {
   it("mantiene il dominio luppol.it su GitHub Pages", () => {
     expect(readFileSync("dist/CNAME", "utf8").trim()).toBe("luppol.it");
   });
+
+  it("usa il luppolo del libro come icona del sito", () => {
+    expect(readFileSync("dist/favicon.svg", "utf8")).toContain('aria-label="Cono di luppolo"');
+    expect(readFileSync("dist/index.html", "utf8")).toMatch(/rel="icon"[^>]*favicon\.svg/);
+  });
 });

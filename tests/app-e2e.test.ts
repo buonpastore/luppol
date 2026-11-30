@@ -53,4 +53,11 @@ describe("app luppol.it", () => {
     await p.goto(`${URL}/libro`);
     await expect(p.locator("main").textContent()).resolves.toContain("schede di degustazione");
   });
+
+  it("mostra il luppolo del libro nell'intestazione e nella pagina di benvenuto", async () => {
+    const p = await browser.newPage();
+    await p.goto(`${URL}/diario`);
+    await expect(p.locator("header").getByRole("img", { name: "Cono di luppolo" }).count()).resolves.toBe(1);
+    await expect(p.locator("main").getByRole("img", { name: "Cono di luppolo" }).count()).resolves.toBe(1);
+  });
 });

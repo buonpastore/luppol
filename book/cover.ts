@@ -6,7 +6,7 @@ import { chromium } from "playwright";
 import { BLEED, coverSizeIn, spineTextAllowed, spineWidthIn, TRIM } from "./kdp";
 import { BRAND, QR_URL, SUBTITLE, TITLE, printCss } from "./layout";
 import { allPages } from "./sections";
-import { hopSvg } from "./hop";
+import { hopSvg } from "../shared/hop";
 
 const INK = "#1d3527";
 const CREAM = "#f3ecd9";
