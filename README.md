@@ -57,17 +57,20 @@ Il build **si ferma** se un testo esce dalla pagina e ti dice quale pagina. In q
 
 ## Le cose da fare per te, in ordine
 
-### Prima di tutto
-- [ ] **Registrare il dominio `luppol.it`** (Aruba, Register.it, OVH…: circa 10–15 € l'anno).
-- [ ] **Controllare il marchio "Luppol"** nelle banche dati gratuite: [UIBM](https://www.uibm.gov.it) per l'Italia, [EUIPO eSearch](https://euipo.europa.eu/eSearch/) per l'UE. Se il nome è già registrato nel settore birra o editoria, scegline un altro prima di stampare.
-
-### Mettere online l'app
+### Fase 1: provare tutto gratis su GitHub (senza dominio)
 - [ ] Unire il ramo `diario-di-cotta` in `main`: il workflow pubblica l'app a ogni modifica di `main`.
 - [ ] Su GitHub: **Settings → Pages → Source: GitHub Actions**.
+- [ ] Aspettare che finisca il workflow (scheda **Actions**, pallino verde), poi aprire **https://buonpastore.github.io/luppol/diario**: è l'app di prova, uguale a quella definitiva.
+- [ ] Il QR del libro punta già a luppol.it, quindi durante la prova **non funziona ancora**: è normale.
+
+### Fase 2: quando sei soddisfatto, prima di pubblicare il libro
+- [ ] **Controllare il marchio "Luppol"**. Il modo più semplice è [TMview](https://www.tmdn.org/tmview/), che cerca in un colpo solo nei registri italiano, europeo e di molti altri paesi. In alternativa c'è la [banca dati UIBM](https://www.uibm.gov.it/bancadati/) (sezione Marchi). Se il nome è già registrato nel settore birra o editoria, scegline un altro: va cambiato in un solo punto (`book/layout.ts`).
+- [ ] **Registrare il dominio `luppol.it`** (Aruba, Register.it, OVH…: circa 10–15 € l'anno). Va fatto **prima di caricare il libro su Amazon**, perché il QR stampato punta lì.
 - [ ] Su GitHub: **Settings → Pages → Custom domain: `luppol.it`**.
 - [ ] Dal pannello del registrar, impostare i DNS:
   - quattro record **A** per `luppol.it`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
   - record **CNAME** per `www`: `buonpastore.github.io`
+- [ ] Su GitHub: **Settings → Secrets and variables → Actions → Variables → New variable**, nome `LUPPOL_BASE`, valore `/`. Poi in **Actions** rilanciare l'ultimo workflow (**Re-run all jobs**).
 - [ ] Quando GitHub lo permette (può volerci fino a un giorno), spuntare **Enforce HTTPS**.
 - [ ] Aprire **https://luppol.it/diario** dal telefono e inquadrare il QR del PDF per controllare che si apra.
 
