@@ -6,31 +6,11 @@ import { chromium } from "playwright";
 import { BLEED, coverSizeIn, spineTextAllowed, spineWidthIn, TRIM } from "./kdp";
 import { BRAND, QR_URL, SUBTITLE, TITLE, printCss } from "./layout";
 import { allPages } from "./sections";
+import { hopSvg } from "./hop";
 
 const INK = "#1d3527";
 const CREAM = "#f3ecd9";
-const HOP = "#9cbf6e";
-
-/** Cono di luppolo disegnato a scaglie sovrapposte (vettoriale, nessuna immagine esterna). */
-export function hopSvg(size = 3): string {
-  const rows = [3, 4, 4, 5, 5, 5, 4, 4, 3, 2, 1];
-  const scales: string[] = [];
-  rows.forEach((n, r) => {
-    const y = 40 + r * 22;
-    const w = 26;
-    const start = 100 - ((n - 1) * w) / 2;
-    for (let i = 0; i < n; i++) {
-      const x = start + i * w + (r % 2 ? 0 : 0);
-      scales.push(`<path d="M ${x - 15} ${y} Q ${x} ${y - 14} ${x + 15} ${y} Q ${x + 13} ${y + 22} ${x} ${y + 30} Q ${x - 13} ${y + 22} ${x - 15} ${y} Z" fill="${HOP}" stroke="${INK}" stroke-width="2.2"/>`);
-    }
-  });
-  return `<svg viewBox="0 0 200 300" width="${size}in" height="${size * 1.5}in" xmlns="http://www.w3.org/2000/svg">
-    <path d="M 100 38 C 100 20 104 10 112 2" fill="none" stroke="${CREAM}" stroke-width="4" stroke-linecap="round"/>
-    <path d="M 108 12 C 140 -6 178 6 186 30 C 156 40 124 34 108 12 Z" fill="${CREAM}" opacity="0.9"/>
-    <path d="M 110 12 C 140 18 162 24 182 30" fill="none" stroke="${INK}" stroke-width="1.6"/>
-    ${scales.reverse().join("")}
-  </svg>`;
-}
+const HOP = "#9cbf6e"; // verde luppolo per i dettagli
 
 export async function coverHtml(pages: number): Promise<string> {
   const { w, h } = coverSizeIn(pages);
@@ -75,7 +55,7 @@ export async function coverHtml(pages: number): Promise<string> {
       <div class="brand">${BRAND.toUpperCase()}</div>
       <h1>${TITLE}</h1>
       <div class="sub">${SUBTITLE}</div>
-      <div class="hop">${hopSvg(3.1)}</div>
+      <div class="hop">${hopSvg(3.2, CREAM, INK)}</div>
       <div class="bullets">40 SCHEDE · PRONTUARIO · 47 STILI · 10 RICETTE</div>
     </div>
   </div>`;

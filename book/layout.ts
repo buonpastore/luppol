@@ -89,6 +89,6 @@ table.blank td { height: 0.24in; }
 .stats b { display: block; font-size: 6.5pt; letter-spacing: 0.06em; text-transform: uppercase; color: #555; }
 .scale { letter-spacing: 1pt; font-size: 9pt; white-space: nowrap; }
 .center { text-align: center; }
-.title-page { justify-content: center; align-items: center; text-align: center; }
+.title-page .body { justify-content: center; align-items: center; text-align: center; }
 `;
 }

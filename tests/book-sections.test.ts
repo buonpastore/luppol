@@ -63,3 +63,9 @@ describe("pagine affiancate", () => {
     expect((first + 1) % 2).toBe(0);
   });
 });
+
+describe("frontespizio", () => {
+  it("ha il luppolo stilizzato", async () => {
+    expect((await apertura())[0]).toContain('aria-label="Cono di luppolo"');
+  });
+});

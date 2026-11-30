@@ -25,4 +25,8 @@ describe("copertina", () => {
     expect(html).toContain("luppol.it/diario");
     expect(html).toMatch(/<svg/);
   });
+
+  it("usa il luppolo stilizzato in copertina", async () => {
+    expect(await coverHtml(146)).toContain('aria-label="Cono di luppolo"');
+  });
 });
