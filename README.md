@@ -1,6 +1,6 @@
 # Luppol: Diario di cotta + app luppol.it
 
-Il libro *Diario di cotta. Il quaderno dell'homebrewer* (Amazon KDP, cartaceo 7×10, bianco e nero, schede di cotta e di degustazione)
+Il libro *Diario di cotta. Il quaderno dell'homebrewer* (Amazon KDP, cartaceo 7×10, bianco e nero, 108 pagine)
 e l'app gratuita che lo accompagna (luppol.it) nascono dagli **stessi dati**.
 Si corregge un valore in un punto solo e cambiano entrambi.
 
@@ -83,14 +83,14 @@ Il build **si ferma** se un testo esce dalla pagina e ti dice quale pagina. In q
 
 ### Pubblicare su Amazon KDP (kdp.amazon.com)
 - [ ] Nuovo **libro cartaceo**. Titolo `Diario di cotta`, sottotitolo `Il quaderno dell'homebrewer`, autore/editore `Luppol`, lingua italiano.
-- [ ] **Parole chiave** (7): `birra fatta in casa`, `homebrewing`, `all grain`, `quaderno ricette birra`, `degustazione birra`, `regalo birraio`, `birra artigianale`.
-- [ ] Facoltativo: nel sottotitolo KDP puoi scrivere *Il quaderno dell'homebrewer — schede di cotta e di degustazione*, che aiuta nelle ricerche (in copertina resta il sottotitolo breve).
+- [ ] **Parole chiave** (7): `birra fatta in casa`, `homebrewing`, `all grain`, `quaderno ricette birra`, `diario homebrewing`, `regalo birraio`, `birra artigianale`.
+- [ ] Facoltativo: nel sottotitolo KDP puoi scrivere *Il quaderno dell'homebrewer: 30 schede di cotta, prontuario e ricette*, che aiuta nelle ricerche (in copertina resta il sottotitolo breve).
 - [ ] **Categorie** (KDP ne propone una lista: scegli le più vicine), per esempio *Cooking / Beverages / Beer* e una categoria hobby/fai da te.
 - [ ] **ISBN** gratuito di KDP.
 - [ ] Stampa: **bianco e nero, carta bianca, 7 × 10 in (17,78 × 25,4 cm), senza abbondanza**; copertina **opaca**.
 - [ ] Caricare `out/interno.pdf` come manoscritto e `out/copertina.pdf` come copertina, poi controllare l'anteprima di KDP.
 - [ ] Alla domanda sui contenuti generati con AI rispondere **sì**: testi e ricette sono stati scritti con l'aiuto dell'AI.
-- [ ] **Prezzo**: proposta 12,99 €, da confermare con il calcolatore dei compensi di KDP.
+- [ ] **Prezzo: 9,99 €.** Con 108 pagine (sotto le 110) la stampa costa la sola quota fissa di 2,48 €: a te restano circa 3,28 € a copia su Amazon.it. Il libro deve restare **sotto le 110 pagine**: il test `tests/book-sections.test.ts` lo controlla.
 - [ ] Ordinare una **copia di prova** prima di rendere il libro pubblico.
 - [ ] Dopo la pubblicazione, mettere il link Amazon in `app/src/pages/Libro.tsx` (`AMAZON_URL`).
 

@@ -2,9 +2,8 @@ import { describe, expect, it } from "vitest";
 import { apertura } from "../book/sections/apertura";
 import { prontuario } from "../book/sections/prontuario";
 import { stili } from "../book/sections/stili";
-import { tavola } from "../book/sections/tavola";
 import { schede } from "../book/sections/schede";
-import { ricette } from "../book/sections/ricette";
+import { ricette, BOOK_RECIPES } from "../book/sections/ricette";
 import { chiusura } from "../book/sections/chiusura";
 import { allPages } from "../book/sections";
 import { quotes, recipes, styles } from "../shared/data";
@@ -12,19 +11,25 @@ import { quotes, recipes, styles } from "../shared/data";
 describe("sezioni del libro", () => {
   it("hanno il numero di pagine previsto", async () => {
     expect((await apertura()).length).toBe(7);
-    expect(prontuario().length).toBe(12);
-    expect(stili().length).toBe(24);
-    expect(tavola().length).toBe(7);
-    expect(schede().length).toBe(80);
-    expect(ricette().length).toBe(11);
-    expect(chiusura().length).toBe(6);
+    expect(prontuario().length).toBe(11);
+    expect(stili().length).toBe(13);
+    expect(schede().length).toBe(60);
+    expect(ricette().length).toBe(7);
+    expect(chiusura().length).toBe(3);
   });
 
-  it("il totale è pari e tra 170 e 200 pagine", async () => {
+  it("il totale è pari e non supera 110 pagine (stampa a costo fisso su KDP)", async () => {
     const pages = await allPages();
     expect(pages.length % 2).toBe(0);
-    expect(pages.length).toBeGreaterThanOrEqual(170);
-    expect(pages.length).toBeLessThanOrEqual(200);
+    expect(pages.length).toBeLessThanOrEqual(110);
+    expect(pages.length).toBeGreaterThanOrEqual(100);
+  });
+
+  it("non contiene più le schede di degustazione né la sezione Birra a tavola", async () => {
+    const all = (await allPages()).join("");
+    expect(all).not.toContain("Degustazione n°");
+    expect(all).not.toMatch(/schede di degustazione/i);
+    expect(all).not.toContain("Le regole dell'abbinamento");
   });
 
   it("ogni pagina è una sola .page", async () => {
@@ -43,11 +48,12 @@ describe("sezioni del libro", () => {
     right.forEach((p, i) => expect(p).toContain(quotes[i].text.replace(/&/g, "&amp;").replace(/</g, "&lt;")));
   });
 
-  it("tutti gli stili e tutte le ricette compaiono", () => {
+  it("tutti gli stili e le sei ricette scelte compaiono", () => {
     const s = stili().join("");
     for (const st of styles) expect(s).toContain(st.name);
     const r = ricette().join("");
-    for (const rc of recipes) expect(r).toContain(rc.name);
+    expect(r.match(/Ricetta Luppol n° \d+/g)?.length).toBe(6);
+    for (const rc of recipes.filter((x) => BOOK_RECIPES.includes(x.id))) expect(r).toContain(rc.name);
   });
 
   it("le pagine sono numerate in fondo", async () => {

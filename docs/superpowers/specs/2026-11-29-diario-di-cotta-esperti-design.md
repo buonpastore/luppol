@@ -140,3 +140,11 @@ Amazon e delle parole chiave, struttura interna del codice.
 - Le stesse scale sostituiscono la tabella 1–5 nel riquadro "Assaggio" delle schede di cotta.
 - Le schede di degustazione sono citate in copertina (fronte e retro), in "Come usare questo diario", nell'indice, nell'app (pagina del libro) e nelle parole chiave KDP.
 - Il libro passa a **166 pagine**.
+
+## Revisione del 30/11/2026: prezzo 9,99 € e 110 pagine (decisa da Stefano)
+
+- Prezzo **9,99 €** per tutti i libri della serie. Per restare nella stampa a costo fisso di KDP (formato grande: 2,48 € fino a 110 pagine), il Diario di cotta deve avere **al massimo 110 pagine**.
+- Le **schede di degustazione** escono da questo libro e diventano un libro a sé (*Quaderno di degustazione*, in preparazione). Le scale di assaggio restano nel riquadro Assaggio delle schede di cotta. Esce anche **Birra a tavola**, che passa al quaderno di degustazione e resta nell'app.
+- **30 schede di cotta**, **guida agli stili compatta** (pagina introduttiva + 4 stili per pagina; storia e abbinamenti nell'app), **6 ricette** su 10 (le altre restano nei dati), **glossario in una pagina**, indice delle cotte in una pagina.
+- Risultato: **108 pagine**, stampa 2,48 €, compenso circa 3,28 € a copia su Amazon.it.
+- Serie prevista: Diario di cotta, Quaderno di degustazione (formato tascabile 6×9, ≤110 pagine), Diario per principianti.

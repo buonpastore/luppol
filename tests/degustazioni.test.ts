@@ -1,11 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { degustazioni } from "../book/sections/degustazioni";
 import { schede } from "../book/sections/schede";
-import { apertura } from "../book/sections/apertura";
-import { allPages } from "../book/sections";
-import { coverHtml } from "../book/cover";
 import { TASTING_SCALES, AROMAS } from "../shared/tasting";
 
+// Le schede restano nel codice per il futuro Quaderno di degustazione.
 describe("schede di degustazione", () => {
   it("sono 40, due per pagina", () => {
     const pages = degustazioni();
@@ -21,20 +19,5 @@ describe("schede di degustazione", () => {
   it("le stesse scale sono nel riquadro Assaggio delle schede di cotta", () => {
     const right = schede()[1];
     for (const s of TASTING_SCALES) for (const w of s.anchors) expect(right).toContain(w);
-  });
-  it("stanno dopo le schede di cotta", async () => {
-    const pages = await allPages();
-    const cotte = pages.findIndex((p) => p.includes('id="schede"'));
-    const deg = pages.findIndex((p) => p.includes('id="degustazioni"'));
-    expect(deg).toBeGreaterThan(cotte + 79);
-    expect(deg).toBeLessThan(cotte + 84);
-  });
-  it("sono citate in apertura, nell'indice e in copertina", async () => {
-    const ap = (await apertura()).join("");
-    expect(ap).toContain("schede di degustazione");
-    expect(ap).toContain("{{TOC:degustazioni}}");
-    const cover = await coverHtml(166);
-    expect(cover).toContain("40 schede di degustazione");
-    expect(cover).toContain("40 DEGUSTAZIONI");
   });
 });

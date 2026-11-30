@@ -4,7 +4,7 @@ import { allPages, SECTIONS } from "../book/sections";
 describe("pagine di apertura delle sezioni", () => {
   it("ogni sezione dell'indice ha la sua pagina di apertura, sempre su pagina destra (dispari)", async () => {
     const pages = await allPages();
-    expect(SECTIONS.map((s) => s.key)).toEqual(["prontuario", "stili", "tavola", "schede", "degustazioni", "ricette", "chiusura"]);
+    expect(SECTIONS.map((s) => s.key)).toEqual(["prontuario", "stili", "schede", "ricette", "chiusura"]);
     for (const s of SECTIONS) {
       const at = pages.findIndex((p) => p.includes(`data-section="${s.key}"`));
       expect(at, s.key).toBeGreaterThan(0);

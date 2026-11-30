@@ -27,9 +27,12 @@ function recipePage(r: Recipe, i: number) {
     <div class="kicker" style="margin-top:0.1in">Le mie note su questa ricetta</div>${lines(8)}`);
 }
 
+/** Le sei ricette del libro (le altre restano nei dati e nell'app). */
+export const BOOK_RECIPES = ["biondina-del-centenario", "pale-di-casa", "saison-della-cascina", "bianca-di-baviera", "porter-del-porto", "ipa-del-cinquantenario"];
+
 export function ricette(): string[] {
-  const intro = page(`<a id="ricette"></a><div class="kicker">Dieci ricette Luppol</div><h2>Prima di iniziare</h2>
-    <p>Queste dieci ricette partono da alcune delle ricette casalinghe più preparate e apprezzate dalle community di homebrewer, riviste e riformulate da Luppol: malti, luppoli e procedimenti sono stati cambiati e ricalcolati.</p>
+  const intro = page(`<a id="ricette"></a><div class="kicker">Sei ricette Luppol</div><h2>Prima di iniziare</h2>
+    <p>Queste sei ricette partono da alcune delle ricette casalinghe più preparate e apprezzate dalle community di homebrewer, riviste e riformulate da Luppol: malti, luppoli e procedimenti sono stati cambiati e ricalcolati.</p>
     <h3>Su quale impianto</h3>
     <p>Tutte le ricette sono per <b>20 litri in fermentatore</b> con un'<b>efficienza del 72%</b>. Se il tuo impianto rende di più o di meno, correggi i malti in proporzione: per esempio, con il 65% moltiplica tutti i kg per 72 ÷ 65 = 1,11.</p>
     <h3>I luppoli</h3>
@@ -38,5 +41,5 @@ export function ricette(): string[] {
     <p>Densità, amaro e colore sono calcolati con le formule del prontuario (amaro con il metodo Tinseth, colore con il metodo Morey). Le tue misure saranno un po' diverse: segnale nella scheda e la prossima volta saprai come correggere.</p>
     <h3>Da ricetta a scheda</h3>
     <p>Prima di iniziare, copia la ricetta su una scheda di cotta: ti servirà per annotare quello che cambia davvero.</p>`);
-  return [intro, ...recipes.map(recipePage)];
+  return [intro, ...recipes.filter((r) => BOOK_RECIPES.includes(r.id)).map(recipePage)];
 }

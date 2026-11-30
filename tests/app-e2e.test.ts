@@ -48,10 +48,12 @@ describe("app luppol.it", () => {
     await expect(p.getByRole("heading", { level: 1 }).textContent()).resolves.toContain("Kölsch");
   });
 
-  it("la pagina del libro cita le schede di degustazione", async () => {
+  it("la pagina del libro descrive il diario e annuncia il quaderno di degustazione", async () => {
     const p = await browser.newPage();
     await p.goto(`${URL}/libro`);
-    await expect(p.locator("main").textContent()).resolves.toContain("schede di degustazione");
+    const text = await p.locator("main").textContent();
+    expect(text).toContain("30 schede di cotta");
+    expect(text).toContain("Quaderno di degustazione");
   });
 
   it("mostra il luppolo del libro nell'intestazione e nella pagina di benvenuto", async () => {

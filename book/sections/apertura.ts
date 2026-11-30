@@ -32,10 +32,10 @@ export async function apertura(): Promise<string[]> {
     page(`<h2>Come usare questo diario <span class="muted" style="font-size:10pt">(segue)</span></h2>
       <h3>5. L'assaggio</h3>
       <p>Quando la birra è pronta, assaggiala con calma e compila il riquadro <b>Assaggio</b> in fondo alla pagina destra. Ogni voce ha una linea con tre parole di riferimento: fai una crocetta nel punto che descrive meglio la tua birra. Non esistono risposte giuste: una stout "Pieno" e una pils "Leggero" sono entrambe riuscite. Confronta le crocette con la guida agli stili per capire se sei dove volevi essere. Poi dai un voto, decidi se la rifaresti e scrivi cosa cambieresti: è la riga più importante di tutta la scheda, quella da rileggere prima della prossima cotta.</p>
-      <h3>6. Le schede di degustazione</h3>
-      <p>Dopo le schede di cotta ci sono 40 schede di degustazione, due per pagina. Usale per riassaggiare le tue birre dopo qualche settimana (molte cambiano, e spesso migliorano) e per tutte le birre che bevi in giro: al pub, in birrificio, a casa di amici. Usano le stesse voci del riquadro di assaggio, così puoi confrontare una tua birra con quella di un birrificio che ammiri e capire cosa la rende diversa.</p>
+      <h3>6. Riassaggia nel tempo</h3>
+      <p>Molte birre cambiano nelle settimane dopo l'imbottigliamento, e spesso migliorano: le scure e le forti per mesi, le luppolate invece perdono profumo in fretta. Riassaggia la stessa cotta dopo un mese e dopo tre, e aggiungi le impressioni nelle righe di «Cosa cambierei la prossima volta» o nelle note: capirai qual è il momento migliore per bere ogni stile che fai. Per le birre che assaggi in giro Luppol sta preparando un <i>Quaderno di degustazione</i>: le novità le trovi su luppol.it.</p>
       <h3>7. Il resto del diario</h3>
-      <p>Il <b>prontuario</b> raccoglie formule e tabelle da consultare durante la cotta. La <b>guida agli stili</b> ti aiuta a progettare una ricetta e a valutare il risultato. <b>Birra a tavola</b> suggerisce cosa servire con ogni stile. Le <b>dieci ricette Luppol</b> sono un punto di partenza collaudato. In fondo trovi l'<b>indice delle cotte</b>: aggiornalo ogni volta che apri una scheda, così ritrovi una birra in pochi secondi anche tra anni.</p>
+      <p>Il <b>prontuario</b> raccoglie formule e tabelle da consultare durante la cotta. La <b>guida agli stili</b> ti aiuta a progettare una ricetta e a valutare il risultato. Le <b>sei ricette Luppol</b> sono un punto di partenza collaudato. Gli abbinamenti con il cibo e la guida completa agli stili sono nell'app. In fondo trovi l'<b>indice delle cotte</b>: aggiornalo ogni volta che apri una scheda, così ritrovi una birra in pochi secondi anche tra anni.</p>
       <h3>Qualche abitudine che fa la differenza</h3>
       <p><b>Matita e penna.</b> A matita le previsioni, a penna i fatti. <b>Una variabile alla volta.</b> Quando rifai una ricetta cambia una cosa sola e scrivila: solo così saprai cosa ha funzionato. <b>Numera le cotte</b> e scrivi il numero anche sui tappi o sulle etichette: la bottiglia ritrovata in cantina dopo sei mesi ti porterà subito alla sua scheda. <b>Rileggi le vecchie schede</b> prima di ogni cotta: sono il miglior insegnante che hai. <b>Non lasciare righe vuote per pigrizia:</b> anche «non misurato» è un'informazione, perché ti ricorda cosa controllare la volta dopo.</p>`, { full: true }),
 
@@ -52,8 +52,7 @@ export async function apertura(): Promise<string[]> {
       <table><tbody>
       ${[
         ["Prima della cotta: la lista di controllo", "lista"], ["Il prontuario", "prontuario"], ["Guida agli stili", "stili"],
-        ["Birra a tavola", "tavola"], ["Le schede di cotta", "schede"], ["Le schede di degustazione", "degustazioni"], ["Dieci ricette Luppol", "ricette"],
-        ["Indice delle cotte", "indice-cotte"], ["I miei consigli", "consigli"], ["Note", "note"],
+        ["Le schede di cotta", "schede"], ["Sei ricette Luppol", "ricette"], ["Indice delle cotte", "indice-cotte"], ["I miei consigli", "consigli"],
       ].map(([t, k]) => `<tr><td>${t}</td><td class="n">{{TOC:${k}}}</td></tr>`).join("")}
       </tbody></table>`),
 

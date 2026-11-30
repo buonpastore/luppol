@@ -1,9 +1,7 @@
 import { apertura } from "./apertura";
 import { prontuario } from "./prontuario";
 import { stili } from "./stili";
-import { tavola } from "./tavola";
 import { schede } from "./schede";
-import { degustazioni } from "./degustazioni";
 import { ricette } from "./ricette";
 import { chiusura } from "./chiusura";
 import { lines, page } from "../layout";
@@ -16,17 +14,13 @@ export const SECTIONS: Section[] = [
   { key: "prontuario", title: "Il prontuario", pages: prontuario,
     text: "Formule, tabelle e valori di riferimento da tenere a portata di mano durante la cotta: priming, correzione della densità, conversioni, acqua e pH, temperature del mash, lieviti, malti, i difetti più comuni e un glossario." },
   { key: "stili", title: "Guida agli stili", pages: stili,
-    text: "47 stili in ordine alfabetico, con gli intervalli di densità, grado alcolico, amaro, colore e carbonazione, e una descrizione di aspetto, aroma e gusto. Sotto ogni stile c'è spazio per le tue note e gli assaggi." },
-  { key: "tavola", title: "Birra a tavola", pages: tavola,
-    text: "Le regole per abbinare birra e cibo e, per ogni famiglia di stili, antipasti, primi, secondi e dolci con il motivo dell'abbinamento." },
+    text: "47 stili in ordine alfabetico, con gli intervalli di densità, grado alcolico, amaro, colore e carbonazione, e una descrizione di aspetto, aroma e gusto. Gli abbinamenti con il cibo per ogni stile sono nell'app." },
   { key: "schede", title: "Le schede di cotta", pages: schede,
-    text: "40 cotte, ognuna su due pagine affiancate: a sinistra la ricetta e la giornata di cotta, a destra la fermentazione, l'imbottigliamento e l'assaggio." },
-  { key: "degustazioni", title: "Le schede di degustazione", pages: degustazioni,
-    text: "40 schede, due per pagina, per le tue birre e per quelle che assaggi in giro: voto, aspetto, schiuma, aroma, gusto, amaro, corpo, bollicine, finale e abbinamenti." },
-  { key: "ricette", title: "Dieci ricette Luppol", pages: ricette,
-    text: "Dieci ricette su 20 litri, riformulate partendo da alcune delle ricette casalinghe più preparate e apprezzate: pronte da brassare o da usare come base per le tue." },
+    text: "30 cotte, ognuna su due pagine affiancate: a sinistra la ricetta e la giornata di cotta, a destra la fermentazione, l'imbottigliamento e l'assaggio." },
+  { key: "ricette", title: "Sei ricette Luppol", pages: ricette,
+    text: "Sei ricette su 20 litri, riformulate partendo da alcune delle ricette casalinghe più preparate e apprezzate: pronte da brassare o da usare come base per le tue." },
   { key: "chiusura", title: "In fondo al diario", pages: chiusura,
-    text: "L'indice delle tue cotte, per ritrovarle a colpo d'occhio, i consigli di chi fa birra da anni e le pagine per le note." },
+    text: "L'indice delle tue cotte, per ritrovarle a colpo d'occhio, e i consigli di chi fa birra da anni." },
 ];
 
 function divider(s: Section, n: number) {

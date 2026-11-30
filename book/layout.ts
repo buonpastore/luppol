@@ -90,6 +90,8 @@ table.blank td { height: 0.24in; }
 .box { border: 0.8pt solid #111; padding: 6pt 8pt; margin: 0 0 0.1in; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.15in; }
 .half { flex: 1; min-height: 0; overflow: hidden; }
+.quarter { flex: 1; min-height: 0; overflow: hidden; }
+.quarter + .quarter { border-top: 0.6pt solid #bbb; padding-top: 0.08in; margin-top: 0.06in; }
 .half + .half { border-top: 0.6pt solid #bbb; padding-top: 0.12in; margin-top: 0.08in; }
 .stats { display: flex; gap: 0; margin: 3pt 0 6pt; border: 0.6pt solid #888; }
 .stats div { flex: 1; padding: 2pt 4pt; border-right: 0.6pt solid #888; font-size: 8pt; }

@@ -246,12 +246,14 @@ const GLOSSARIO: [string, string][] = [
   ["Whirlpool", "Vortice del mosto a fine bollitura: raccoglie i residui al centro. Qui si aggiungono i luppoli d'aroma a 70–80 °C."],
 ];
 
+/** Le voci del glossario che entrano nel libro (una pagina); le altre restano per l'app. */
+const GLOSSARIO_LIBRO = ["ABV", "All-grain", "Alfa acidi (α)", "Attenuazione", "BIAB", "Cold crash", "Diacetile", "Dry hop", "EBC", "Efficienza",
+  "Esteri", "FG", "Gorgogliatore", "IBU", "Krausen", "Mash", "OG", "Plato (°P)", "Priming", "Punti", "Sparge", "Starter", "Trebbie", "Whirlpool"];
+
 function glossario(): string[] {
-  const GLOSSARIO_ORD = [...GLOSSARIO].sort((a, b) => a[0].localeCompare(b[0], "it"));
-  const half = Math.ceil(GLOSSARIO.length / 2) - 1;
-  const block = (items: [string, string][]) =>
-    `<table style="font-size:9.5pt"><tbody>${items.map(([t, d]) => `<tr><th style="width:1.35in">${t}</th><td>${d}</td></tr>`).join("")}</tbody></table>`;
-  return [page(`<h2>Glossario</h2>${block(GLOSSARIO_ORD.slice(0, half))}`, { full: true }), page(`<h2>Glossario <span class="muted" style="font-size:10pt">(segue)</span></h2>${block(GLOSSARIO_ORD.slice(half))}`, { full: true })];
+  const items = GLOSSARIO.filter(([t]) => GLOSSARIO_LIBRO.includes(t)).sort((a, b) => a[0].localeCompare(b[0], "it"));
+  if (items.length !== GLOSSARIO_LIBRO.length) throw new Error("Voce del glossario mancante");
+  return [page(`<h2>Glossario</h2><table style="font-size:9.5pt"><tbody>${items.map(([t, d]) => `<tr><th style="width:1.35in">${t}</th><td>${d}</td></tr>`).join("")}</tbody></table>`, { full: true })];
 }
 
 export function prontuario(): string[] {

@@ -22,7 +22,7 @@ export async function renderPdf(pages: string[], outFile: string): Promise<strin
     const over = await tab.evaluate(() => {
       const bad: string[] = [];
       document.querySelectorAll(".page").forEach((p, i) => {
-        p.querySelectorAll<HTMLElement>(".body, .half").forEach((el) => {
+        p.querySelectorAll<HTMLElement>(".body, .half, .quarter").forEach((el) => {
           if (el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1)
             bad.push(`pagina ${i + 1} (${el.className}: ${el.scrollHeight - el.clientHeight}px in più)`);
         });

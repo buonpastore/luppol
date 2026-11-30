@@ -29,4 +29,10 @@ describe("copertina", () => {
   it("usa il luppolo stilizzato in copertina", async () => {
     expect(await coverHtml(146)).toContain('aria-label="Cono di luppolo"');
   });
+
+  it("descrive il nuovo contenuto senza le degustazioni", async () => {
+    const html = await coverHtml(108);
+    expect(html).not.toMatch(/degustazion/i);
+    expect(html).toContain("30 schede di cotta");
+  });
 });

@@ -2,7 +2,7 @@ import { quotes } from "../../shared/data";
 import { blankTable, esc, field, lines, page, row, stars } from "../layout";
 import { aromaRow, tastingScales } from "./degustazioni";
 
-export const SCHEDE = 40;
+export const SCHEDE = 30;
 
 function left(n: number) {
   return page(`${n === 1 ? '<a id="schede"></a>' : ""}<div class="kicker">Cotta n° ${n} · ricetta e giornata di cotta</div>

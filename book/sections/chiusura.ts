@@ -1,4 +1,4 @@
-import { blankTable, lines, page } from "../layout";
+import { page } from "../layout";
 import { SCHEDE } from "./schede";
 
 export function chiusura(): string[] {
@@ -7,8 +7,7 @@ export function chiusura(): string[] {
       <table><thead><tr><th style="width:0.4in">N°</th><th>Nome</th><th style="width:1.1in">Stile</th><th style="width:0.8in">Data</th><th style="width:0.55in">Voto</th></tr></thead>
       <tbody>${Array.from({ length: to - from + 1 }, (_, i) => `<tr><td>${from + i}</td><td></td><td></td><td></td><td></td></tr>`).join("")}</tbody></table>`);
   return [
-    idx(1, SCHEDE / 2, true),
-    idx(SCHEDE / 2 + 1, SCHEDE, false),
+    idx(1, SCHEDE, true),
     page(`<a id="consigli"></a><h2>I miei consigli</h2>
       <p>Dopo tante cotte, alcune riuscite e altre da dimenticare, queste sono le cose che vorrei aver saputo subito. Nessuna è un segreto: sono abitudini. Ma sono le abitudini, più delle ricette, a fare la differenza tra una birra buona per caso e una birra buona sempre.</p>
       <h3>1. La sanificazione viene prima di tutto</h3>
@@ -29,12 +28,10 @@ export function chiusura(): string[] {
       <h3>8. Conosci il tuo impianto</h3>
       <p>Ogni impianto ha la sua efficienza, le sue perdite e le sue manie. Dopo cinque o sei cotte annotate avrai i tuoi numeri: usali per adattare qualsiasi ricetta, invece di sperare che i valori degli altri vadano bene anche per te.</p>
       <h3>9. Assaggia con metodo</h3>
-      <p>Assaggia la tua birra come se l'avesse fatta qualcun altro: bicchiere pulito, temperatura giusta, scheda di degustazione davanti. E falla assaggiare ad altri, possibilmente senza dire che è tua: i complimenti degli amici fanno piacere, ma le critiche sincere fanno crescere.</p>
+      <p>Assaggia la tua birra come se l'avesse fatta qualcun altro: bicchiere pulito, temperatura giusta, la scheda di cotta aperta sul riquadro Assaggio. E falla assaggiare ad altri, possibilmente senza dire che è tua: i complimenti degli amici fanno piacere, ma le critiche sincere fanno crescere.</p>
       <h3>10. Divertiti, e condividi</h3>
       <p>La birra fatta in casa è un hobby: se diventa un'ansia hai sbagliato qualcosa. Fai cotte con gli amici, scambia bottiglie, iscriviti a un concorso per avere un giudizio esperto, entra in un'associazione o in un gruppo di homebrewer della tua zona. Si impara moltissimo, e la birra condivisa è sempre più buona.</p>
       <h3>11. I numeri servono, ma non sono la birra</h3>
       <p>Misura tutto quello che puoi e scrivilo, ma ricorda che l'ultima parola spetta al bicchiere. Una birra fuori dagli intervalli dello stile può essere buonissima, e una perfetta sulla carta può non piacerti affatto. Il diario serve proprio a questo: a capire cosa piace a te.</p>`, { full: true }),
-    page(`<a id="note"></a><h2>Note</h2>${lines(30)}`),
-    page(`<h2>Note</h2>${lines(30)}`),
   ];
 }

@@ -12,7 +12,7 @@ export function Diario() {
         <Link className="card" to="/calcolatori"><b>Calcolatori</b><span>Priming, grado alcolico, correzione della densità, efficienza e conversioni.</span></Link>
         <Link className="card" to="/stili"><b>Guida agli stili</b><span>47 stili con densità, alcol, amaro, colore e carbonazione.</span></Link>
         <Link className="card" to="/tavola"><b>Birra a tavola</b><span>Gli abbinamenti per famiglia di stile, portata per portata.</span></Link>
-        <Link className="card" to="/libro"><b>Il libro</b><span>40 schede di cotta, 40 schede di degustazione, prontuario e 10 ricette Luppol.</span></Link>
+        <Link className="card" to="/libro"><b>Il libro</b><span>30 schede di cotta, prontuario, guida agli stili e 6 ricette Luppol.</span></Link>
       </div>
     </section>
   );
