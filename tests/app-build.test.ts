@@ -14,4 +14,7 @@ describe("build dell'app", () => {
   it("ha una pagina 404 che carica comunque l'app", () => {
     expect(readFileSync("dist/404.html", "utf8")).toContain('id="root"');
   });
+  it("mantiene il dominio luppol.it su GitHub Pages", () => {
+    expect(readFileSync("dist/CNAME", "utf8").trim()).toBe("luppol.it");
+  });
 });

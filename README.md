@@ -1,0 +1,98 @@
+# Luppol: Diario di cotta + app luppol.it
+
+Il libro *Diario di cotta. Il quaderno dell'homebrewer* (Amazon KDP, cartaceo 7×10, bianco e nero)
+e l'app gratuita che lo accompagna (luppol.it) nascono dagli **stessi dati**.
+Si corregge un valore in un punto solo e cambiano entrambi.
+
+## Cosa c'è dentro
+
+| Cartella | Contenuto |
+|---|---|
+| `data/` | Stili, abbinamenti, frasi e ricette in JSON: la fonte di tutto |
+| `shared/` | Formule di birrificazione e calcolo delle ricette (con test) |
+| `book/` | Generatore del libro: pagine, PDF dell'interno e copertina |
+| `app/` | App web React + Vite |
+| `docs/` | Progetto, piano di lavoro, fonti delle ricette |
+| `scripts/` | Estrazione dati da BrewPastore, anteprime, postbuild dell'app |
+
+## Comandi
+
+Una volta sola, dopo aver scaricato il progetto:
+
+```bash
+npm install
+```
+
+Su un computer nuovo, per i comandi che usano il browser (libro e test), installa anche Chromium:
+
+```bash
+npx playwright install chromium
+```
+
+Tutti i test:
+
+```bash
+npm test
+```
+
+Il libro: crea `out/interno.pdf` e `out/copertina.pdf`:
+
+```bash
+npm run book
+```
+
+L'app sul tuo computer, su http://localhost:5173:
+
+```bash
+npm run app:dev
+```
+
+Per guardare alcune pagine del libro come immagini (esempio: pagine 1, 50 e 51):
+
+```bash
+node scripts/anteprime.mjs out/interno.html out/anteprime 1 50 51
+```
+
+Il build **si ferma** se un testo esce dalla pagina e ti dice quale pagina. In quel caso accorcia il testo nel file JSON o nella sezione.
+
+## Le cose da fare per te, in ordine
+
+### Prima di tutto
+- [ ] **Registrare il dominio `luppol.it`** (Aruba, Register.it, OVH…: circa 10–15 € l'anno).
+- [ ] **Controllare il marchio "Luppol"** nelle banche dati gratuite: [UIBM](https://www.uibm.gov.it) per l'Italia, [EUIPO eSearch](https://euipo.europa.eu/eSearch/) per l'UE. Se il nome è già registrato nel settore birra o editoria, scegline un altro prima di stampare.
+
+### Mettere online l'app
+- [ ] Unire il ramo `diario-di-cotta` in `main`: il workflow pubblica l'app a ogni modifica di `main`.
+- [ ] Su GitHub: **Settings → Pages → Source: GitHub Actions**.
+- [ ] Su GitHub: **Settings → Pages → Custom domain: `luppol.it`**.
+- [ ] Dal pannello del registrar, impostare i DNS:
+  - quattro record **A** per `luppol.it`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - record **CNAME** per `www`: `buonpastore.github.io`
+- [ ] Quando GitHub lo permette (può volerci fino a un giorno), spuntare **Enforce HTTPS**.
+- [ ] Aprire **https://luppol.it/diario** dal telefono e inquadrare il QR del PDF per controllare che si apra.
+
+### Rivedere i contenuti
+- [ ] **Le 10 ricette** (`data/recipes.json`, fonti in `docs/research/ricette-fonti.md`): dosi, temperature, lieviti. Meglio brassarne 2–3 prima dell'uscita.
+- [ ] **Il prontuario** (`book/sections/prontuario.ts`): formule, tabelle, pH, sali.
+- [ ] **Scrivere "I miei consigli"** (`book/sections/chiusura.ts`, cerca `TESTO DI STEFANO`) e togliere la scritta BOZZA.
+- [ ] Sfogliare tutto `out/interno.pdf`.
+
+### Pubblicare su Amazon KDP (kdp.amazon.com)
+- [ ] Nuovo **libro cartaceo**. Titolo `Diario di cotta`, sottotitolo `Il quaderno dell'homebrewer`, autore/editore `Luppol`, lingua italiano.
+- [ ] **Parole chiave** (7): `birra fatta in casa`, `homebrewing`, `all grain`, `diario birra`, `quaderno ricette birra`, `regalo birraio`, `birra artigianale`.
+- [ ] **Categorie** (KDP ne propone una lista: scegli le più vicine), per esempio *Cooking / Beverages / Beer* e una categoria hobby/fai da te.
+- [ ] **ISBN** gratuito di KDP.
+- [ ] Stampa: **bianco e nero, carta bianca, 7 × 10 in (17,78 × 25,4 cm), senza abbondanza**; copertina **opaca**.
+- [ ] Caricare `out/interno.pdf` come manoscritto e `out/copertina.pdf` come copertina, poi controllare l'anteprima di KDP.
+- [ ] Alla domanda sui contenuti generati con AI rispondere **sì**: testi e ricette sono stati scritti con l'aiuto dell'AI.
+- [ ] **Prezzo**: proposta 12,99 €, da confermare con il calcolatore dei compensi di KDP.
+- [ ] Ordinare una **copia di prova** prima di rendere il libro pubblico.
+- [ ] Dopo la pubblicazione, mettere il link Amazon in `app/src/pages/Libro.tsx` (`AMAZON_URL`).
+
+## Aggiornare i dati da BrewPastore
+
+I dati di stili, abbinamenti e frasi sono stati copiati una volta da BrewPastore, che **non viene modificato**. Per ricopiarli:
+
+```bash
+npx tsx scripts/extract-brewpastore.ts ../percorso/di/brewpastore
+```
