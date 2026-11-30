@@ -24,8 +24,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # I test che aprono un browser (PDF, copertina, app nel browser) si lanciano in locale.
-      - run: npx vitest run --exclude tests/book-pdf.test.ts --exclude tests/cover.test.ts --exclude tests/app-e2e.test.ts
+      # Browser per i test che aprono pagine (PDF del libro, copertina, app)
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
       # Finché non c'è il dominio l'app vive su buonpastore.github.io/luppol/.
       # Con luppol.it attivo: Settings → Secrets and variables → Actions → Variables → LUPPOL_BASE = /
       - run: npm run app:build
