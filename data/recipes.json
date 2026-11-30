@@ -1,0 +1,705 @@
+[
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "biondina-del-centenario",
+    "name": "Biondina del Centenario",
+    "styleId": "golden-ale",
+    "grains": [
+      {
+        "name": "Pale Ale",
+        "kg": 3.3,
+        "pkl": 300,
+        "ebc": 6
+      },
+      {
+        "name": "Vienna",
+        "kg": 0.4,
+        "pkl": 295,
+        "ebc": 8
+      },
+      {
+        "name": "Carapils",
+        "kg": 0.25,
+        "pkl": 270,
+        "ebc": 4
+      },
+      {
+        "name": "Frumento maltato",
+        "kg": 0.2,
+        "pkl": 315,
+        "ebc": 4
+      }
+    ],
+    "hops": [
+      {
+        "name": "Centennial",
+        "g": 12,
+        "alpha": 9.5,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Centennial",
+        "g": 10,
+        "alpha": 9.5,
+        "min": 20,
+        "use": "bollitura"
+      },
+      {
+        "name": "Amarillo",
+        "g": 15,
+        "alpha": 8.5,
+        "min": 5,
+        "use": "bollitura"
+      }
+    ],
+    "yeast": {
+      "name": "US-05 (o lievito ale americano neutro)",
+      "attenuation": 77
+    },
+    "mash": [
+      {
+        "tempC": 66,
+        "min": 60
+      },
+      {
+        "tempC": 76,
+        "min": 10
+      }
+    ],
+    "fermTempC": 18,
+    "co2Vol": 2.3,
+    "description": "La birra con cui convincere chi dice di non amare le artigianali. Una bionda leggera e pulita, con un profumo di agrumi e fiori che arriva subito, e un corpo snello che la rende perfetta anche con il caldo. Il punto di partenza è una delle ricette più preparate in assoluto nei forum di homebrewing: l'abbiamo spostata verso l'albicocca e il mandarino con l'Amarillo a fine bollitura e un pizzico di frumento per una schiuma più ricca.",
+    "notes": "Fermenta a 18 °C per tenerla pulita. Pronta in tre settimane: dà il meglio fresca."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "pale-di-casa",
+    "name": "Pale di Casa",
+    "styleId": "apa",
+    "grains": [
+      {
+        "name": "Pale Ale",
+        "kg": 4,
+        "pkl": 300,
+        "ebc": 6
+      },
+      {
+        "name": "Vienna",
+        "kg": 0.5,
+        "pkl": 295,
+        "ebc": 8
+      },
+      {
+        "name": "Caramel 40",
+        "kg": 0.3,
+        "pkl": 270,
+        "ebc": 80
+      }
+    ],
+    "hops": [
+      {
+        "name": "Magnum",
+        "g": 16,
+        "alpha": 13,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Cascade",
+        "g": 25,
+        "alpha": 6.5,
+        "min": 15,
+        "use": "bollitura"
+      },
+      {
+        "name": "Citra",
+        "g": 25,
+        "alpha": 12,
+        "min": 0,
+        "use": "whirlpool"
+      },
+      {
+        "name": "Cascade",
+        "g": 40,
+        "alpha": 6.5,
+        "min": 0,
+        "use": "dry hop"
+      }
+    ],
+    "yeast": {
+      "name": "US-05 (o lievito ale americano neutro)",
+      "attenuation": 76
+    },
+    "mash": [
+      {
+        "tempC": 66,
+        "min": 60
+      }
+    ],
+    "fermTempC": 19,
+    "co2Vol": 2.5,
+    "description": "La pale ale da tenere sempre in cantina. Dorata carica, con un amaro deciso ma mai aggressivo e un profumo di pompelmo, pesca e fiori. Nasce da una delle pale ale casalinghe più copiate in rete, che abbiamo reso più fruttata con il Citra in whirlpool e asciugata un po' riducendo il caramello. È una ricetta generosa con chi sbaglia poco: perdona piccoli errori di temperatura e diventa la base per provare i luppoli che preferisci.",
+    "notes": "Whirlpool a 80 °C per 20 minuti. Dry hop di 3 giorni a fine fermentazione."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "tre-cereali",
+    "name": "Tre Cereali",
+    "styleId": "cream-ale",
+    "grains": [
+      {
+        "name": "Pils",
+        "kg": 3,
+        "pkl": 300,
+        "ebc": 3.5
+      },
+      {
+        "name": "Fiocchi di mais",
+        "kg": 0.8,
+        "pkl": 310,
+        "ebc": 2
+      },
+      {
+        "name": "Riso (fiocchi)",
+        "kg": 0.4,
+        "pkl": 320,
+        "ebc": 1
+      },
+      {
+        "name": "Carapils",
+        "kg": 0.2,
+        "pkl": 270,
+        "ebc": 4
+      }
+    ],
+    "hops": [
+      {
+        "name": "Perle",
+        "g": 15,
+        "alpha": 7.5,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Hallertau Mittelfrüh",
+        "g": 15,
+        "alpha": 4,
+        "min": 10,
+        "use": "bollitura"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito ale pulito (US-05) o Kölsch",
+      "attenuation": 78
+    },
+    "mash": [
+      {
+        "tempC": 65,
+        "min": 75
+      }
+    ],
+    "fermTempC": 16,
+    "co2Vol": 2.6,
+    "description": "Orzo, mais e riso: tre cereali per una birra chiarissima, frizzante e scorrevole, da bere ben fredda. La versione originale è un classico americano tra i più amati dagli homebrewer; noi l'abbiamo portata in Europa con luppoli tedeschi dal profumo erbaceo e floreale e una base di malto Pils. Il mais regala un leggero dolce, il riso asciuga il finale. È la birra da festa, da grigliata e da partita, che piace anche a chi beve solo industriali.",
+    "notes": "Fermenta fresca (15–16 °C) e lascia maturare al freddo per due settimane: diventa limpidissima."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "saison-della-cascina",
+    "name": "Saison della Cascina",
+    "styleId": "saison",
+    "grains": [
+      {
+        "name": "Pils",
+        "kg": 3.8,
+        "pkl": 300,
+        "ebc": 3.5
+      },
+      {
+        "name": "Frumento maltato",
+        "kg": 0.6,
+        "pkl": 315,
+        "ebc": 4
+      },
+      {
+        "name": "Monaco",
+        "kg": 0.6,
+        "pkl": 290,
+        "ebc": 15
+      },
+      {
+        "name": "Caramel 40",
+        "kg": 0.08,
+        "pkl": 270,
+        "ebc": 80
+      },
+      {
+        "name": "Zucchero bianco",
+        "kg": 0.3,
+        "pkl": 384,
+        "ebc": 0
+      }
+    ],
+    "hops": [
+      {
+        "name": "East Kent Goldings",
+        "g": 32,
+        "alpha": 5.5,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Saaz",
+        "g": 25,
+        "alpha": 3.5,
+        "min": 15,
+        "use": "bollitura"
+      },
+      {
+        "name": "Saaz",
+        "g": 20,
+        "alpha": 3.5,
+        "min": 0,
+        "use": "whirlpool"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito saison belga (tipo Dupont)",
+      "attenuation": 88
+    },
+    "mash": [
+      {
+        "tempC": 63,
+        "min": 60
+      },
+      {
+        "tempC": 72,
+        "min": 15
+      }
+    ],
+    "fermTempC": 24,
+    "co2Vol": 3,
+    "description": "Secca, pepata e frizzantissima: la birra delle fattorie, pensata per dissetare. Il riferimento è una saison casalinga molto celebrata nei forum, che abbiamo arricchito con un po' di malto Monaco per dare una crosta di pane al centro e un tocco di zucchero per un finale ancora più asciutto. Il lievito fa quasi tutto il lavoro: lascialo libero di salire di temperatura e regalerà pepe, scorza d'arancia e note di campo. Ottima con pesce, carni bianche e formaggi freschi.",
+    "notes": "Parti a 20 °C e lascia salire fino a 26 °C. Non avere fretta: la densità finale deve scendere sotto 1,008."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "bianca-di-baviera",
+    "name": "Bianca di Baviera",
+    "styleId": "weiss",
+    "grains": [
+      {
+        "name": "Frumento maltato",
+        "kg": 2.3,
+        "pkl": 315,
+        "ebc": 4
+      },
+      {
+        "name": "Pils",
+        "kg": 1.8,
+        "pkl": 300,
+        "ebc": 3.5
+      },
+      {
+        "name": "Monaco",
+        "kg": 0.2,
+        "pkl": 290,
+        "ebc": 15
+      }
+    ],
+    "hops": [
+      {
+        "name": "Hallertau Mittelfrüh",
+        "g": 22,
+        "alpha": 4,
+        "min": 60,
+        "use": "bollitura"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito weizen bavarese (WB-06 o liquido)",
+      "attenuation": 75
+    },
+    "mash": [
+      {
+        "tempC": 45,
+        "min": 15
+      },
+      {
+        "tempC": 64,
+        "min": 45
+      },
+      {
+        "tempC": 72,
+        "min": 15
+      }
+    ],
+    "fermTempC": 18,
+    "co2Vol": 3.5,
+    "description": "Torbida, cremosa, con una schiuma che non finisce mai e quel profumo inconfondibile di banana e chiodo di garofano. La base è una weizen casalinga tra le più apprezzate in rete, metà frumento e metà Pils; noi abbiamo aggiunto un filo di Monaco per un colore più dorato e un mash a gradini con la sosta a 45 °C, che spinge i profumi del lievito. Si beve giovane, nel bicchiere alto, con pretzel, wurstel o una colazione salata alla bavarese.",
+    "notes": "18 °C per un buon equilibrio tra banana e garofano: più caldo spinge la banana. Carbonazione alta: usa bottiglie robuste."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "porter-del-porto",
+    "name": "Porter del Porto",
+    "styleId": "porter",
+    "grains": [
+      {
+        "name": "Pale Ale",
+        "kg": 3.4,
+        "pkl": 300,
+        "ebc": 6
+      },
+      {
+        "name": "Monaco",
+        "kg": 0.4,
+        "pkl": 290,
+        "ebc": 15
+      },
+      {
+        "name": "Caramel 120",
+        "kg": 0.3,
+        "pkl": 270,
+        "ebc": 240
+      },
+      {
+        "name": "Chocolate",
+        "kg": 0.3,
+        "pkl": 245,
+        "ebc": 900
+      },
+      {
+        "name": "Fiocchi d'avena",
+        "kg": 0.2,
+        "pkl": 270,
+        "ebc": 2
+      }
+    ],
+    "hops": [
+      {
+        "name": "Fuggle",
+        "g": 30,
+        "alpha": 4.5,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "East Kent Goldings",
+        "g": 20,
+        "alpha": 5.5,
+        "min": 15,
+        "use": "bollitura"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito ale inglese (S-04 o London)",
+      "attenuation": 73
+    },
+    "mash": [
+      {
+        "tempC": 67,
+        "min": 60
+      }
+    ],
+    "fermTempC": 19,
+    "co2Vol": 2.1,
+    "description": "Scura come la notte ma leggera da bere: cioccolato fondente, caffè, un fondo di caramello e un finale asciutto. Si ispira a una robust porter casalinga tra le più preparate di sempre; noi abbiamo tolto il malto nero, che può dare note bruciate, sostituendolo con più cioccolato e un po' di avena per una bocca più vellutata. Luppoli inglesi terrosi tengono tutto in equilibrio. È la birra delle serate d'inverno, con lo stufato, i formaggi stagionati o una fetta di torta al cioccolato.",
+    "notes": "Servila a 10–12 °C per sentire tutti i profumi. Migliora dopo un mese in bottiglia."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "rossa-di-brigida",
+    "name": "Rossa di Brigida",
+    "styleId": "irish-red-ale",
+    "grains": [
+      {
+        "name": "Pale Ale",
+        "kg": 3.4,
+        "pkl": 300,
+        "ebc": 6
+      },
+      {
+        "name": "Caramel 120",
+        "kg": 0.2,
+        "pkl": 270,
+        "ebc": 240
+      },
+      {
+        "name": "Caramel 40",
+        "kg": 0.2,
+        "pkl": 270,
+        "ebc": 80
+      },
+      {
+        "name": "Orzo tostato",
+        "kg": 0.06,
+        "pkl": 245,
+        "ebc": 1100
+      }
+    ],
+    "hops": [
+      {
+        "name": "East Kent Goldings",
+        "g": 30,
+        "alpha": 5.5,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Fuggle",
+        "g": 15,
+        "alpha": 4.5,
+        "min": 10,
+        "use": "bollitura"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito ale irlandese o inglese (S-04)",
+      "attenuation": 74
+    },
+    "mash": [
+      {
+        "tempC": 66,
+        "min": 60
+      }
+    ],
+    "fermTempC": 18,
+    "co2Vol": 2.2,
+    "description": "Color rame con riflessi rubino, sa di caramello, biscotto e un tocco di tostato sul finale, che resta secco e invita al sorso dopo. Partiamo da una delle red ale casalinghe più viste e premiate degli ultimi anni e la semplifichiamo: due soli caramelli, un pizzico di orzo tostato per il colore e luppoli inglesi dal profumo di terra e fiori. È una birra di compagnia, da pub, che non stanca mai: perfetta con hamburger, patate al forno e formaggi a crosta lavata.",
+    "notes": "L'orzo tostato serve al colore: non superare i 60 g o comparirà il sapore di caffè."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "nocciola-scura",
+    "name": "Nocciola Scura",
+    "styleId": "brown-ale",
+    "grains": [
+      {
+        "name": "Pale Ale",
+        "kg": 3.5,
+        "pkl": 300,
+        "ebc": 6
+      },
+      {
+        "name": "Biscuit",
+        "kg": 0.3,
+        "pkl": 290,
+        "ebc": 50
+      },
+      {
+        "name": "Caramel 120",
+        "kg": 0.3,
+        "pkl": 270,
+        "ebc": 240
+      },
+      {
+        "name": "Chocolate",
+        "kg": 0.12,
+        "pkl": 245,
+        "ebc": 900
+      }
+    ],
+    "hops": [
+      {
+        "name": "East Kent Goldings",
+        "g": 28,
+        "alpha": 5.5,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Fuggle",
+        "g": 15,
+        "alpha": 4.5,
+        "min": 15,
+        "use": "bollitura"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito ale inglese (S-04)",
+      "attenuation": 74
+    },
+    "mash": [
+      {
+        "tempC": 67,
+        "min": 60
+      }
+    ],
+    "fermTempC": 19,
+    "co2Vol": 2.1,
+    "description": "Una brown ale morbida e rotonda, color nocciola, che profuma di frutta secca, caramello e pane tostato, con un'ombra di cacao. La ricetta di partenza è una nut brown casalinga diventata un punto di riferimento per tantissimi homebrewer; noi abbiamo dato più spazio al malto Biscuit per il carattere di crosta di pane e ridotto il cioccolato per un finale più pulito. Poco amara e molto beverina, è perfetta con arrosti, castagne, funghi e formaggi di media stagionatura.",
+    "notes": "Mash a 67 °C per un corpo pieno. Pronta in quattro settimane."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "kolsch-sul-reno",
+    "name": "Ale sul Reno",
+    "styleId": "kolsch",
+    "grains": [
+      {
+        "name": "Pils",
+        "kg": 3.9,
+        "pkl": 300,
+        "ebc": 3.5
+      },
+      {
+        "name": "Vienna",
+        "kg": 0.3,
+        "pkl": 295,
+        "ebc": 8
+      },
+      {
+        "name": "Frumento maltato",
+        "kg": 0.2,
+        "pkl": 315,
+        "ebc": 4
+      }
+    ],
+    "hops": [
+      {
+        "name": "Perle",
+        "g": 18,
+        "alpha": 7.5,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Tettnang",
+        "g": 20,
+        "alpha": 4.5,
+        "min": 15,
+        "use": "bollitura"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito Kölsch",
+      "attenuation": 77
+    },
+    "mash": [
+      {
+        "tempC": 65,
+        "min": 60
+      },
+      {
+        "tempC": 72,
+        "min": 15
+      }
+    ],
+    "fermTempC": 15,
+    "co2Vol": 2.6,
+    "description": "Una ale che si beve come una lager: paglierina, brillante, delicata e secca. È lo stile di Colonia, e la nostra versione nasce da una ricetta casalinga tra le più viste, rivista con malto Vienna per un pane più rotondo e Tettnang al posto dei luppoli originali, per un profumo floreale e speziato. Il segreto è la pazienza: fermentazione fresca e un lungo riposo al freddo la rendono limpida e pulitissima. Da servire nel bicchiere stretto, magari con un tagliere di salumi.",
+    "notes": "Fermenta a 15 °C e matura almeno quattro settimane vicino a 0–2 °C."
+  },
+  {
+    "batchL": 20,
+    "efficiency": 72,
+    "boilMin": 60,
+    "id": "ipa-del-cinquantenario",
+    "name": "IPA del Cinquantenario",
+    "styleId": "ipa",
+    "grains": [
+      {
+        "name": "Pale Ale",
+        "kg": 5,
+        "pkl": 300,
+        "ebc": 6
+      },
+      {
+        "name": "Monaco",
+        "kg": 0.4,
+        "pkl": 290,
+        "ebc": 15
+      },
+      {
+        "name": "Caramel 40",
+        "kg": 0.25,
+        "pkl": 270,
+        "ebc": 80
+      },
+      {
+        "name": "Zucchero bianco",
+        "kg": 0.2,
+        "pkl": 384,
+        "ebc": 0
+      }
+    ],
+    "hops": [
+      {
+        "name": "Columbus",
+        "g": 28,
+        "alpha": 15,
+        "min": 60,
+        "use": "bollitura"
+      },
+      {
+        "name": "Centennial",
+        "g": 25,
+        "alpha": 9.5,
+        "min": 10,
+        "use": "bollitura"
+      },
+      {
+        "name": "Simcoe",
+        "g": 30,
+        "alpha": 13,
+        "min": 0,
+        "use": "whirlpool"
+      },
+      {
+        "name": "Citra",
+        "g": 30,
+        "alpha": 12,
+        "min": 0,
+        "use": "whirlpool"
+      },
+      {
+        "name": "Centennial",
+        "g": 40,
+        "alpha": 9.5,
+        "min": 0,
+        "use": "dry hop"
+      },
+      {
+        "name": "Simcoe",
+        "g": 30,
+        "alpha": 13,
+        "min": 0,
+        "use": "dry hop"
+      }
+    ],
+    "yeast": {
+      "name": "Lievito ale americano (US-05)",
+      "attenuation": 78
+    },
+    "mash": [
+      {
+        "tempC": 65,
+        "min": 60
+      }
+    ],
+    "fermTempC": 19,
+    "co2Vol": 2.4,
+    "description": "Una IPA americana come si deve: dorata, limpida, con un'esplosione di pompelmo, pino e frutta tropicale e un amaro deciso che pulisce la bocca. Prende spunto dalla ricetta casalinga più vista dell'ultimo anno su uno dei principali portali di homebrewing, che abbiamo reso più secca con un po' di zucchero e più resinosa con il Simcoe. È una birra impegnativa per il luppolo che richiede, ma ripaga ogni grammo. Con cibo piccante, fritti e formaggi erborinati è imbattibile.",
+    "notes": "Whirlpool a 80 °C per 20 minuti, poi dry hop di 4 giorni. Bevila entro due mesi: il luppolo svanisce."
+  }
+]
