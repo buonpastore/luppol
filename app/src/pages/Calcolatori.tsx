@@ -12,6 +12,7 @@ const MALTS: [string, number][] = [
   ["Biscuit", 290], ["Tostati (chocolate, orzo tostato)", 245], ["Fiocchi d'avena", 270], ["Fiocchi di mais", 310], ["Zucchero", 384],
 ];
 
+const Desc = ({ children }: { children: React.ReactNode }) => <p className="calc-desc" data-testid="descrizione-calcolatore">{children}</p>;
 const Result = ({ children }: { children: React.ReactNode }) => <p className="result" data-testid="risultato" aria-live="polite">{children}</p>;
 
 function Priming() {
@@ -25,6 +26,7 @@ function Priming() {
   return (
     <article className="calc" data-testid="priming">
       <h2>Priming</h2>
+      <Desc>Quanto zucchero aggiungere alla birra appena prima di imbottigliarla, perché in bottiglia si formino le bollicine giuste: né piatta né esplosiva. Scegli lo stile per partire dai volumi consigliati.</Desc>
       <div className="nf">
         <label htmlFor="stile-priming">Stile (suggerisce i volumi)</label>
         <select id="stile-priming" value={style} onChange={(e) => {
@@ -59,6 +61,7 @@ function Alcol() {
   return (
     <article className="calc">
       <h2>Grado alcolico e attenuazione</h2>
+      <Desc>Dalla densità misurata prima e dopo la fermentazione ricavi il grado alcolico della birra finita e quanto zucchero ha consumato il lievito. Un'attenuazione molto più bassa del previsto può voler dire fermentazione bloccata.</Desc>
       <NumberField label="Densità iniziale (OG)" value={og} onChange={setOg} />
       <NumberField label="Densità finale (FG)" value={fg} onChange={setFg} />
       <p className="result">{a != null && att != null ? `${fmtIt(a, 1)}% vol · attenuazione ${fmtIt(att, 0)}%` : "La densità finale deve essere più bassa di quella iniziale"}</p>
@@ -74,6 +77,7 @@ function Correzione() {
   return (
     <article className="calc">
       <h2>Correzione della densità</h2>
+      <Desc>Il densimetro è tarato per una certa temperatura: se misuri il mosto ancora caldo, la lettura è sbagliata. Inserisci la lettura e la temperatura del campione e ottieni la densità vera.</Desc>
       <NumberField label="Densità letta" value={sg} onChange={setSg} />
       <NumberField label="Temperatura del campione (°C)" value={t} onChange={setT} />
       <NumberField label="Temperatura di taratura del densimetro (°C)" value={cal} onChange={setCal} hint="Di solito 20 °C, a volte 15,5 °C" />
@@ -93,6 +97,7 @@ function Efficienza() {
   return (
     <article className="calc">
       <h2>Efficienza d'impianto</h2>
+      <Desc>Quanta parte degli zuccheri contenuti nei malti è finita davvero nel mosto. Conoscerla ti permette di adattare qualsiasi ricetta al tuo impianto: con un'efficienza più bassa servono più malti.</Desc>
       <NumberField label="Densità iniziale misurata" value={og} onChange={setOg} />
       <NumberField label="Litri in fermentatore" value={l} onChange={setL} />
       {rows.map((r, i) => (
@@ -123,6 +128,7 @@ function Conversioni() {
   return (
     <article className="calc">
       <h2>Conversioni</h2>
+      <Desc>Molte ricette e strumenti indicano la densità in gradi Plato invece che come 1,0xx: qui passi dall'una all'altra. E converti i bar in PSI per fusti, manometri e riduttori di pressione.</Desc>
       <NumberField label="Densità → °Plato" value={sg} onChange={setSg} />
       <p className="result small">{S != null && S > 1 ? `${fmtIt(plato(S), 1)} °P` : "—"}</p>
       <NumberField label="°Plato → densità" value={p} onChange={setP} />
@@ -137,7 +143,7 @@ export function Calcolatori() {
   return (
     <section>
       <h1>Calcolatori</h1>
-      <p className="lead">Puoi scrivere i numeri con la virgola o con il punto.</p>
+      <p className="lead intro" data-testid="a-cosa-serve">Gli strumenti da tenere aperti sul telefono durante la cotta e all'imbottigliamento: fanno i conti al posto tuo, con le stesse formule del prontuario del libro. Puoi scrivere i numeri con la virgola o con il punto.</p>
       <div className="calcs">
         <Priming />
         <Alcol />

@@ -60,4 +60,15 @@ describe("app luppol.it", () => {
     await expect(p.locator("header").getByRole("img", { name: "Cono di luppolo" }).count()).resolves.toBe(1);
     await expect(p.locator("main").getByRole("img", { name: "Cono di luppolo" }).count()).resolves.toBe(1);
   });
+
+  it("ogni sezione spiega a cosa serve", async () => {
+    const p = await browser.newPage();
+    for (const path of ["/calcolatori", "/stili", "/stili/kolsch", "/tavola", "/libro"]) {
+      await p.goto(`${URL}${path}`);
+      const intro = await p.getByTestId("a-cosa-serve").first().textContent();
+      expect(intro?.length, path).toBeGreaterThan(80);
+    }
+    await p.goto(`${URL}/calcolatori`);
+    await expect(p.getByTestId("descrizione-calcolatore").count()).resolves.toBe(5);
+  });
 });

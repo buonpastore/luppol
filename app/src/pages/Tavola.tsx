@@ -7,7 +7,7 @@ export function Tavola() {
   return (
     <section>
       <h1>Birra a tavola</h1>
-      <p className="lead">Intensità con intensità, affinità di aromi, contrasti e bollicine che puliscono la bocca: ecco gli abbinamenti per famiglia di stile.</p>
+      <p className="lead intro" data-testid="a-cosa-serve">Per scegliere che piatto servire con la tua birra, o quale birra aprire con quello che hai in tavola. Gli stili sono raccolti in famiglie, e per ognuna trovi antipasti, primi, secondi e dolci con il motivo dell'abbinamento: intensità con intensità, aromi che si richiamano, bollicine che puliscono la bocca.</p>
       {pairings.map((p) => (
         <article className="family" key={p.family}>
           <h2>{p.family}</h2>

@@ -5,7 +5,7 @@ export function Libro() {
   return (
     <section>
       <h1>Il libro</h1>
-      <p className="lead"><em>Diario di cotta — Il quaderno dell'homebrewer</em> è il diario cartaceo per chi fa birra all-grain: schede di cotta, schede di degustazione e tutto quello che serve consultare durante la cotta.</p>
+      <p className="lead intro" data-testid="a-cosa-serve"><em>Diario di cotta — Il quaderno dell'homebrewer</em> è il diario cartaceo per chi fa birra all-grain: schede di cotta, schede di degustazione e tutto quello che serve consultare durante la cotta.</p>
       <ul className="list">
         <li>40 schede di cotta su due pagine: ricetta, giornata di cotta, fermentazione, imbottigliamento e assaggio</li>
         <li>40 schede di degustazione, due per pagina, per le tue birre e per quelle che assaggi in giro</li>
