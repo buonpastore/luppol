@@ -74,6 +74,7 @@ Il build **si ferma** se un testo esce dalla pagina e ti dice quale pagina. In q
 ### Rivedere i contenuti
 - [ ] **Le 10 ricette** (`data/recipes.json`, fonti in `docs/research/ricette-fonti.md`): dosi, temperature, lieviti. Meglio brassarne 2–3 prima dell'uscita.
 - [ ] **Il prontuario** (`book/sections/prontuario.ts`): formule, tabelle, pH, sali.
+- [ ] **Le 40 frasi** in fondo alle schede: sono le prime 40 di `data/quotes.json`. Controllare in particolare la n° 6 (crescita del luppolo "fino a 30 cm al giorno": le fonti danno cifre diverse) e la n° 37 ("Il banana" → "Il sentore di banana").
 - [ ] **Scrivere "I miei consigli"** (`book/sections/chiusura.ts`, cerca `TESTO DI STEFANO`) e togliere la scritta BOZZA.
 - [ ] Sfogliare tutto `out/interno.pdf`.
 
