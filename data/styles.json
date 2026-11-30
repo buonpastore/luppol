@@ -1,0 +1,1627 @@
+[
+  {
+    "id": "ipa",
+    "name": "IPA",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Stati Uniti (nata in Inghilterra)",
+    "og": [
+      1.056,
+      1.07
+    ],
+    "fg": [
+      1.008,
+      1.014
+    ],
+    "abv": [
+      5.5,
+      7.5
+    ],
+    "ibu": [
+      40,
+      70
+    ],
+    "ebc": [
+      12,
+      28
+    ],
+    "co2": [
+      2.2,
+      2.7
+    ],
+    "look": "Da dorata ad ambrata, limpida, schiuma bianca persistente.",
+    "aroma": "Luppolo intenso: agrumi, frutta tropicale, resina, pino.",
+    "taste": "Amaro deciso ma pulito, base di malto leggera, finale secco.",
+    "story": "Nata per reggere il lungo viaggio verso le Indie, la IPA è la birra del luppolo per eccellenza. Nel bicchiere è dorata o ambrata, limpida, con una schiuma bianca e persistente. Al naso esplode di agrumi, frutta tropicale, resina e pino. In bocca il malto fa da base pulita e leggera, poi arriva un amaro deciso e lungo che pulisce il palato e invita al sorso successivo.",
+    "pairingFamily": "IPA e pale ale"
+  },
+  {
+    "id": "weiss",
+    "name": "Weiss",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Baviera (Germania)",
+    "og": [
+      1.044,
+      1.053
+    ],
+    "fg": [
+      1.008,
+      1.014
+    ],
+    "abv": [
+      4.3,
+      5.6
+    ],
+    "ibu": [
+      8,
+      15
+    ],
+    "ebc": [
+      4,
+      12
+    ],
+    "co2": [
+      3.3,
+      4
+    ],
+    "look": "Dorata chiara, velata per il lievito, schiuma alta e cremosa.",
+    "aroma": "Banana e chiodo di garofano dal lievito, note di frumento.",
+    "taste": "Morbida e frizzante, amaro bassissimo, finale rinfrescante.",
+    "story": "La classica bianca bavarese di frumento: torbida, color paglia, con una schiuma enorme e cremosa che sembra panna. Il lievito regala profumi inconfondibili di banana matura e chiodo di garofano. Il corpo è morbido e quasi pannoso, l'amaro bassissimo e la frizzantezza vivace. È una birra fresca e dissetante, da bere in grandi bicchieri slanciati.",
+    "pairingFamily": "Birre di frumento"
+  },
+  {
+    "id": "blanche",
+    "name": "Blanche",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Belgio",
+    "og": [
+      1.044,
+      1.052
+    ],
+    "fg": [
+      1.008,
+      1.012
+    ],
+    "abv": [
+      4.5,
+      5.5
+    ],
+    "ibu": [
+      8,
+      20
+    ],
+    "ebc": [
+      4,
+      8
+    ],
+    "co2": [
+      2.8,
+      3.3
+    ],
+    "look": "Paglierina chiarissima, torbida, schiuma bianca e densa.",
+    "aroma": "Coriandolo e scorza d'arancia, note di frumento e speziate.",
+    "taste": "Leggera, frizzante, leggermente acidula, finale secco.",
+    "story": "Birra di frumento belga, chiarissima e velata, quasi lattiginosa, con schiuma bianca e fine. Si speziano con scorza d'arancia e coriandolo, che le danno un profumo fresco, agrumato e leggermente pepato. In bocca è leggera, morbida e un po' acidula, con amaro appena percepibile. Perfetta d'estate o come aperitivo.",
+    "pairingFamily": "Birre di frumento"
+  },
+  {
+    "id": "dubbel",
+    "name": "Dubbel",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Belgio (abbazie trappiste)",
+    "og": [
+      1.062,
+      1.075
+    ],
+    "fg": [
+      1.008,
+      1.018
+    ],
+    "abv": [
+      6,
+      7.6
+    ],
+    "ibu": [
+      15,
+      25
+    ],
+    "ebc": [
+      20,
+      33
+    ],
+    "co2": [
+      2.4,
+      2.9
+    ],
+    "look": "Ambrata scura o ramata, schiuma color crema.",
+    "aroma": "Caramello, frutta secca, uvetta, prugna, note speziate.",
+    "taste": "Maltata e morbida, poco amara, finale abbastanza secco.",
+    "story": "Birra d'abbazia belga dal colore ambrato scuro, con riflessi rubino e schiuma beige compatta. Il malto domina con note di caramello, uvetta, prugna e frutta secca, accompagnate da sentori speziati del lievito. Il corpo è medio e rotondo, la chiusura asciutta, l'alcol ben nascosto. Una birra calda e avvolgente, da sorseggiare con calma.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "apa",
+    "name": "APA",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Stati Uniti",
+    "og": [
+      1.045,
+      1.06
+    ],
+    "fg": [
+      1.01,
+      1.015
+    ],
+    "abv": [
+      4.5,
+      6.2
+    ],
+    "ibu": [
+      30,
+      50
+    ],
+    "ebc": [
+      10,
+      20
+    ],
+    "co2": [
+      2.3,
+      2.8
+    ],
+    "look": "Da dorata pallida ad ambrata chiara, limpida.",
+    "aroma": "Luppoli americani: agrumi, pompelmo, note floreali.",
+    "taste": "Equilibrata, amaro medio, malto leggero tipo biscotto.",
+    "story": "La Pale Ale americana è più beverina di una IPA ma con lo stesso spirito: luppolo in primo piano. Colore dorato o leggermente ambrato, limpida, con schiuma bianca. Profuma di agrumi, pompelmo e fiori, sostenuta da un malto leggero di pane e biscotto. L'amaro è netto ma equilibrato e il finale secco: si beve con facilità, una dopo l'altra.",
+    "pairingFamily": "IPA e pale ale"
+  },
+  {
+    "id": "english-ale",
+    "name": "English Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Inghilterra",
+    "og": [
+      1.04,
+      1.048
+    ],
+    "fg": [
+      1.008,
+      1.012
+    ],
+    "abv": [
+      3.8,
+      4.6
+    ],
+    "ibu": [
+      25,
+      40
+    ],
+    "ebc": [
+      16,
+      32
+    ],
+    "co2": [
+      1.8,
+      2.3
+    ],
+    "look": "Da dorata a ramata, limpida, schiuma moderata.",
+    "aroma": "Malto tipo biscotto e caramello, luppolo terroso e floreale, frutta dal lievito.",
+    "taste": "Equilibrata, beverina, amaro medio, poca carbonazione.",
+    "story": "La Pale Ale inglese è una birra di equilibrio e misura. Ambrata, limpida, con schiuma color avorio e frizzantezza contenuta. Il malto sa di biscotto, pane tostato e un filo di caramello; il luppolo inglese aggiunge note terrose, erbacee e di frutta. L'amaro è presente ma gentile, il corpo medio-leggero: una birra da pub, da conversazione.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "winter-ale",
+    "name": "Winter Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Tradizione nord europea (birre di Natale)",
+    "og": [
+      1.06,
+      1.09
+    ],
+    "fg": [
+      1.012,
+      1.025
+    ],
+    "abv": [
+      6,
+      9
+    ],
+    "ibu": [
+      20,
+      40
+    ],
+    "ebc": [
+      25,
+      60
+    ],
+    "co2": [
+      2,
+      2.5
+    ],
+    "look": "Ambrata scura o marrone, riflessi rubino.",
+    "aroma": "Caramello, frutta secca, spezie (cannella, chiodi di garofano, scorza).",
+    "taste": "Corposa e calda, alcol avvertibile, dolcezza maltata.",
+    "story": "La birra delle feste: scura, calda e generosa, pensata per le serate fredde. Colore dall'ambrato carico al marrone, schiuma beige. Al naso caramello, frutta secca, a volte spezie come cannella, chiodi di garofano e scorza d'arancia. Il corpo è pieno, l'alcol si sente e scalda. Da sorseggiare lentamente, magari davanti al camino.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "bock",
+    "name": "Bock",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Germania (Einbeck, Baviera)",
+    "og": [
+      1.064,
+      1.072
+    ],
+    "fg": [
+      1.013,
+      1.019
+    ],
+    "abv": [
+      6.3,
+      7.2
+    ],
+    "ibu": [
+      20,
+      27
+    ],
+    "ebc": [
+      28,
+      43
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Da ramata chiara a marrone, limpida, schiuma persistente.",
+    "aroma": "Malto ricco e tostato leggero, pane, nocciola.",
+    "taste": "Maltata, morbida, poco amara, pulita.",
+    "story": "Lager forte tedesca, ambrata scura con riflessi ramati e schiuma color crema. Il protagonista è il malto: pane tostato, crosta di pane, caramello leggero. L'amaro è basso e serve solo a bilanciare la dolcezza. Il corpo è pieno ma la birra resta pulita e scorrevole, come tutte le basse fermentazioni ben fatte.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "doppelbock",
+    "name": "Doppelbock",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Baviera (monaci di Monaco)",
+    "og": [
+      1.072,
+      1.112
+    ],
+    "fg": [
+      1.016,
+      1.024
+    ],
+    "abv": [
+      7,
+      10
+    ],
+    "ibu": [
+      16,
+      26
+    ],
+    "ebc": [
+      12,
+      50
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Da dorata scura a marrone scuro, limpida.",
+    "aroma": "Malto intenso, pane tostato, caramello, frutta scura.",
+    "taste": "Ricca e dolce, corpo pieno, alcol caldo ma morbido.",
+    "story": "La «pane liquido» dei monaci di Monaco, bevuta durante la Quaresima. Colore dall'ambrato intenso al bruno, schiuma compatta. Al naso e in bocca malto ricco: caramello, toffee, pane tostato, frutta scura come prugna e uvetta. Il corpo è pieno e morbido, l'alcol caldo ma ben integrato, l'amaro appena accennato.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "saison",
+    "name": "Saison",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Vallonia (Belgio), birra delle fattorie",
+    "og": [
+      1.048,
+      1.065
+    ],
+    "fg": [
+      1.002,
+      1.008
+    ],
+    "abv": [
+      5,
+      7
+    ],
+    "ibu": [
+      20,
+      35
+    ],
+    "ebc": [
+      10,
+      28
+    ],
+    "co2": [
+      2.8,
+      3.5
+    ],
+    "look": "Da dorata pallida ad arancio, schiuma bianca abbondante.",
+    "aroma": "Speziato e pepato dal lievito, fruttato, note di agrumi.",
+    "taste": "Molto secca e frizzante, amaro medio, finale asciutto e dissetante.",
+    "story": "Nata nelle fattorie della Vallonia per dissetare i braccianti d'estate. Dorata o arancio pallido, spesso leggermente velata, con schiuma bianca abbondante. Il lievito porta note pepate, speziate e fruttate, a volte rustiche. È molto secca, frizzante e rinfrescante, con un amaro moderato: una birra vivace e sorprendentemente versatile a tavola.",
+    "pairingFamily": "Saison"
+  },
+  {
+    "id": "pilsner",
+    "name": "Pilsner",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Germania / Boemia",
+    "og": [
+      1.044,
+      1.05
+    ],
+    "fg": [
+      1.008,
+      1.013
+    ],
+    "abv": [
+      4.4,
+      5.2
+    ],
+    "ibu": [
+      22,
+      40
+    ],
+    "ebc": [
+      4,
+      8
+    ],
+    "co2": [
+      2.4,
+      2.7
+    ],
+    "look": "Paglierina chiara, brillante, schiuma bianca compatta.",
+    "aroma": "Luppolo nobile floreale e speziato, malto delicato.",
+    "taste": "Secca, pulita, amaro deciso e netto.",
+    "story": "La regina delle birre chiare, nata a Pilsen. Giallo paglierino brillante, limpidissima, con schiuma bianca e candida. Al naso fiori e erbe del luppolo nobile, su una base di malto delicato che ricorda il pane fresco. L'amaro è netto e pulito, il finale secco e rinfrescante. Una birra semplice solo in apparenza: non perdona errori.",
+    "pairingFamily": "Chiare e lager"
+  },
+  {
+    "id": "helles",
+    "name": "Helles",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Monaco di Baviera",
+    "og": [
+      1.044,
+      1.048
+    ],
+    "fg": [
+      1.006,
+      1.012
+    ],
+    "abv": [
+      4.7,
+      5.4
+    ],
+    "ibu": [
+      16,
+      22
+    ],
+    "ebc": [
+      6,
+      10
+    ],
+    "co2": [
+      2.3,
+      2.6
+    ],
+    "look": "Dorata chiara, limpida.",
+    "aroma": "Malto dolce tipo pane fresco, luppolo leggero.",
+    "taste": "Morbida e maltata, amaro basso, molto beverina.",
+    "story": "La chiara quotidiana di Monaco, più morbida e maltata della Pilsner. Dorata, limpida, con schiuma bianca fine. Sa di pane appena sfornato e cereale dolce, con un tocco erbaceo di luppolo appena percettibile. Il corpo è leggero, l'amaro basso, la beva facilissima: è la birra da bere a litri nelle birrerie bavaresi.",
+    "pairingFamily": "Chiare e lager"
+  },
+  {
+    "id": "lager",
+    "name": "Lager",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Diffusione internazionale",
+    "og": [
+      1.042,
+      1.05
+    ],
+    "fg": [
+      1.008,
+      1.012
+    ],
+    "abv": [
+      4.6,
+      6
+    ],
+    "ibu": [
+      18,
+      25
+    ],
+    "ebc": [
+      4,
+      12
+    ],
+    "co2": [
+      2.5,
+      2.8
+    ],
+    "look": "Paglierina, molto limpida, molto frizzante.",
+    "aroma": "Neutro, leggere note di cereale.",
+    "taste": "Leggera, pulita, rinfrescante, amaro basso.",
+    "story": "La birra chiara a bassa fermentazione più diffusa al mondo. Colore dorato, limpida, con schiuma bianca e frizzantezza vivace. I profumi sono delicati: cereale, pane, un leggero floreale. In bocca è leggera, pulita e scorrevole, con amaro contenuto e finale secco. Da bere fresca, quando si cerca una birra semplice e dissetante.",
+    "pairingFamily": "Chiare e lager"
+  },
+  {
+    "id": "marzen",
+    "name": "Märzen",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Baviera (Oktoberfest)",
+    "og": [
+      1.054,
+      1.06
+    ],
+    "fg": [
+      1.01,
+      1.014
+    ],
+    "abv": [
+      5.6,
+      6.3
+    ],
+    "ibu": [
+      18,
+      24
+    ],
+    "ebc": [
+      16,
+      33
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Ambrata o arancio ramato, limpida.",
+    "aroma": "Malto ricco tipo crosta di pane tostato.",
+    "taste": "Maltata ma secca nel finale, amaro basso.",
+    "story": "La birra dell'Oktoberfest: ambrata, limpida, con riflessi ramati e schiuma color avorio. Il malto è il protagonista, con note di crosta di pane, biscotto e un tocco di caramello. L'amaro è contenuto e il finale asciutto, così la birra resta beverina nonostante il corpo pieno. Ideale con piatti saporiti e in compagnia.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "dunkel",
+    "name": "Dunkel",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Baviera",
+    "og": [
+      1.048,
+      1.056
+    ],
+    "fg": [
+      1.01,
+      1.016
+    ],
+    "abv": [
+      4.5,
+      5.6
+    ],
+    "ibu": [
+      18,
+      28
+    ],
+    "ebc": [
+      33,
+      55
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Marrone ramato scuro, limpida.",
+    "aroma": "Malto Monaco, crosta di pane, nocciola, cacao leggero.",
+    "taste": "Maltata e morbida, poco amara, non tostata.",
+    "story": "La lager scura di Baviera, color marrone con riflessi rossastri e schiuma beige. Sa di crosta di pane, cacao leggero, nocciola e caramello, senza note bruciate. Il corpo è medio e morbido, l'amaro basso, il finale pulito. È una birra scura ma gentile, che sorprende chi pensa che le scure siano sempre pesanti.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "schwarzbier",
+    "name": "Schwarzbier",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Turingia e Sassonia (Germania)",
+    "og": [
+      1.046,
+      1.052
+    ],
+    "fg": [
+      1.01,
+      1.016
+    ],
+    "abv": [
+      4.4,
+      5.4
+    ],
+    "ibu": [
+      20,
+      35
+    ],
+    "ebc": [
+      37,
+      59
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Molto scura, quasi nera, riflessi rubino.",
+    "aroma": "Tostato leggero, cioccolato, caffè delicato.",
+    "taste": "Secca e pulita, tostatura morbida senza asprezza.",
+    "story": "La «birra nera» tedesca: quasi nera nel bicchiere ma leggera da bere. Schiuma beige, profumi di caffè, cioccolato fondente e pane tostato, sempre delicati. In bocca è asciutta, scorrevole e pulita come una lager, con un amaro moderato. Una scura che si beve con la stessa facilità di una chiara.",
+    "pairingFamily": "Scure e tostate"
+  },
+  {
+    "id": "vienna-lager",
+    "name": "Vienna Lager",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Vienna (Austria)",
+    "og": [
+      1.048,
+      1.055
+    ],
+    "fg": [
+      1.01,
+      1.014
+    ],
+    "abv": [
+      4.7,
+      5.5
+    ],
+    "ibu": [
+      18,
+      30
+    ],
+    "ebc": [
+      18,
+      30
+    ],
+    "co2": [
+      2.3,
+      2.6
+    ],
+    "look": "Ambrata rossastra, limpida.",
+    "aroma": "Malto tostato leggero, biscotto.",
+    "taste": "Equilibrata, maltata ma secca.",
+    "story": "Lager ambrata nata a Vienna, color rame con schiuma avorio. Il malto Vienna dà profumi di pane tostato e biscotto, con un leggero dolce di caramello. Il luppolo è discreto, l'amaro equilibrato e il finale asciutto. Una birra elegante e di mezzo: più saporita di una chiara, più leggera di una bock.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "rauchbier",
+    "name": "Rauchbier",
+    "ferm": "Bassa fermentazione (lager)",
+    "origin": "Bamberga (Germania)",
+    "og": [
+      1.05,
+      1.057
+    ],
+    "fg": [
+      1.012,
+      1.016
+    ],
+    "abv": [
+      4.8,
+      6
+    ],
+    "ibu": [
+      20,
+      30
+    ],
+    "ebc": [
+      24,
+      43
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Ambrata scura o ramata, limpida.",
+    "aroma": "Affumicato di legno di faggio, malto tostato.",
+    "taste": "Maltata, affumicata, finale abbastanza secco.",
+    "story": "La birra affumicata di Bamberga, fatta con malto essiccato sul fuoco di legna di faggio. Ambrata scura, schiuma beige. Al naso e in bocca domina il fumo, che ricorda speck e prosciutto affumicato, sopra una base di malto tostato. Corpo medio, amaro moderato. Una birra che divide: o la si ama o la si odia.",
+    "pairingFamily": "Affumicate"
+  },
+  {
+    "id": "bitter",
+    "name": "Bitter",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Inghilterra",
+    "og": [
+      1.03,
+      1.039
+    ],
+    "fg": [
+      1.007,
+      1.011
+    ],
+    "abv": [
+      3.2,
+      3.8
+    ],
+    "ibu": [
+      25,
+      35
+    ],
+    "ebc": [
+      16,
+      28
+    ],
+    "co2": [
+      1.5,
+      2
+    ],
+    "look": "Da ambrata chiara a ramata.",
+    "aroma": "Malto tipo biscotto, luppolo terroso inglese.",
+    "taste": "Leggera, amara, poco carbonata, molto beverina.",
+    "story": "La birra da pub inglese per eccellenza, servita spesso alla spina a temperatura di cantina. Ambrata e limpida, poco frizzante. Profumi di biscotto, caramello leggero e luppolo erbaceo e terroso. Corpo leggero, bassa gradazione e un amaro deciso ma morbido: una birra da bere a lungo, chiacchierando.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "golden-ale",
+    "name": "Golden Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Regno Unito",
+    "og": [
+      1.038,
+      1.053
+    ],
+    "fg": [
+      1.006,
+      1.012
+    ],
+    "abv": [
+      3.8,
+      5
+    ],
+    "ibu": [
+      20,
+      45
+    ],
+    "ebc": [
+      4,
+      12
+    ],
+    "co2": [
+      2,
+      2.4
+    ],
+    "look": "Dorata chiara, limpida.",
+    "aroma": "Luppolo floreale o agrumato, malto leggero.",
+    "taste": "Secca, rinfrescante, amaro medio.",
+    "story": "Ale inglese chiara e dissetante, pensata per l'estate. Dorata e limpida, con schiuma bianca. Il malto è leggero, il luppolo regala note fruttate, agrumate o floreali. In bocca è fresca, scorrevole e con un amaro pulito. Una birra facile e piacevole, adatta anche a chi si avvicina per la prima volta alle ale.",
+    "pairingFamily": "Chiare e lager"
+  },
+  {
+    "id": "brown-ale",
+    "name": "Brown Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Inghilterra",
+    "og": [
+      1.04,
+      1.052
+    ],
+    "fg": [
+      1.008,
+      1.013
+    ],
+    "abv": [
+      4.2,
+      5.4
+    ],
+    "ibu": [
+      20,
+      30
+    ],
+    "ebc": [
+      24,
+      43
+    ],
+    "co2": [
+      1.8,
+      2.3
+    ],
+    "look": "Marrone ramato, limpida.",
+    "aroma": "Caramello, nocciola, cioccolato leggero.",
+    "taste": "Maltata, morbida, amaro moderato.",
+    "story": "Ale inglese color nocciola, con schiuma beige. Al naso nocciola, caramello, toffee e un leggero cioccolato. In bocca è morbida, rotonda e poco amara, con un finale secco. È una birra confortevole, maltata ma non pesante, ottima compagna dei piatti di carne e delle serate autunnali.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "irish-red-ale",
+    "name": "Irish Red Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Irlanda",
+    "og": [
+      1.036,
+      1.046
+    ],
+    "fg": [
+      1.01,
+      1.014
+    ],
+    "abv": [
+      3.8,
+      5
+    ],
+    "ibu": [
+      18,
+      28
+    ],
+    "ebc": [
+      18,
+      28
+    ],
+    "co2": [
+      2,
+      2.4
+    ],
+    "look": "Ramata con riflessi rossi, limpida.",
+    "aroma": "Caramello leggero, toffee, punta di tostato.",
+    "taste": "Morbida, finale secco e leggermente tostato.",
+    "story": "La rossa irlandese, color rame-rubino con schiuma color crema. Sa di caramello, toffee e biscotto, con un finale leggermente tostato e asciutto. L'amaro è contenuto, il corpo medio-leggero, la beva facile. Una birra maltata e accogliente, perfetta per il pub e per la buona cucina di casa.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "porter",
+    "name": "Porter",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Londra",
+    "og": [
+      1.04,
+      1.052
+    ],
+    "fg": [
+      1.008,
+      1.014
+    ],
+    "abv": [
+      4,
+      5.4
+    ],
+    "ibu": [
+      18,
+      35
+    ],
+    "ebc": [
+      39,
+      59
+    ],
+    "co2": [
+      1.8,
+      2.4
+    ],
+    "look": "Marrone scuro, riflessi rubino.",
+    "aroma": "Cioccolato, caramello, tostato leggero.",
+    "taste": "Maltata e tostata, morbida, amaro medio.",
+    "story": "Nata a Londra per i facchini del porto, la Porter è scura, quasi nera, con riflessi rubino e schiuma nocciola. Profuma di cioccolato, caffè leggero, caramello e pane tostato. Il corpo è medio e morbido, l'amaro moderato. Più rotonda e meno secca di una Stout, si beve con piacere anche in quantità.",
+    "pairingFamily": "Scure e tostate"
+  },
+  {
+    "id": "stout",
+    "name": "Stout",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Irlanda",
+    "og": [
+      1.036,
+      1.044
+    ],
+    "fg": [
+      1.007,
+      1.011
+    ],
+    "abv": [
+      3.8,
+      5
+    ],
+    "ibu": [
+      25,
+      45
+    ],
+    "ebc": [
+      49,
+      79
+    ],
+    "co2": [
+      1.8,
+      2.3
+    ],
+    "look": "Nera, schiuma color nocciola densa.",
+    "aroma": "Caffè, orzo tostato, cioccolato amaro.",
+    "taste": "Secca, tostata, amaro deciso, corpo leggero-medio.",
+    "story": "La scura irlandese per eccellenza: nera, con schiuma color cappuccino densa e cremosa. Al naso caffè, orzo tostato e cacao amaro. In bocca è sorprendentemente leggera, secca e con un amaro tostato che ricorda l'espresso. Una birra scura e di carattere, ma con pochi gradi e una beva facile.",
+    "pairingFamily": "Scure e tostate"
+  },
+  {
+    "id": "imperial-stout",
+    "name": "Imperial Stout",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Inghilterra / Russia imperiale",
+    "og": [
+      1.075,
+      1.115
+    ],
+    "fg": [
+      1.018,
+      1.03
+    ],
+    "abv": [
+      8,
+      12
+    ],
+    "ibu": [
+      50,
+      90
+    ],
+    "ebc": [
+      59,
+      79
+    ],
+    "co2": [
+      1.8,
+      2.3
+    ],
+    "look": "Nera e impenetrabile, schiuma marrone.",
+    "aroma": "Tostato intenso, caffè, cioccolato, frutta scura, alcol.",
+    "taste": "Corpo pieno, ricca e calda, amaro e tostatura importanti.",
+    "story": "Nata per la corte degli zar, è la Stout portata all'estremo: nerissima, densa, con schiuma marrone. Al naso e in bocca caffè, cioccolato fondente, liquirizia, frutta scura e note di liquore. Il corpo è pieno e quasi oleoso, l'alcol alto e caldo. Una birra da meditazione, da sorseggiare in piccole quantità.",
+    "pairingFamily": "Scure e tostate"
+  },
+  {
+    "id": "barley-wine",
+    "name": "Barley Wine",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Inghilterra",
+    "og": [
+      1.08,
+      1.12
+    ],
+    "fg": [
+      1.018,
+      1.03
+    ],
+    "abv": [
+      8,
+      12
+    ],
+    "ibu": [
+      35,
+      70
+    ],
+    "ebc": [
+      16,
+      43
+    ],
+    "co2": [
+      1.6,
+      2.2
+    ],
+    "look": "Da ambrata a marrone ramato.",
+    "aroma": "Malto intenso, caramello, frutta secca, alcol.",
+    "taste": "Ricca, dolce e calda, adatta all'invecchiamento.",
+    "story": "Il «vino d'orzo»: una delle birre più forti e complesse. Ambrata o ramata, limpida, con poca schiuma. Al naso caramello, miele, frutta secca e candita, a volte note di liquore. Il corpo è pieno e quasi sciropposo, l'alcol importante e caldo. Migliora invecchiando: si serve in calici piccoli, come un vino da dessert.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "scotch-ale",
+    "name": "Scotch Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Scozia",
+    "og": [
+      1.07,
+      1.13
+    ],
+    "fg": [
+      1.018,
+      1.04
+    ],
+    "abv": [
+      6.5,
+      10
+    ],
+    "ibu": [
+      17,
+      35
+    ],
+    "ebc": [
+      28,
+      49
+    ],
+    "co2": [
+      1.6,
+      2.2
+    ],
+    "look": "Ramata scura o marrone, riflessi rubino.",
+    "aroma": "Caramello intenso, toffee, malto ricco.",
+    "taste": "Dolce e maltata, corpo pieno, amaro basso.",
+    "story": "La forte scozzese, detta anche Wee Heavy: ambrata scura o marrone, con schiuma color crema. Il malto è dominante, con note di caramello, toffee, frutta secca e a volte un leggero affumicato. L'amaro è basso, il corpo pieno e morbido, l'alcol caldo. Una birra robusta e avvolgente, pensata per il clima freddo.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "american-amber-ale",
+    "name": "American Amber Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Stati Uniti",
+    "og": [
+      1.045,
+      1.06
+    ],
+    "fg": [
+      1.01,
+      1.015
+    ],
+    "abv": [
+      4.5,
+      6.2
+    ],
+    "ibu": [
+      25,
+      40
+    ],
+    "ebc": [
+      20,
+      33
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Ambrata o ramata, limpida.",
+    "aroma": "Caramello e luppoli americani agrumati.",
+    "taste": "Equilibrio tra malto caramellato e amaro.",
+    "story": "Ale americana color ambrato o rame, con schiuma color avorio. Unisce un malto di caramello e biscotto a un luppolo americano agrumato e resinoso. Il risultato è una birra equilibrata, saporita ma beverina, con un amaro moderato e un finale asciutto. Un ottimo ponte tra le birre maltate e quelle luppolate.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "session-ipa",
+    "name": "Session IPA",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Stati Uniti",
+    "og": [
+      1.038,
+      1.05
+    ],
+    "fg": [
+      1.006,
+      1.012
+    ],
+    "abv": [
+      3.7,
+      5
+    ],
+    "ibu": [
+      30,
+      50
+    ],
+    "ebc": [
+      6,
+      16
+    ],
+    "co2": [
+      2.3,
+      2.7
+    ],
+    "look": "Dorata chiara, limpida.",
+    "aroma": "Luppolo intenso: agrumi e frutta tropicale.",
+    "taste": "Leggera e secca, amaro marcato, molto beverina.",
+    "story": "Tutto il profumo di una IPA, ma con meno alcol: pensata per berne più d'una. Dorata chiara, limpida, schiuma bianca. Al naso agrumi, frutta tropicale e resina; il malto resta in sottofondo e il corpo è leggero. L'amaro è deciso e il finale secco e rinfrescante. Perfetta per le giornate calde e le lunghe chiacchierate.",
+    "pairingFamily": "IPA e pale ale"
+  },
+  {
+    "id": "double-ipa",
+    "name": "Double IPA",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Stati Uniti",
+    "og": [
+      1.065,
+      1.085
+    ],
+    "fg": [
+      1.008,
+      1.018
+    ],
+    "abv": [
+      7.5,
+      10
+    ],
+    "ibu": [
+      60,
+      100
+    ],
+    "ebc": [
+      12,
+      28
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Da dorata ad arancio ramato.",
+    "aroma": "Luppolo esplosivo: resina, agrumi, tropicale.",
+    "taste": "Amara e intensa, alcol presente ma ben nascosto.",
+    "story": "La IPA all'ennesima potenza: più malto, più luppolo, più alcol. Dorata o ambrata, con schiuma bianca densa. Al naso un'esplosione di agrumi, frutta tropicale, resina e pino. Il corpo è pieno per reggere l'amaro intenso, l'alcol si sente ma resta in equilibrio. Una birra potente, da bere con calma.",
+    "pairingFamily": "IPA e pale ale"
+  },
+  {
+    "id": "neipa",
+    "name": "NEIPA",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "New England (Stati Uniti)",
+    "og": [
+      1.06,
+      1.085
+    ],
+    "fg": [
+      1.01,
+      1.015
+    ],
+    "abv": [
+      6,
+      9
+    ],
+    "ibu": [
+      25,
+      60
+    ],
+    "ebc": [
+      6,
+      14
+    ],
+    "co2": [
+      2.3,
+      2.6
+    ],
+    "look": "Gialla opaca, molto torbida (\"succo\").",
+    "aroma": "Frutta tropicale, pesca, mango, agrumi.",
+    "taste": "Morbida e vellutata, amaro basso per una IPA.",
+    "story": "La IPA del New England: torbida come un succo di frutta, giallo-arancio, con schiuma morbida. Il luppolo aggiunto a fine fermentazione dà profumi intensissimi di mango, ananas, frutto della passione e agrumi. In bocca è morbida, quasi vellutata, con un amaro sorprendentemente basso. Va bevuta fresca e giovane.",
+    "pairingFamily": "IPA e pale ale"
+  },
+  {
+    "id": "black-ipa",
+    "name": "Black IPA",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Stati Uniti",
+    "og": [
+      1.05,
+      1.085
+    ],
+    "fg": [
+      1.01,
+      1.018
+    ],
+    "abv": [
+      5.5,
+      9
+    ],
+    "ibu": [
+      50,
+      90
+    ],
+    "ebc": [
+      49,
+      79
+    ],
+    "co2": [
+      2.2,
+      2.6
+    ],
+    "look": "Nera o marrone molto scuro.",
+    "aroma": "Luppolo resinoso e agrumato con tostato leggero.",
+    "taste": "Amara e secca, tostatura delicata.",
+    "story": "Una IPA vestita di nero: scurissima, con schiuma beige, ma con il naso di una IPA americana. Al profumo di agrumi e resina si aggiungono leggere note tostate di cacao e caffè, senza il bruciato. In bocca è secca, con un amaro deciso. Un contrasto curioso tra quello che si vede e quello che si sente.",
+    "pairingFamily": "IPA e pale ale"
+  },
+  {
+    "id": "cream-ale",
+    "name": "Cream Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Stati Uniti",
+    "og": [
+      1.042,
+      1.055
+    ],
+    "fg": [
+      1.006,
+      1.012
+    ],
+    "abv": [
+      4.2,
+      5.6
+    ],
+    "ibu": [
+      8,
+      20
+    ],
+    "ebc": [
+      5,
+      10
+    ],
+    "co2": [
+      2.5,
+      2.8
+    ],
+    "look": "Paglierina chiara, brillante.",
+    "aroma": "Cereale leggero, a volte mais dolce.",
+    "taste": "Leggera, secca, frizzante.",
+    "story": "Ale americana chiara pensata per somigliare a una lager: dorata, limpida, molto frizzante. I profumi sono delicati, di cereale, mais dolce e un filo di frutta. In bocca è leggera, morbida e pulita, con amaro basso e finale secco. Una birra semplice e rinfrescante, da bere ben fresca.",
+    "pairingFamily": "Chiare e lager"
+  },
+  {
+    "id": "tripel",
+    "name": "Tripel",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Belgio (abbazie trappiste)",
+    "og": [
+      1.075,
+      1.085
+    ],
+    "fg": [
+      1.008,
+      1.014
+    ],
+    "abv": [
+      7.5,
+      9.5
+    ],
+    "ibu": [
+      20,
+      40
+    ],
+    "ebc": [
+      9,
+      14
+    ],
+    "co2": [
+      2.8,
+      3.5
+    ],
+    "look": "Dorata intensa, limpida, schiuma bianca abbondante.",
+    "aroma": "Speziato e fruttato dal lievito, note di agrumi.",
+    "taste": "Secca nonostante l'alcol, frizzante, amaro medio.",
+    "story": "Birra d'abbazia belga chiara e forte: dorata, brillante, con schiuma bianca abbondante e persistente. Al naso frutta gialla, banana, spezie e pepe, con un tocco di miele. In bocca è sorprendentemente secca e frizzante, l'alcol alto ma ben nascosto, l'amaro delicato. Una birra elegante e insidiosa: si beve troppo facilmente.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "quadrupel",
+    "name": "Quadrupel",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Belgio",
+    "og": [
+      1.075,
+      1.11
+    ],
+    "fg": [
+      1.01,
+      1.024
+    ],
+    "abv": [
+      8,
+      12
+    ],
+    "ibu": [
+      20,
+      35
+    ],
+    "ebc": [
+      24,
+      43
+    ],
+    "co2": [
+      2.3,
+      2.9
+    ],
+    "look": "Da ambrata scura a marrone.",
+    "aroma": "Frutta scura, uvetta, caramello, spezie.",
+    "taste": "Ricca e calda, corpo pieno, finale morbido.",
+    "story": "La più forte e scura delle birre d'abbazia belghe. Colore marrone con riflessi rubino, schiuma beige. Al naso caramello, zucchero candito, fichi, prugne, uvetta e spezie. Il corpo è pieno e rotondo, l'alcol caldo e avvolgente, il finale lungo. Una birra da meditazione, che cambia mentre si scalda nel bicchiere.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "belgian-strong-ale",
+    "name": "Belgian Strong Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Belgio",
+    "og": [
+      1.07,
+      1.095
+    ],
+    "fg": [
+      1.005,
+      1.016
+    ],
+    "abv": [
+      7.5,
+      10.5
+    ],
+    "ibu": [
+      22,
+      35
+    ],
+    "ebc": [
+      6,
+      12
+    ],
+    "co2": [
+      2.8,
+      3.5
+    ],
+    "look": "Dorata, limpida, schiuma bianca abbondante.",
+    "aroma": "Fruttato (pera, agrumi) e speziato, alcol.",
+    "taste": "Molto secca e frizzante, alcol ben nascosto.",
+    "story": "Ale belga forte e chiara, dorata e brillante, con schiuma bianca e soffice. Profumi di frutta (pera, pesca, banana), spezie e una nota pepata del lievito. In bocca è secca, molto frizzante e leggera per la sua gradazione, con un alcol caldo nel finale. Raffinata e potente allo stesso tempo.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "belgian-blonde",
+    "name": "Belgian Blonde",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Belgio",
+    "og": [
+      1.062,
+      1.075
+    ],
+    "fg": [
+      1.008,
+      1.018
+    ],
+    "abv": [
+      6,
+      7.5
+    ],
+    "ibu": [
+      15,
+      30
+    ],
+    "ebc": [
+      8,
+      12
+    ],
+    "co2": [
+      2.4,
+      2.9
+    ],
+    "look": "Dorata, limpida.",
+    "aroma": "Malto dolce leggero, fruttato e speziato dal lievito.",
+    "taste": "Morbida, leggermente dolce, finale secco.",
+    "story": "Bionda belga dorata, limpida, con schiuma bianca e cremosa. Al naso frutta gialla, miele e un leggero speziato del lievito. Il corpo è medio e morbido, l'amaro contenuto, il finale asciutto con un po' di calore alcolico. Una birra elegante e accessibile, che si abbina facilmente a tanti piatti.",
+    "pairingFamily": "Chiare e lager"
+  },
+  {
+    "id": "kolsch",
+    "name": "Kölsch",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Colonia (Germania)",
+    "og": [
+      1.044,
+      1.05
+    ],
+    "fg": [
+      1.007,
+      1.011
+    ],
+    "abv": [
+      4.4,
+      5.2
+    ],
+    "ibu": [
+      18,
+      30
+    ],
+    "ebc": [
+      7,
+      10
+    ],
+    "co2": [
+      2.4,
+      2.8
+    ],
+    "look": "Paglierina chiara, brillante.",
+    "aroma": "Malto delicato, leggero fruttato.",
+    "taste": "Pulita, secca, delicata, molto beverina.",
+    "story": "La birra di Colonia: una ale che si beve come una lager. Giallo paglierino chiaro, limpidissima, schiuma bianca fine. Profumi delicati di cereale, pane e una leggera nota fruttata, con un tocco erbaceo. In bocca è leggera, secca e fresca, con un amaro gentile. Si serve nei piccoli bicchieri cilindrici, sempre pieni.",
+    "pairingFamily": "Chiare e lager"
+  },
+  {
+    "id": "altbier",
+    "name": "Altbier",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Düsseldorf (Germania)",
+    "og": [
+      1.044,
+      1.052
+    ],
+    "fg": [
+      1.008,
+      1.014
+    ],
+    "abv": [
+      4.3,
+      5.5
+    ],
+    "ibu": [
+      25,
+      50
+    ],
+    "ebc": [
+      18,
+      33
+    ],
+    "co2": [
+      2.3,
+      2.6
+    ],
+    "look": "Da ambrata a ramata scura, limpida.",
+    "aroma": "Malto ricco tipo pane, luppolo speziato.",
+    "taste": "Amara e maltata, finale secco.",
+    "story": "La «birra all'antica» di Düsseldorf, ambrata ramata, limpida, con schiuma color crema. Unisce un malto di pane tostato e caramello leggero a un amaro deciso e pulito. Il corpo è medio, il finale asciutto. Una ale fermentata al fresco, che ha la pulizia di una lager e il carattere di una ale.",
+    "pairingFamily": "Ambrate e maltate"
+  },
+  {
+    "id": "dunkelweizen",
+    "name": "Dunkelweizen",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Baviera",
+    "og": [
+      1.044,
+      1.057
+    ],
+    "fg": [
+      1.008,
+      1.014
+    ],
+    "abv": [
+      4.3,
+      5.6
+    ],
+    "ibu": [
+      10,
+      18
+    ],
+    "ebc": [
+      28,
+      45
+    ],
+    "co2": [
+      3.3,
+      4
+    ],
+    "look": "Marrone ramato, velata.",
+    "aroma": "Banana, chiodo di garofano, pane scuro, caramello.",
+    "taste": "Morbida e frizzante, maltata, poco amara.",
+    "story": "La versione scura della Weiss bavarese: color nocciola, velata, con schiuma color crema abbondante. Ai classici profumi di banana e chiodo di garofano si aggiungono pane tostato, caramello e un leggero cacao. Il corpo è morbido e pieno, l'amaro basso, la frizzantezza vivace. Una Weiss più calda e golosa.",
+    "pairingFamily": "Birre di frumento"
+  },
+  {
+    "id": "weizenbock",
+    "name": "Weizenbock",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Baviera",
+    "og": [
+      1.064,
+      1.09
+    ],
+    "fg": [
+      1.015,
+      1.022
+    ],
+    "abv": [
+      6.5,
+      9
+    ],
+    "ibu": [
+      15,
+      30
+    ],
+    "ebc": [
+      12,
+      49
+    ],
+    "co2": [
+      3.2,
+      3.8
+    ],
+    "look": "Da dorata a marrone scuro, velata.",
+    "aroma": "Banana, frutta scura, malto ricco.",
+    "taste": "Corposa, morbida, alcol caldo.",
+    "story": "La Weiss forte bavarese: ambrata o scura, velata, con schiuma densa. Al naso banana matura, chiodo di garofano, frutta scura come prugna e uvetta, caramello. In bocca è piena, morbida e calda, con amaro basso. Una birra di frumento da inverno, ricca e complessa, da bere con calma.",
+    "pairingFamily": "Belghe e forti"
+  },
+  {
+    "id": "berliner-weisse",
+    "name": "Berliner Weisse",
+    "ferm": "Fermentazione spontanea / acida",
+    "origin": "Berlino",
+    "og": [
+      1.028,
+      1.032
+    ],
+    "fg": [
+      1.003,
+      1.006
+    ],
+    "abv": [
+      2.8,
+      3.8
+    ],
+    "ibu": [
+      3,
+      8
+    ],
+    "ebc": [
+      4,
+      6
+    ],
+    "co2": [
+      3,
+      3.5
+    ],
+    "look": "Paglierina chiarissima, velata.",
+    "aroma": "Acido lattico pulito, frumento.",
+    "taste": "Molto acida, leggerissima, frizzante.",
+    "story": "La «champagne del Nord»: birra di frumento leggerissima e acidula, nata a Berlino. Pallida, velata, molto frizzante. Al naso limone, yogurt e cereale. In bocca è secca, aspra e rinfrescante, con amaro quasi assente. A Berlino si serve anche con sciroppi di lampone o asperula.",
+    "pairingFamily": "Acide e alla frutta"
+  },
+  {
+    "id": "gose",
+    "name": "Gose",
+    "ferm": "Fermentazione spontanea / acida",
+    "origin": "Lipsia / Goslar (Germania)",
+    "og": [
+      1.036,
+      1.056
+    ],
+    "fg": [
+      1.006,
+      1.01
+    ],
+    "abv": [
+      4.2,
+      4.8
+    ],
+    "ibu": [
+      5,
+      12
+    ],
+    "ebc": [
+      6,
+      8
+    ],
+    "co2": [
+      2.8,
+      3.2
+    ],
+    "look": "Paglierina, velata.",
+    "aroma": "Coriandolo, limone, acidità leggera.",
+    "taste": "Acidula e sapida (con sale), rinfrescante.",
+    "story": "Birra acidula di frumento tedesca, con aggiunta di sale e coriandolo. Pallida e velata, schiuma bianca leggera. Al naso limone, coriandolo e cereale; in bocca è aspra, appena sapida, leggera e molto dissetante. Una birra curiosa e rinfrescante, perfetta d'estate o con il pesce.",
+    "pairingFamily": "Acide e alla frutta"
+  },
+  {
+    "id": "lambic",
+    "name": "Lambic",
+    "ferm": "Fermentazione spontanea / acida",
+    "origin": "Bruxelles (Belgio)",
+    "og": [
+      1.04,
+      1.054
+    ],
+    "fg": [
+      1.001,
+      1.01
+    ],
+    "abv": [
+      5,
+      6.5
+    ],
+    "ibu": [
+      0,
+      10
+    ],
+    "ebc": [
+      6,
+      12
+    ],
+    "co2": [
+      2,
+      2.8
+    ],
+    "look": "Dorata, da velata a limpida, poco frizzante.",
+    "aroma": "Acido, rustico, \"stalla\", frutta.",
+    "taste": "Acida e secca, complessa, amaro quasi assente.",
+    "story": "La birra a fermentazione spontanea di Bruxelles, nata dai lieviti selvaggi dell'aria. Dorata, poco o per niente frizzante. Al naso note acide, rustiche, di frutta, legno e cantina. In bocca è secca, aspra e complessa. Invecchia per anni in botte e da essa nascono le Gueuze e le Kriek.",
+    "pairingFamily": "Acide e alla frutta"
+  },
+  {
+    "id": "sour-ale",
+    "name": "Sour Ale",
+    "ferm": "Fermentazione spontanea / acida",
+    "origin": "Varie (Belgio, Stati Uniti)",
+    "og": [
+      1.04,
+      1.06
+    ],
+    "fg": [
+      1.002,
+      1.012
+    ],
+    "abv": [
+      4,
+      7
+    ],
+    "ibu": [
+      0,
+      15
+    ],
+    "ebc": [
+      4,
+      40
+    ],
+    "co2": [
+      2.5,
+      3
+    ],
+    "look": "Variabile, spesso velata.",
+    "aroma": "Acidità, frutta, note di lieviti selvaggi.",
+    "taste": "Acida e rinfrescante, finale secco.",
+    "story": "Le birre acide fermentate con batteri e lieviti particolari. Il colore varia molto, dal dorato al rosso scuro. Al naso frutta, aceto leggero, legno e note rustiche. In bocca l'acidità è protagonista, secca e rinfrescante, con amaro quasi assente. Birre sorprendenti, vicine al mondo del vino.",
+    "pairingFamily": "Acide e alla frutta"
+  },
+  {
+    "id": "italian-grape-ale",
+    "name": "Italian Grape Ale",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Italia",
+    "og": [
+      1.043,
+      1.09
+    ],
+    "fg": [
+      1.004,
+      1.015
+    ],
+    "abv": [
+      4.8,
+      10
+    ],
+    "ibu": [
+      10,
+      30
+    ],
+    "ebc": [
+      10,
+      59
+    ],
+    "co2": [
+      2.4,
+      3
+    ],
+    "look": "Dal dorato al rosso intenso, secondo l'uva.",
+    "aroma": "Uva e mosto, frutta, note vinose.",
+    "taste": "Secca e vinosa, amaro basso, acidità leggera.",
+    "story": "Lo stile italiano: birra fatta con uva o mosto d'uva. Il colore va dal dorato al rosso, a seconda dell'uva. Al naso frutta, uva, note vinose e a volte leggermente acidule. In bocca è secca, frizzante ed elegante, a metà strada tra birra e spumante. Racconta il territorio da cui viene l'uva.",
+    "pairingFamily": "Acide e alla frutta"
+  },
+  {
+    "id": "birra-alla-frutta",
+    "name": "Birra alla frutta",
+    "ferm": "Alta fermentazione (ale)",
+    "origin": "Varie",
+    "co2": [
+      2.4,
+      2.8
+    ],
+    "look": "Riprende il colore della frutta usata.",
+    "aroma": "La frutta deve sentirsi bene ma in armonia con la birra base.",
+    "taste": "Dipende dallo stile di base: la frutta non deve coprire tutto.",
+    "story": "Birra a cui si aggiunge frutta durante la produzione. Colore e profumi cambiano in base al frutto scelto: lampone, ciliegia, pesca, agrumi. La frutta deve sentirsi in modo naturale, senza coprire la birra che le fa da base. In bocca è fresca e fruttata, spesso secca: una birra allegra e sorprendente.",
+    "pairingFamily": "Acide e alla frutta"
+  }
+]

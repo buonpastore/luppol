@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "curiosita-1",
+    "category": "curiosita",
+    "text": "La birra è composta per oltre il 90% da acqua: per questo il profilo dell'acqua di una città ha plasmato interi stili."
+  },
+  {
+    "id": "curiosita-2",
+    "category": "curiosita",
+    "text": "L'acqua di Pilsen è molto dolce, povera di sali: è uno dei segreti della morbidezza della Pilsner originale."
+  },
+  {
+    "id": "curiosita-3",
+    "category": "curiosita",
+    "text": "L'acqua di Burton-on-Trent è ricchissima di solfato di calcio: da qui il termine \"burtonizzare\" l'acqua per le pale ale."
+  },
+  {
+    "id": "curiosita-4",
+    "category": "curiosita",
+    "text": "La prima Pilsner fu prodotta nel 1842 a Plzeň dal birraio bavarese Josef Groll."
+  },
+  {
+    "id": "curiosita-5",
+    "category": "curiosita",
+    "text": "Il luppolo è un parente stretto della cannabis: entrambi appartengono alla famiglia delle Cannabaceae."
+  },
+  {
+    "id": "curiosita-6",
+    "category": "curiosita",
+    "text": "Il luppolo è una pianta rampicante che può crescere fino a circa 30 cm in un solo giorno nel pieno della stagione."
+  },
+  {
+    "id": "curiosita-7",
+    "category": "curiosita",
+    "text": "Si usano solo i coni delle piante femminili di luppolo: è lì che si trovano le ghiandole di luppolina."
+  },
+  {
+    "id": "curiosita-8",
+    "category": "curiosita",
+    "text": "La luppolina, la polverina gialla nei coni, contiene alfa acidi, beta acidi e oli essenziali."
+  },
+  {
+    "id": "curiosita-9",
+    "category": "curiosita",
+    "text": "Gli alfa acidi del luppolo diventano amari solo dopo l'isomerizzazione durante la bollitura."
+  },
+  {
+    "id": "curiosita-10",
+    "category": "curiosita",
+    "text": "Gli IBU (International Bitterness Units) misurano i milligrammi di iso-alfa acidi per litro di birra."
+  },
+  {
+    "id": "curiosita-11",
+    "category": "curiosita",
+    "text": "Oltre i 100 IBU circa il palato umano fatica a percepire differenze di amaro."
+  },
+  {
+    "id": "curiosita-12",
+    "category": "curiosita",
+    "text": "Il luppolo ha proprietà antibatteriche: è uno dei motivi per cui venne adottato per conservare la birra."
+  },
+  {
+    "id": "curiosita-13",
+    "category": "curiosita",
+    "text": "Prima del luppolo, la birra veniva aromatizzata con il gruit, una miscela di erbe come mirto di palude, achillea e rosmarino selvatico."
+  },
+  {
+    "id": "curiosita-14",
+    "category": "curiosita",
+    "text": "Il lievito Saccharomyces cerevisiae è lo stesso organismo usato per fare il pane."
+  },
+  {
+    "id": "curiosita-15",
+    "category": "curiosita",
+    "text": "Il lievito lager Saccharomyces pastorianus è un ibrido naturale tra S. cerevisiae e S. eubayanus."
+  },
+  {
+    "id": "curiosita-16",
+    "category": "curiosita",
+    "text": "S. eubayanus, uno dei \"genitori\" del lievito lager, è stato identificato in Patagonia solo nel 2011."
+  },
+  {
+    "id": "curiosita-17",
+    "category": "curiosita",
+    "text": "Louis Pasteur pubblicò nel 1876 gli \"Études sur la bière\", studi sulla fermentazione della birra."
+  },
+  {
+    "id": "curiosita-18",
+    "category": "curiosita",
+    "text": "Emil Christian Hansen, al laboratorio Carlsberg, isolò per primo una coltura pura di lievito lager negli anni 1880."
+  },
+  {
+    "id": "curiosita-19",
+    "category": "curiosita",
+    "text": "La scala del pH fu introdotta nel 1909 da Søren Sørensen, chimico del Laboratorio Carlsberg."
+  },
+  {
+    "id": "curiosita-20",
+    "category": "curiosita",
+    "text": "Il pH ideale del mash per la maggior parte delle birre si colloca tra 5,2 e 5,6 (misurato a temperatura ambiente)."
+  },
+  {
+    "id": "curiosita-21",
+    "category": "curiosita",
+    "text": "Gli enzimi beta-amilasi lavorano meglio intorno ai 60–65 °C e producono zuccheri fermentabili."
+  },
+  {
+    "id": "curiosita-22",
+    "category": "curiosita",
+    "text": "Gli enzimi alfa-amilasi preferiscono 68–72 °C e producono zuccheri più complessi: più corpo, meno fermentabilità."
+  },
+  {
+    "id": "curiosita-23",
+    "category": "curiosita",
+    "text": "Una birra con mash a 64 °C sarà in genere più secca di una con mash a 69 °C."
+  },
+  {
+    "id": "curiosita-24",
+    "category": "curiosita",
+    "text": "Il maltosio è lo zucchero più abbondante in un mosto tipico."
+  },
+  {
+    "id": "curiosita-25",
+    "category": "curiosita",
+    "text": "La maltazione consiste nel far germinare l'orzo e poi bloccare la germinazione con il calore."
+  },
+  {
+    "id": "curiosita-26",
+    "category": "curiosita",
+    "text": "I malti scuri come il black malt vengono tostati fino a oltre 200 °C."
+  },
+  {
+    "id": "curiosita-27",
+    "category": "curiosita",
+    "text": "Il colore della birra si misura in EBC in Europa e in SRM negli Stati Uniti: EBC ≈ SRM × 1,97."
+  },
+  {
+    "id": "curiosita-28",
+    "category": "curiosita",
+    "text": "Un'equazione popolare per stimare l'ABV è (OG − FG) × 131,25."
+  },
+  {
+    "id": "curiosita-29",
+    "category": "curiosita",
+    "text": "La densità dell'acqua pura a 20 °C è il riferimento 1,000 per i densimetri da birra."
+  },
+  {
+    "id": "curiosita-30",
+    "category": "curiosita",
+    "text": "Un grado Plato corrisponde circa a 4 \"punti\" di densità: 12 °P ≈ 1,048."
+  },
+  {
+    "id": "curiosita-31",
+    "category": "curiosita",
+    "text": "L'alcol è meno denso dell'acqua: per questo la densità scende durante la fermentazione."
+  },
+  {
+    "id": "curiosita-32",
+    "category": "curiosita",
+    "text": "Il rifrattometro va corretto quando c'è alcol nel campione: le letture dopo la fermentazione sono falsate."
+  },
+  {
+    "id": "curiosita-33",
+    "category": "curiosita",
+    "text": "Il diacetile dà un aroma di burro o caramella mou: il \"riposo del diacetile\" aiuta il lievito a riassorbirlo."
+  },
+  {
+    "id": "curiosita-34",
+    "category": "curiosita",
+    "text": "Il DMS (dimetilsolfuro) ricorda il mais cotto: una bollitura vigorosa e scoperta aiuta a eliminarlo."
+  },
+  {
+    "id": "curiosita-35",
+    "category": "curiosita",
+    "text": "L'acetaldeide sa di mela verde ed è spesso segno di una birra \"giovane\"."
+  },
+  {
+    "id": "curiosita-36",
+    "category": "curiosita",
+    "text": "I fenoli tipici delle weizen (chiodo di garofano) vengono dal gene POF+ di certi lieviti."
+  },
+  {
+    "id": "curiosita-37",
+    "category": "curiosita",
+    "text": "Il banana delle weizen è dovuto all'isoamil acetato, un estere prodotto dal lievito."
+  },
+  {
+    "id": "curiosita-38",
+    "category": "curiosita",
+    "text": "Fermentare più caldo in genere aumenta la produzione di esteri fruttati."
+  },
+  {
+    "id": "curiosita-39",
+    "category": "curiosita",
+    "text": "Il \"lightstruck\" o \"skunky\" è causato dalla luce che degrada i composti del luppolo: per questo le bottiglie scure proteggono meglio."
+  },
+  {
+    "id": "curiosita-40",
+    "category": "curiosita",
+    "text": "Le bottiglie marroni filtrano molta più luce dannosa rispetto a quelle verdi o trasparenti."
+  },
+  {
+    "id": "curiosita-41",
+    "category": "curiosita",
+    "text": "L'ossigeno è il nemico della birra finita: l'ossidazione dà note di cartone bagnato."
+  },
+  {
+    "id": "curiosita-42",
+    "category": "curiosita",
+    "text": "L'ossigeno è invece amico del lievito all'inizio: va dato al mosto freddo prima dell'inoculo."
+  },
+  {
+    "id": "curiosita-43",
+    "category": "curiosita",
+    "text": "Il \"cold break\" è la precipitazione di proteine quando il mosto viene raffreddato rapidamente."
+  },
+  {
+    "id": "curiosita-44",
+    "category": "curiosita",
+    "text": "Il \"hot break\" è la schiuma proteica che si forma all'inizio della bollitura."
+  },
+  {
+    "id": "curiosita-45",
+    "category": "curiosita",
+    "text": "Il whirlpool crea un cono di trub al centro della pentola, facilitando il travaso del mosto limpido."
+  },
+  {
+    "id": "curiosita-46",
+    "category": "curiosita",
+    "text": "L'Irish moss è un'alga (Chondrus crispus) usata come chiarificante negli ultimi minuti di bollitura."
+  },
+  {
+    "id": "curiosita-47",
+    "category": "curiosita",
+    "text": "La colla di pesce (isinglass) è stata usata per secoli per chiarificare le real ale inglesi."
+  },
+  {
+    "id": "curiosita-48",
+    "category": "curiosita",
+    "text": "La gelatina usata a freddo aiuta a rendere più limpida la birra finita."
+  },
+  {
+    "id": "curiosita-49",
+    "category": "curiosita",
+    "text": "Il \"chill haze\" è una velatura che appare solo quando la birra è fredda, dovuta a proteine e polifenoli."
+  },
+  {
+    "id": "curiosita-50",
+    "category": "curiosita",
+    "text": "Un volume di CO₂ significa che la birra contiene un volume di gas pari al proprio volume liquido."
+  },
+  {
+    "id": "curiosita-51",
+    "category": "curiosita",
+    "text": "Le weizen bavaresi possono arrivare a 3,5–4 volumi di CO₂."
+  },
+  {
+    "id": "curiosita-52",
+    "category": "curiosita",
+    "text": "Le real ale inglesi servite a pompa hanno circa 1–1,5 volumi di CO₂."
+  },
+  {
+    "id": "curiosita-53",
+    "category": "curiosita",
+    "text": "La schiuma si regge grazie a proteine e iso-alfa acidi del luppolo."
+  },
+  {
+    "id": "curiosita-54",
+    "category": "curiosita",
+    "text": "Grassi e detergenti sui bicchieri distruggono la schiuma: un bicchiere \"beer clean\" è fondamentale."
+  },
+  {
+    "id": "curiosita-55",
+    "category": "curiosita",
+    "text": "Le bollicine che salgono sempre dallo stesso punto del bicchiere nascono da micro-imperfezioni chiamate siti di nucleazione."
+  },
+  {
+    "id": "curiosita-56",
+    "category": "curiosita",
+    "text": "In una Guinness alla spina le bollicine sembrano scendere: è un effetto delle correnti nel bicchiere."
+  },
+  {
+    "id": "curiosita-57",
+    "category": "curiosita",
+    "text": "Le stout alla spina \"nitro\" usano una miscela di azoto e CO₂ per una schiuma cremosa."
+  },
+  {
+    "id": "curiosita-58",
+    "category": "curiosita",
+    "text": "La widget nelle lattine di stout è una capsula che rilascia gas all'apertura per creare la schiuma."
+  },
+  {
+    "id": "curiosita-59",
+    "category": "curiosita",
+    "text": "La lattina per birra fu introdotta negli Stati Uniti nel 1935."
+  },
+  {
+    "id": "curiosita-60",
+    "category": "curiosita",
+    "text": "Il tappo a corona fu brevettato da William Painter nel 1892."
+  },
+  {
+    "id": "curiosita-61",
+    "category": "curiosita",
+    "text": "Il tappo a corona standard ha 21 \"denti\"."
+  },
+  {
+    "id": "curiosita-62",
+    "category": "curiosita",
+    "text": "Le bottiglie champagnotte resistono a pressioni molto più alte delle normali bottiglie da birra."
+  },
+  {
+    "id": "curiosita-63",
+    "category": "curiosita",
+    "text": "Una bottiglia \"beer bomb\" è una bottiglia esplosa per eccesso di priming o infezione: attenzione agli zuccheri!"
+  },
+  {
+    "id": "curiosita-64",
+    "category": "curiosita",
+    "text": "Una birra bottiglia-condizionata continua a evolvere in bottiglia grazie al lievito residuo."
+  },
+  {
+    "id": "curiosita-65",
+    "category": "curiosita",
+    "text": "Il Reinheitsgebot bavarese del 1516 ammetteva solo acqua, orzo e luppolo: il lievito non era ancora conosciuto."
+  },
+  {
+    "id": "curiosita-66",
+    "category": "curiosita",
+    "text": "Il Reinheitsgebot era anche una misura per riservare il frumento ai fornai."
+  },
+  {
+    "id": "curiosita-67",
+    "category": "curiosita",
+    "text": "In Belgio esistono birre a fermentazione spontanea, i lambic, prodotte nella valle della Senne."
+  },
+  {
+    "id": "curiosita-68",
+    "category": "curiosita",
+    "text": "I lambic vengono inoculati dai microrganismi presenti nell'aria tramite vasche di raffreddamento aperte chiamate coolship."
+  },
+  {
+    "id": "curiosita-69",
+    "category": "curiosita",
+    "text": "Il gueuze è una miscela di lambic giovani e vecchi rifermentata in bottiglia."
+  },
+  {
+    "id": "curiosita-70",
+    "category": "curiosita",
+    "text": "La kriek è un lambic con ciliegie, la framboise con lamponi."
+  },
+  {
+    "id": "curiosita-71",
+    "category": "curiosita",
+    "text": "I lambic usano luppolo invecchiato, per sfruttarne le proprietà conservanti e non l'amaro."
+  },
+  {
+    "id": "curiosita-72",
+    "category": "curiosita",
+    "text": "Il Brettanomyces dà aromi \"funky\" come cuoio, sudore di cavallo e stalla: amato in alcuni stili, temuto in altri."
+  },
+  {
+    "id": "curiosita-73",
+    "category": "curiosita",
+    "text": "Il Lactobacillus produce acido lattico ed è usato nelle sour come Berliner Weisse e Gose."
+  },
+  {
+    "id": "curiosita-74",
+    "category": "curiosita",
+    "text": "La Gose è una birra tedesca con sale e coriandolo, originaria della città di Goslar."
+  },
+  {
+    "id": "curiosita-75",
+    "category": "curiosita",
+    "text": "La Berliner Weisse veniva spesso servita con sciroppo di lampone o di asperula."
+  },
+  {
+    "id": "curiosita-76",
+    "category": "curiosita",
+    "text": "Napoleone avrebbe definito la Berliner Weisse \"lo champagne del Nord\" (aneddoto tradizionale)."
+  },
+  {
+    "id": "curiosita-77",
+    "category": "curiosita",
+    "text": "Esistono solo una manciata di birrifici trappisti autorizzati a usare il logo \"Authentic Trappist Product\"."
+  },
+  {
+    "id": "curiosita-78",
+    "category": "curiosita",
+    "text": "Una birra trappista deve essere prodotta all'interno o nei pressi di un'abbazia, sotto il controllo dei monaci."
+  },
+  {
+    "id": "curiosita-79",
+    "category": "curiosita",
+    "text": "Secondo una spiegazione popolare (non confermata), i nomi Dubbel e Tripel verrebbero dalle croci segnate sui fusti per indicarne la forza."
+  },
+  {
+    "id": "curiosita-80",
+    "category": "curiosita",
+    "text": "Tre Fontane, vicino a Roma, è l'unica abbazia trappista italiana con birra certificata."
+  },
+  {
+    "id": "curiosita-81",
+    "category": "curiosita",
+    "text": "Lo stile Italian Grape Ale (IGA) prevede l'uso di uva o mosto d'uva: un contributo italiano al mondo della birra."
+  },
+  {
+    "id": "curiosita-82",
+    "category": "curiosita",
+    "text": "L'Italia ha visto nascere i primi birrifici artigianali moderni nel 1996."
+  },
+  {
+    "id": "curiosita-83",
+    "category": "curiosita",
+    "text": "Le IPA nacquero in Inghilterra nel XIX secolo e venivano spedite in India."
+  },
+  {
+    "id": "curiosita-84",
+    "category": "curiosita",
+    "text": "Il mito che le IPA fossero \"inventate\" apposta per il viaggio in India è una semplificazione: le pale ale molto luppolate esistevano già."
+  },
+  {
+    "id": "curiosita-85",
+    "category": "curiosita",
+    "text": "La porter prende probabilmente il nome dai facchini (porters) di Londra che la bevevano."
+  },
+  {
+    "id": "curiosita-86",
+    "category": "curiosita",
+    "text": "La stout nasce come versione \"stout\", cioè robusta, della porter."
+  },
+  {
+    "id": "curiosita-87",
+    "category": "curiosita",
+    "text": "La Russian Imperial Stout era esportata verso la corte russa nel Settecento."
+  },
+  {
+    "id": "curiosita-88",
+    "category": "curiosita",
+    "text": "La Märzen prende il nome da marzo, mese in cui veniva prodotta prima della pausa estiva."
+  },
+  {
+    "id": "curiosita-89",
+    "category": "curiosita",
+    "text": "In Baviera era vietato fare birra d'estate per il rischio di incendi e infezioni."
+  },
+  {
+    "id": "curiosita-90",
+    "category": "curiosita",
+    "text": "La Kölsch può chiamarsi così solo se prodotta nella zona di Colonia."
+  },
+  {
+    "id": "curiosita-91",
+    "category": "curiosita",
+    "text": "Le Altbier di Düsseldorf sono ale fermentate e poi maturate al freddo, \"alla vecchia maniera\"."
+  },
+  {
+    "id": "curiosita-92",
+    "category": "curiosita",
+    "text": "Le Rauchbier di Bamberga usano malto affumicato con legno di faggio."
+  },
+  {
+    "id": "curiosita-93",
+    "category": "curiosita",
+    "text": "La Steam Beer californiana fermentava lievito lager a temperature da ale."
+  },
+  {
+    "id": "curiosita-94",
+    "category": "curiosita",
+    "text": "La Hefeweizen è torbida perché non filtrata e ricca di lievito in sospensione."
+  },
+  {
+    "id": "curiosita-95",
+    "category": "curiosita",
+    "text": "La Witbier belga usa frumento non maltato, coriandolo e scorza d'arancia amara."
+  },
+  {
+    "id": "curiosita-96",
+    "category": "curiosita",
+    "text": "La Saison era la birra dei lavoratori stagionali nelle fattorie della Vallonia."
+  },
+  {
+    "id": "curiosita-97",
+    "category": "curiosita",
+    "text": "Il lievito saison è noto per poter attenuare moltissimo, lasciando birre molto secche."
+  },
+  {
+    "id": "curiosita-98",
+    "category": "curiosita",
+    "text": "Le NEIPA sono torbide per la combinazione di proteine, polifenoli dei luppoli e lievito."
+  },
+  {
+    "id": "curiosita-99",
+    "category": "curiosita",
+    "text": "La \"biotrasformazione\" è la modifica dei composti aromatici del luppolo da parte del lievito in fermentazione."
+  },
+  {
+    "id": "curiosita-100",
+    "category": "curiosita",
+    "text": "Il dry hopping aggiunge aroma senza aggiungere amaro significativo."
+  },
+  {
+    "id": "curiosita-101",
+    "category": "curiosita",
+    "text": "L'\"hop creep\" è una ripresa di fermentazione causata da enzimi presenti nel luppolo in dry hop."
+  },
+  {
+    "id": "curiosita-102",
+    "category": "curiosita",
+    "text": "Il luppolo Cascade, rilasciato nel 1972, è il simbolo delle American Pale Ale."
+  },
+  {
+    "id": "curiosita-103",
+    "category": "curiosita",
+    "text": "Il Citra, rilasciato nel 2007, ha aromi di agrumi e frutta tropicale."
+  },
+  {
+    "id": "curiosita-104",
+    "category": "curiosita",
+    "text": "Il Saaz è il luppolo nobile ceco per eccellenza, usato nelle Pilsner."
+  },
+  {
+    "id": "curiosita-105",
+    "category": "curiosita",
+    "text": "I quattro luppoli \"nobili\" tradizionali sono Hallertau Mittelfrüh, Tettnanger, Spalter e Saaz."
+  },
+  {
+    "id": "curiosita-106",
+    "category": "curiosita",
+    "text": "La Nuova Zelanda produce luppoli con note di uva spina e frutto della passione, come il Nelson Sauvin."
+  },
+  {
+    "id": "curiosita-107",
+    "category": "curiosita",
+    "text": "Il nome Nelson Sauvin richiama le note di Sauvignon Blanc che il luppolo ricorda."
+  },
+  {
+    "id": "curiosita-108",
+    "category": "curiosita",
+    "text": "I luppoli vanno conservati sottovuoto e in freezer: gli alfa acidi calano con calore e ossigeno."
+  },
+  {
+    "id": "curiosita-109",
+    "category": "curiosita",
+    "text": "Il \"Hop Storage Index\" indica quanto un luppolo ha perso freschezza."
+  },
+  {
+    "id": "curiosita-110",
+    "category": "curiosita",
+    "text": "Il malto crystal/caramel viene \"stufato\" umido, caramellizzando gli zuccheri all'interno del chicco."
+  },
+  {
+    "id": "curiosita-111",
+    "category": "curiosita",
+    "text": "I malti crystal non contengono amidi da convertire: possono essere messi in infusione anche fuori dal mash."
+  },
+  {
+    "id": "curiosita-112",
+    "category": "curiosita",
+    "text": "Il malto acidulato contiene acido lattico ed è usato per abbassare il pH del mash."
+  },
+  {
+    "id": "curiosita-113",
+    "category": "curiosita",
+    "text": "Ogni 1% di malto acidulato abbassa il pH del mash di circa 0,1 punti (regola empirica)."
+  },
+  {
+    "id": "curiosita-114",
+    "category": "curiosita",
+    "text": "Il gesso (CaSO₄) esalta la secchezza dell'amaro, il cloruro di calcio (CaCl₂) la rotondità maltata."
+  },
+  {
+    "id": "curiosita-115",
+    "category": "curiosita",
+    "text": "Il rapporto solfati/cloruri è una delle leve più usate per bilanciare il profilo di una birra."
+  },
+  {
+    "id": "curiosita-116",
+    "category": "curiosita",
+    "text": "Il calcio è importante nel mash: aiuta gli enzimi e la flocculazione del lievito."
+  },
+  {
+    "id": "curiosita-117",
+    "category": "curiosita",
+    "text": "Il bicarbonato nell'acqua alza il pH del mash: le acque dure e alcaline si adattano bene alle birre scure."
+  },
+  {
+    "id": "curiosita-118",
+    "category": "curiosita",
+    "text": "I malti scuri sono acidi: per questo Dublino, con acqua alcalina, è diventata patria delle stout."
+  },
+  {
+    "id": "curiosita-119",
+    "category": "curiosita",
+    "text": "Il cloro e le clorammine dell'acqua di rete possono creare clorofenoli dal sapore medicinale."
+  },
+  {
+    "id": "curiosita-120",
+    "category": "curiosita",
+    "text": "Mezza compressa di metabisolfito di potassio (Campden) neutralizza il cloro di circa 75 litri d'acqua."
+  },
+  {
+    "id": "curiosita-121",
+    "category": "curiosita",
+    "text": "Lo sparge troppo caldo (oltre 78 °C) o con pH alto estrae tannini astringenti dalle bucce."
+  },
+  {
+    "id": "curiosita-122",
+    "category": "curiosita",
+    "text": "La \"fly sparge\" è il risciacquo continuo, la \"batch sparge\" a lotti: entrambe funzionano bene."
+  },
+  {
+    "id": "curiosita-123",
+    "category": "curiosita",
+    "text": "Il BIAB (Brew In A Bag) usa una sacca per contenere i grani ed evita lo sparge tradizionale."
+  },
+  {
+    "id": "curiosita-124",
+    "category": "curiosita",
+    "text": "L'efficienza di mash in casa varia spesso tra il 65% e l'80%."
+  },
+  {
+    "id": "curiosita-125",
+    "category": "curiosita",
+    "text": "Macinare più fine aumenta l'efficienza ma può bloccare il filtraggio: con il BIAB si può osare di più."
+  },
+  {
+    "id": "curiosita-126",
+    "category": "curiosita",
+    "text": "Il guscio dell'orzo funziona da letto filtrante naturale durante il filtraggio."
+  },
+  {
+    "id": "curiosita-127",
+    "category": "curiosita",
+    "text": "La lolla di riso si aggiunge per evitare filtraggi bloccati con tanto frumento o avena."
+  },
+  {
+    "id": "curiosita-128",
+    "category": "curiosita",
+    "text": "L'avena dà una sensazione setosa al palato grazie ai beta-glucani."
+  },
+  {
+    "id": "curiosita-129",
+    "category": "curiosita",
+    "text": "Un buon mosto di partenza (starter) aiuta il lievito a partire senza stress."
+  },
+  {
+    "id": "curiosita-130",
+    "category": "curiosita",
+    "text": "Il tasso di inoculo consigliato per le lager è circa il doppio di quello per le ale."
+  },
+  {
+    "id": "curiosita-131",
+    "category": "curiosita",
+    "text": "Il lievito secco non ha bisogno di starter, ma una reidratazione corretta lo rende più vitale."
+  },
+  {
+    "id": "curiosita-132",
+    "category": "curiosita",
+    "text": "Il Kveik è un lievito tradizionale norvegese che fermenta pulito anche a 35–40 °C."
+  },
+  {
+    "id": "curiosita-133",
+    "category": "curiosita",
+    "text": "Il Kveik veniva tramandato nelle famiglie norvegesi e conservato essiccato su anelli di legno."
+  },
+  {
+    "id": "curiosita-134",
+    "category": "curiosita",
+    "text": "Il lievito flocculante si deposita rapidamente sul fondo, dando birre più limpide."
+  },
+  {
+    "id": "curiosita-135",
+    "category": "curiosita",
+    "text": "L'attenuazione apparente indica quanta parte degli zuccheri è stata fermentata secondo il densimetro."
+  },
+  {
+    "id": "curiosita-136",
+    "category": "curiosita",
+    "text": "Una FG stabile per tre giorni consecutivi è il segnale classico di fine fermentazione."
+  },
+  {
+    "id": "curiosita-137",
+    "category": "curiosita",
+    "text": "Imbottigliare prima della fine della fermentazione è la causa principale di bottiglie esplosive."
+  },
+  {
+    "id": "curiosita-138",
+    "category": "curiosita",
+    "text": "Lo zucchero da tavola (saccarosio) è perfettamente adatto al priming."
+  },
+  {
+    "id": "curiosita-139",
+    "category": "curiosita",
+    "text": "La birra \"verde\" appena imbottigliata ha bisogno di almeno 2–3 settimane per carbonarsi bene."
+  },
+  {
+    "id": "curiosita-140",
+    "category": "curiosita",
+    "text": "La temperatura di rifermentazione in bottiglia ideale per una ale è di 18–22 °C."
+  },
+  {
+    "id": "curiosita-141",
+    "category": "curiosita",
+    "text": "La maturazione al freddo (lagering) affina il gusto e chiarifica la birra."
+  },
+  {
+    "id": "curiosita-142",
+    "category": "curiosita",
+    "text": "La parola \"lager\" viene dal tedesco \"lagern\", cioè conservare, immagazzinare."
+  },
+  {
+    "id": "curiosita-143",
+    "category": "curiosita",
+    "text": "Il termine \"ale\" in antico inglese indicava la birra non luppolata."
+  },
+  {
+    "id": "curiosita-144",
+    "category": "curiosita",
+    "text": "La parola \"birra\" in italiano deriva dal tedesco \"Bier\"."
+  },
+  {
+    "id": "curiosita-145",
+    "category": "curiosita",
+    "text": "La parola spagnola \"cerveza\" deriva dal latino \"cervisia\", di origine gallica."
+  },
+  {
+    "id": "curiosita-146",
+    "category": "curiosita",
+    "text": "Ninkasi era la dea sumera della birra: un inno a lei contiene una delle più antiche \"ricette\"."
+  },
+  {
+    "id": "curiosita-147",
+    "category": "curiosita",
+    "text": "La Cechia ha uno dei consumi di birra pro capite più alti al mondo."
+  },
+  {
+    "id": "curiosita-148",
+    "category": "curiosita",
+    "text": "L'Oktoberfest di Monaco nacque nel 1810 per festeggiare un matrimonio reale."
+  },
+  {
+    "id": "curiosita-149",
+    "category": "curiosita",
+    "text": "All'Oktoberfest possono servire birra solo i birrifici di Monaco."
+  },
+  {
+    "id": "curiosita-150",
+    "category": "curiosita",
+    "text": "Il bicchiere Teku, molto usato nei pub artigianali, è stato disegnato in Italia."
+  },
+  {
+    "id": "curiosita-151",
+    "category": "curiosita",
+    "text": "Le birre forti si servono meno fredde: il freddo eccessivo copre gli aromi."
+  },
+  {
+    "id": "curiosita-152",
+    "category": "curiosita",
+    "text": "La temperatura di servizio ideale per una stout è intorno ai 10–13 °C."
+  },
+  {
+    "id": "curiosita-153",
+    "category": "curiosita",
+    "text": "Il sedimento di lievito sul fondo della bottiglia è commestibile e ricco di vitamine del gruppo B."
+  },
+  {
+    "id": "curiosita-154",
+    "category": "curiosita",
+    "text": "Versare la birra inclinando il bicchiere e raddrizzandolo alla fine dà la schiuma giusta."
+  },
+  {
+    "id": "curiosita-155",
+    "category": "curiosita",
+    "text": "Una \"session beer\" è una birra a bassa gradazione pensata per berne più di una."
+  },
+  {
+    "id": "curiosita-156",
+    "category": "curiosita",
+    "text": "Le Barleywine possono superare il 10% di alcol e invecchiare per anni."
+  },
+  {
+    "id": "curiosita-157",
+    "category": "curiosita",
+    "text": "L'Eisbock si ottiene congelando parzialmente una Doppelbock e togliendo il ghiaccio, per concentrarla."
+  },
+  {
+    "id": "curiosita-158",
+    "category": "curiosita",
+    "text": "Molte Doppelbock tedesche hanno nomi che finiscono in \"-ator\", in omaggio alla Salvator dei monaci paolani."
+  },
+  {
+    "id": "curiosita-159",
+    "category": "curiosita",
+    "text": "I monaci paolani di Monaco bevevano Doppelbock durante la Quaresima: il \"pane liquido\"."
+  },
+  {
+    "id": "curiosita-160",
+    "category": "curiosita",
+    "text": "I luppoli \"aroma\" vengono aggiunti a fine bollitura per non disperdere gli oli volatili."
+  },
+  {
+    "id": "curiosita-161",
+    "category": "curiosita",
+    "text": "Il mircene è uno degli oli essenziali più abbondanti nel luppolo e si disperde facilmente con il calore."
+  },
+  {
+    "id": "curiosita-162",
+    "category": "curiosita",
+    "text": "Il linalolo dà note floreali e di lavanda a molti luppoli."
+  },
+  {
+    "id": "curiosita-163",
+    "category": "curiosita",
+    "text": "Il sanitizer a base di acido peracetico o Star San funziona in pochi minuti senza risciacquo."
+  },
+  {
+    "id": "curiosita-164",
+    "category": "curiosita",
+    "text": "Pulire e sanitizzare sono due cose diverse: prima si toglie lo sporco, poi si uccidono i microbi."
+  },
+  {
+    "id": "curiosita-165",
+    "category": "curiosita",
+    "text": "La schiuma dello Star San non è un problema: \"don't fear the foam\" dicono gli homebrewer americani."
+  },
+  {
+    "id": "curiosita-166",
+    "category": "curiosita",
+    "text": "Il luppolo cresce in senso orario attorno al suo sostegno."
+  },
+  {
+    "id": "curiosita-167",
+    "category": "curiosita",
+    "text": "Il punto di ebollizione dell'acqua cala con l'altitudine: in montagna la bollitura isomerizza un po' meno luppolo."
+  },
+  {
+    "id": "curiosita-168",
+    "category": "curiosita",
+    "text": "Le bottiglie da 0,33 L sono il formato più diffuso in Italia per la birra artigianale."
+  },
+  {
+    "id": "curiosita-169",
+    "category": "curiosita",
+    "text": "Le birre ad alta gradazione richiedono più tempo per carbonarsi: il lievito lavora più lentamente in ambiente alcolico."
+  },
+  {
+    "id": "consiglio-1",
+    "category": "consiglio",
+    "text": "Prima di ogni cotta, calibra il densimetro con acqua alla temperatura indicata sullo strumento."
+  },
+  {
+    "id": "consiglio-2",
+    "category": "consiglio",
+    "text": "Misura il pH del mash dopo 10–15 minuti dall'impasto, quando si è stabilizzato."
+  },
+  {
+    "id": "consiglio-3",
+    "category": "consiglio",
+    "text": "Raffredda il campione prima di misurare il pH: il valore cambia con la temperatura."
+  },
+  {
+    "id": "consiglio-4",
+    "category": "consiglio",
+    "text": "Tieni sempre a portata di mano un secchio di sanitizzante: ogni cosa che tocca il mosto freddo va sanitizzata."
+  },
+  {
+    "id": "consiglio-5",
+    "category": "consiglio",
+    "text": "Raffredda il mosto il più in fretta possibile: meno tempo a temperature tiepide, meno rischi di infezione."
+  },
+  {
+    "id": "consiglio-6",
+    "category": "consiglio",
+    "text": "Ossigena bene il mosto freddo prima di inoculare il lievito: il lievito ringrazierà."
+  },
+  {
+    "id": "consiglio-7",
+    "category": "consiglio",
+    "text": "Controlla la temperatura del mosto, non solo quella della stanza: in piena fermentazione può salire di diversi gradi."
+  },
+  {
+    "id": "consiglio-8",
+    "category": "consiglio",
+    "text": "I primi 3 giorni di fermentazione sono quelli che definiscono il profilo: tieni la temperatura sotto controllo."
+  },
+  {
+    "id": "consiglio-9",
+    "category": "consiglio",
+    "text": "Non aprire il fermentatore solo per curiosità: ogni apertura è un rischio di ossidazione e contaminazione."
+  },
+  {
+    "id": "consiglio-10",
+    "category": "consiglio",
+    "text": "Il gorgogliatore non è un densimetro: l'unico modo per sapere se la fermentazione è finita è misurare la densità."
+  },
+  {
+    "id": "consiglio-11",
+    "category": "consiglio",
+    "text": "Aspetta che la FG sia stabile per almeno due o tre giorni prima di imbottigliare."
+  },
+  {
+    "id": "consiglio-12",
+    "category": "consiglio",
+    "text": "Annota tutto: ciò che non è scritto, non è successo. E BrewPastore è qui apposta!"
+  },
+  {
+    "id": "consiglio-13",
+    "category": "consiglio",
+    "text": "Pesa lo zucchero di priming con una bilancia di precisione, non a cucchiai."
+  },
+  {
+    "id": "consiglio-14",
+    "category": "consiglio",
+    "text": "Sciogli lo zucchero di priming in poca acqua bollita e mescolalo delicatamente alla birra prima di imbottigliare."
+  },
+  {
+    "id": "consiglio-15",
+    "category": "consiglio",
+    "text": "Nel calcolo del priming considera la temperatura massima raggiunta a fine fermentazione: lì si è stabilita la CO₂ residua."
+  },
+  {
+    "id": "consiglio-16",
+    "category": "consiglio",
+    "text": "Lascia circa 2–3 cm di spazio di testa nelle bottiglie."
+  },
+  {
+    "id": "consiglio-17",
+    "category": "consiglio",
+    "text": "Conserva le bottiglie in piedi: il lievito si deposita sul fondo e non sul collo."
+  },
+  {
+    "id": "consiglio-18",
+    "category": "consiglio",
+    "text": "Dopo la rifermentazione, metti le bottiglie al fresco per qualche giorno: la birra diventa più limpida."
+  },
+  {
+    "id": "consiglio-19",
+    "category": "consiglio",
+    "text": "Versa la birra lasciando l'ultimo centimetro di lievito in bottiglia, a meno che non sia una weizen."
+  },
+  {
+    "id": "consiglio-20",
+    "category": "consiglio",
+    "text": "Sciacqua le bottiglie subito dopo averle svuotate: si puliscono molto più facilmente."
+  },
+  {
+    "id": "consiglio-21",
+    "category": "consiglio",
+    "text": "Usa un ponticello o un tubo con valvola per riempire le bottiglie dal fondo, riducendo l'ossidazione."
+  },
+  {
+    "id": "consiglio-22",
+    "category": "consiglio",
+    "text": "Il luppolo in dry hop dà il meglio dopo 2–4 giorni: troppo a lungo può dare note erbacee."
+  },
+  {
+    "id": "consiglio-23",
+    "category": "consiglio",
+    "text": "Fai dry hop a fine fermentazione attiva, o verso la fine, per sfruttare la CO₂ che scaccia l'ossigeno."
+  },
+  {
+    "id": "consiglio-24",
+    "category": "consiglio",
+    "text": "Conserva luppoli e lieviti secchi in frigo o freezer, sottovuoto."
+  },
+  {
+    "id": "consiglio-25",
+    "category": "consiglio",
+    "text": "Il lievito liquido ha una data: controlla la vitalità e prepara uno starter se è vecchio."
+  },
+  {
+    "id": "consiglio-26",
+    "category": "consiglio",
+    "text": "Reidrata il lievito secco in acqua a circa 25–30 °C per 15–30 minuti, se lo preferisci al lancio diretto."
+  },
+  {
+    "id": "consiglio-27",
+    "category": "consiglio",
+    "text": "Un mosto molto denso ha bisogno di più lievito: per birre forti valuta due bustine o uno starter."
+  },
+  {
+    "id": "consiglio-28",
+    "category": "consiglio",
+    "text": "Non buttare il lievito sul fondo del fermentatore: puoi raccoglierlo e riusarlo per la cotta successiva."
+  },
+  {
+    "id": "consiglio-29",
+    "category": "consiglio",
+    "text": "Se il mash pH è troppo alto, l'acido lattico agisce rapidamente: aggiungilo poco per volta e rimisura."
+  },
+  {
+    "id": "consiglio-30",
+    "category": "consiglio",
+    "text": "Le correzioni dell'acqua si calcolano meglio partendo da un'analisi dell'acqua: chiedila al gestore o falla fare."
+  },
+  {
+    "id": "consiglio-31",
+    "category": "consiglio",
+    "text": "Per le birre chiare, un'acqua troppo dura e alcalina va diluita o corretta."
+  },
+  {
+    "id": "consiglio-32",
+    "category": "consiglio",
+    "text": "Il gesso esalta l'amaro dei luppoli: ottimo per IPA e pale ale, da evitare nelle birre delicate."
+  },
+  {
+    "id": "consiglio-33",
+    "category": "consiglio",
+    "text": "Il cloruro di calcio dà rotondità: è amico delle NEIPA e delle birre maltate."
+  },
+  {
+    "id": "consiglio-34",
+    "category": "consiglio",
+    "text": "Controlla sempre la densità pre-boil: se è bassa puoi allungare la bollitura o aggiungere estratto."
+  },
+  {
+    "id": "consiglio-35",
+    "category": "consiglio",
+    "text": "Una bollitura di 60 minuti basta per la maggior parte delle birre; per malti Pilsner molti preferiscono 90 minuti."
+  },
+  {
+    "id": "consiglio-36",
+    "category": "consiglio",
+    "text": "Tieni il coperchio della pentola sollevato in bollitura, per far evaporare il DMS."
+  },
+  {
+    "id": "consiglio-37",
+    "category": "consiglio",
+    "text": "Aggiungi l'Irish moss o il Whirlfloc negli ultimi 10–15 minuti di bollitura."
+  },
+  {
+    "id": "consiglio-38",
+    "category": "consiglio",
+    "text": "Le prime cotte di una nuova ricetta servono a calibrare l'impianto: confronta efficienza e volumi reali con quelli previsti."
+  },
+  {
+    "id": "consiglio-39",
+    "category": "consiglio",
+    "text": "Calcola la tua efficienza reale ad ogni cotta: dopo qualche batch le ricette diventeranno precisissime."
+  },
+  {
+    "id": "consiglio-40",
+    "category": "consiglio",
+    "text": "Pesa i grani due volte: un errore di 500 g cambia l'OG in modo significativo."
+  },
+  {
+    "id": "consiglio-41",
+    "category": "consiglio",
+    "text": "Macina i malti poco prima della cotta: il malto macinato si ossida e perde freschezza."
+  },
+  {
+    "id": "consiglio-42",
+    "category": "consiglio",
+    "text": "Per un mash stabile, preriscalda la pentola o il tino prima di aggiungere acqua e grani."
+  },
+  {
+    "id": "consiglio-43",
+    "category": "consiglio",
+    "text": "L'impasto va mescolato bene per evitare grumi di farina secca (\"dough balls\")."
+  },
+  {
+    "id": "consiglio-44",
+    "category": "consiglio",
+    "text": "Fai una prova dello iodio se hai dubbi sulla conversione: se diventa blu-nera c'è ancora amido."
+  },
+  {
+    "id": "consiglio-45",
+    "category": "consiglio",
+    "text": "Usa una lista di controllo stampata il giorno della cotta: niente dimenticanze su luppoli e tempi."
+  },
+  {
+    "id": "consiglio-46",
+    "category": "consiglio",
+    "text": "Prepara tutti gli ingredienti pesati e divisi prima di accendere il fuoco (\"mise en place\" del birraio)."
+  },
+  {
+    "id": "consiglio-47",
+    "category": "consiglio",
+    "text": "Non riempire il fermentatore fino all'orlo: lascia spazio al krausen, o finirà nel gorgogliatore."
+  },
+  {
+    "id": "consiglio-48",
+    "category": "consiglio",
+    "text": "Se fermenti caldo, una blow-off tube ti salva da un soffitto ricoperto di schiuma."
+  },
+  {
+    "id": "consiglio-49",
+    "category": "consiglio",
+    "text": "Un fermentatore in un bagno d'acqua con una bottiglia congelata è il frigo da fermentazione più economico."
+  },
+  {
+    "id": "consiglio-50",
+    "category": "consiglio",
+    "text": "Per le lager, il riposo del diacetile a 18–20 °C per 2–3 giorni a fine fermentazione fa miracoli."
+  },
+  {
+    "id": "consiglio-51",
+    "category": "consiglio",
+    "text": "Fai un cold crash di 2–3 giorni prima dell'imbottigliamento per una birra più limpida."
+  },
+  {
+    "id": "consiglio-52",
+    "category": "consiglio",
+    "text": "Durante il cold crash il fermentatore può risucchiare l'acqua del gorgogliatore: occhio all'aria e al sanitizzante."
+  },
+  {
+    "id": "consiglio-53",
+    "category": "consiglio",
+    "text": "Ogni guarnizione e rubinetto va smontato e pulito: è lì che si nascondono le infezioni."
+  },
+  {
+    "id": "consiglio-54",
+    "category": "consiglio",
+    "text": "Non usare spugne abrasive sulla plastica dei fermentatori: i graffi ospitano batteri."
+  },
+  {
+    "id": "consiglio-55",
+    "category": "consiglio",
+    "text": "Il PBW o il percarbonato sono ottimi per pulire: ammollo in acqua calda e lo sporco viene via da solo."
+  },
+  {
+    "id": "consiglio-56",
+    "category": "consiglio",
+    "text": "Assaggia la birra a ogni misura di densità: impari tantissimo su come evolve."
+  },
+  {
+    "id": "consiglio-57",
+    "category": "consiglio",
+    "text": "Tieni un campione della birra finita da riassaggiare dopo qualche mese: scoprirai come invecchia."
+  },
+  {
+    "id": "consiglio-58",
+    "category": "consiglio",
+    "text": "Cambia una sola variabile per volta tra due cotte della stessa ricetta: solo così capisci cosa ha fatto la differenza."
+  },
+  {
+    "id": "consiglio-59",
+    "category": "consiglio",
+    "text": "Fai assaggiare la birra alla cieca agli amici: il giudizio sarà più sincero."
+  },
+  {
+    "id": "consiglio-60",
+    "category": "consiglio",
+    "text": "Le birre luppolate vanno bevute fresche: l'aroma del luppolo cala in poche settimane."
+  },
+  {
+    "id": "consiglio-61",
+    "category": "consiglio",
+    "text": "Le birre scure e forti invece migliorano con qualche mese di cantina."
+  },
+  {
+    "id": "consiglio-62",
+    "category": "consiglio",
+    "text": "Non servire la birra troppo fredda: sotto i 4 °C i sapori si spengono."
+  },
+  {
+    "id": "consiglio-63",
+    "category": "consiglio",
+    "text": "Lava i bicchieri da birra senza brillantante: lascia residui che uccidono la schiuma."
+  },
+  {
+    "id": "consiglio-64",
+    "category": "consiglio",
+    "text": "Sciacqua il bicchiere con acqua fredda prima di versare: la schiuma sarà più fine."
+  },
+  {
+    "id": "consiglio-65",
+    "category": "consiglio",
+    "text": "Etichetta ogni bottiglia con batch e data: tra sei mesi non ricorderai cosa c'è dentro."
+  },
+  {
+    "id": "consiglio-66",
+    "category": "consiglio",
+    "text": "Un tappo dalla corona storta è un tappo che perde: controlla ogni bottiglia dopo la tappatura."
+  },
+  {
+    "id": "consiglio-67",
+    "category": "consiglio",
+    "text": "Tieni una \"bottiglia spia\" in PET: quando è dura come un sasso, le altre sono carbonate."
+  },
+  {
+    "id": "consiglio-68",
+    "category": "consiglio",
+    "text": "Quando una ricetta viene benissimo, duplicala in BrewPastore prima di modificarla."
+  },
+  {
+    "id": "consiglio-69",
+    "category": "consiglio",
+    "text": "Registra anche gli errori: nel diario del batch valgono più dei successi."
+  },
+  {
+    "id": "consiglio-70",
+    "category": "consiglio",
+    "text": "Per un'IPA più secca, abbassa la temperatura di mash di 1–2 gradi o aggiungi un po' di destrosio."
+  },
+  {
+    "id": "consiglio-71",
+    "category": "consiglio",
+    "text": "Per più corpo, alza la temperatura di mash o aggiungi malti destrinici come il Carapils."
+  },
+  {
+    "id": "consiglio-72",
+    "category": "consiglio",
+    "text": "L'avena e il frumento migliorano la tenuta della schiuma."
+  },
+  {
+    "id": "consiglio-73",
+    "category": "consiglio",
+    "text": "Un pizzico di sale (pochi grammi per batch) nella Gose è parte dello stile, non un errore."
+  },
+  {
+    "id": "consiglio-74",
+    "category": "consiglio",
+    "text": "Per sour con Lactobacillus, abbassa prima il pH del mosto sotto 4,5 per scoraggiare batteri indesiderati."
+  },
+  {
+    "id": "consiglio-75",
+    "category": "consiglio",
+    "text": "Tieni attrezzatura separata (tubi, guarnizioni) per le birre acide con batteri e Brettanomyces."
+  },
+  {
+    "id": "consiglio-76",
+    "category": "consiglio",
+    "text": "Le spezie si aggiungono a fine bollitura o in fermentazione, ma sempre con moderazione: si possono aggiungere, non togliere."
+  },
+  {
+    "id": "consiglio-77",
+    "category": "consiglio",
+    "text": "Per la frutta in fermentazione, meglio congelarla prima: le cellule si rompono e rilascia più aroma."
+  },
+  {
+    "id": "consiglio-78",
+    "category": "consiglio",
+    "text": "Usa sempre una pentola abbastanza grande: un boil-over sul fornello è un incubo da pulire."
+  },
+  {
+    "id": "consiglio-79",
+    "category": "consiglio",
+    "text": "Raffreddare il mosto in estate è più lento: prevedi una pompa con acqua ghiacciata nel secondo passaggio."
+  },
+  {
+    "id": "consiglio-80",
+    "category": "consiglio",
+    "text": "Il serpentino di raffreddamento va immerso nel mosto bollente negli ultimi 10 minuti per sanitizzarlo."
+  },
+  {
+    "id": "consiglio-81",
+    "category": "consiglio",
+    "text": "Controlla il volume finale nel fermentatore e annotalo: serve per calcolare costi per litro e priming."
+  },
+  {
+    "id": "consiglio-82",
+    "category": "consiglio",
+    "text": "Ricordati di segnare i kWh consumati: con un contatore da presa scoprirai quanto costa davvero la cotta."
+  },
+  {
+    "id": "consiglio-83",
+    "category": "consiglio",
+    "text": "Confronta i prezzi dei fornitori su BrewPastore: il costo medio ti dirà quando conviene fare scorta."
+  },
+  {
+    "id": "consiglio-84",
+    "category": "consiglio",
+    "text": "Comprare malti base in sacchi da 25 kg di solito abbassa molto il costo per batch."
+  },
+  {
+    "id": "consiglio-85",
+    "category": "consiglio",
+    "text": "Dividi la spesa subito dopo l'acquisto: i conti chiari mantengono l'amicizia e la birra."
+  },
+  {
+    "id": "consiglio-86",
+    "category": "consiglio",
+    "text": "Il kit di base perfetto: pentola, fermentatore, densimetro, termometro, sanitizzante. Il resto viene dopo."
+  },
+  {
+    "id": "consiglio-87",
+    "category": "consiglio",
+    "text": "Un buon termometro digitale è l'investimento più sottovalutato dall'homebrewer."
+  },
+  {
+    "id": "consiglio-88",
+    "category": "consiglio",
+    "text": "Tieni il pH-metro con la sonda sempre umida nella soluzione di conservazione, non in acqua distillata."
+  },
+  {
+    "id": "consiglio-89",
+    "category": "consiglio",
+    "text": "Calibra il pH-metro con le soluzioni tampone 4 e 7 prima di ogni cotta importante."
+  },
+  {
+    "id": "consiglio-90",
+    "category": "consiglio",
+    "text": "Non lasciare la birra sul fondo di lievito per mesi: l'autolisi può dare sapori di carne e brodo."
+  },
+  {
+    "id": "consiglio-91",
+    "category": "consiglio",
+    "text": "Per un travaso senza ossigeno, flussa il fermentatore di destinazione con CO₂ se ce l'hai."
+  },
+  {
+    "id": "consiglio-92",
+    "category": "consiglio",
+    "text": "Una ricetta semplice fatta bene batte una ricetta complicata fatta male."
+  },
+  {
+    "id": "consiglio-93",
+    "category": "consiglio",
+    "text": "Pochi malti, un luppolo, un lievito: le ricette SMaSH sono ottime per imparare a conoscere gli ingredienti."
+  },
+  {
+    "id": "consiglio-94",
+    "category": "consiglio",
+    "text": "Assaggia i malti crudi prima di usarli: ti danno un'idea di cosa porteranno alla birra."
+  },
+  {
+    "id": "consiglio-95",
+    "category": "consiglio",
+    "text": "Strofina un pellet di luppolo tra le mani e annusalo: è il modo migliore per capirne l'aroma."
+  },
+  {
+    "id": "consiglio-96",
+    "category": "consiglio",
+    "text": "Rispetta i tempi di maturazione delle lager: la pazienza è l'ingrediente più costoso."
+  },
+  {
+    "id": "consiglio-97",
+    "category": "consiglio",
+    "text": "Quando sei in dubbio, aspetta. La birra quasi mai peggiora per qualche giorno in più in fermentatore."
+  },
+  {
+    "id": "consiglio-98",
+    "category": "consiglio",
+    "text": "Se la fermentazione non parte entro 48 ore, controlla temperatura e data del lievito prima di preoccuparti."
+  },
+  {
+    "id": "consiglio-99",
+    "category": "consiglio",
+    "text": "Non tutte le velature sono infezioni: lievito e proteine in sospensione sono normali nelle prime settimane."
+  },
+  {
+    "id": "consiglio-100",
+    "category": "consiglio",
+    "text": "Una pellicola bianca e increspata sulla birra è un pellicle: segno di microrganismi selvaggi, valuta se imbottigliare."
+  },
+  {
+    "id": "consiglio-101",
+    "category": "consiglio",
+    "text": "Fai sempre una foto al densimetro: è la prova regina quando i ricordi divergono."
+  },
+  {
+    "id": "consiglio-102",
+    "category": "consiglio",
+    "text": "Per le birre da invecchiare, usa bottiglie scure e tappi nuovi."
+  },
+  {
+    "id": "consiglio-103",
+    "category": "consiglio",
+    "text": "Il frigo del garage può diventare un'ottima camera di fermentazione con un termostato esterno."
+  },
+  {
+    "id": "consiglio-104",
+    "category": "consiglio",
+    "text": "Pianifica le cotte a ritroso dalla data in cui vuoi berle: una lager per Natale va fatta a ottobre."
+  },
+  {
+    "id": "consiglio-105",
+    "category": "consiglio",
+    "text": "Ogni cotta è una lezione: la prossima sarà migliore."
+  },
+  {
+    "id": "consiglio-106",
+    "category": "consiglio",
+    "text": "Pulisci subito dopo la cotta, quando sei stanco: domani sarà peggio."
+  },
+  {
+    "id": "storia-1",
+    "category": "storia",
+    "text": "Le prime tracce di produzione di birra risalgono ad almeno 5.000 anni fa in Mesopotamia."
+  },
+  {
+    "id": "storia-2",
+    "category": "storia",
+    "text": "In una grotta vicino ad Haifa, in Israele, sono state trovate tracce di bevande fermentate da cereali di circa 13.000 anni fa."
+  },
+  {
+    "id": "storia-3",
+    "category": "storia",
+    "text": "I lavoratori delle piramidi di Giza ricevevano birra come parte della loro razione quotidiana."
+  },
+  {
+    "id": "storia-4",
+    "category": "storia",
+    "text": "Nell'antico Egitto la birra era così comune da essere usata anche come forma di pagamento."
+  },
+  {
+    "id": "storia-5",
+    "category": "storia",
+    "text": "Il Codice di Hammurabi (circa 1750 a.C.) conteneva norme sulle taverne e sulla vendita della birra."
+  },
+  {
+    "id": "storia-6",
+    "category": "storia",
+    "text": "L'Inno a Ninkasi, del XIX secolo a.C. circa, è considerato una delle più antiche ricette di birra conosciute."
+  },
+  {
+    "id": "storia-7",
+    "category": "storia",
+    "text": "I Sumeri bevevano la birra con lunghe cannucce per evitare i residui di cereali che galleggiavano."
+  },
+  {
+    "id": "storia-8",
+    "category": "storia",
+    "text": "Gli antichi Greci e Romani consideravano la birra una bevanda da \"barbari\", preferendo il vino."
+  },
+  {
+    "id": "storia-9",
+    "category": "storia",
+    "text": "Tacito descrisse i Germani come bevitori di una bevanda ottenuta da orzo e frumento \"corrotta a somiglianza del vino\"."
+  },
+  {
+    "id": "storia-10",
+    "category": "storia",
+    "text": "Nel Medioevo i monasteri furono tra i principali centri di produzione e perfezionamento della birra."
+  },
+  {
+    "id": "storia-11",
+    "category": "storia",
+    "text": "La badessa Ildegarda di Bingen scrisse nel XII secolo del luppolo e delle sue proprietà conservanti."
+  },
+  {
+    "id": "storia-12",
+    "category": "storia",
+    "text": "I primi usi documentati del luppolo nella birra risalgono a monasteri germanici del IX secolo."
+  },
+  {
+    "id": "storia-13",
+    "category": "storia",
+    "text": "Nel Medioevo la birra leggera (\"small beer\") era bevuta anche dai bambini, perché più sicura di molte acque."
+  },
+  {
+    "id": "storia-14",
+    "category": "storia",
+    "text": "La gilda dei birrai di Monaco ha origini antichissime: i birrifici storici della città vantano secoli di storia."
+  },
+  {
+    "id": "storia-15",
+    "category": "storia",
+    "text": "Weihenstephan rivendica il titolo di birrificio più antico al mondo ancora in attività, con origini nel 1040."
+  },
+  {
+    "id": "storia-16",
+    "category": "storia",
+    "text": "Il Reinheitsgebot fu promulgato il 23 aprile 1516 a Ingolstadt dai duchi Guglielmo IV e Ludovico X di Baviera."
+  },
+  {
+    "id": "storia-17",
+    "category": "storia",
+    "text": "Il 23 aprile in Germania si celebra la Giornata della birra tedesca, in ricordo del Reinheitsgebot."
+  },
+  {
+    "id": "storia-18",
+    "category": "storia",
+    "text": "Nel 1553 in Baviera fu vietato produrre birra nei mesi estivi, favorendo le lager fermentate al fresco."
+  },
+  {
+    "id": "storia-19",
+    "category": "storia",
+    "text": "I birrai bavaresi conservavano la birra in cantine scavate e raffreddate con il ghiaccio dei laghi."
+  },
+  {
+    "id": "storia-20",
+    "category": "storia",
+    "text": "I Padri Pellegrini del Mayflower sbarcarono a Plymouth anche perché, secondo un diario, stavano finendo la birra."
+  },
+  {
+    "id": "storia-21",
+    "category": "storia",
+    "text": "Nel 1777 la birreria Bass fu fondata a Burton-on-Trent, diventando un simbolo delle pale ale inglesi."
+  },
+  {
+    "id": "storia-22",
+    "category": "storia",
+    "text": "Il triangolo rosso di Bass fu uno dei primi marchi registrati nel Regno Unito, nel 1876."
+  },
+  {
+    "id": "storia-23",
+    "category": "storia",
+    "text": "Arthur Guinness firmò nel 1759 un contratto d'affitto di 9.000 anni per il birrificio di St. James's Gate a Dublino."
+  },
+  {
+    "id": "storia-24",
+    "category": "storia",
+    "text": "Nel 1814 a Londra un'enorme cisterna di porter della Meux scoppiò: l'onda di birra uccise otto persone."
+  },
+  {
+    "id": "storia-25",
+    "category": "storia",
+    "text": "Il London Beer Flood del 1814 riversò oltre un milione di litri di birra nelle strade di St Giles."
+  },
+  {
+    "id": "storia-26",
+    "category": "storia",
+    "text": "Il termometro e il densimetro entrarono nei birrifici inglesi alla fine del Settecento, rendendo la produzione più scientifica."
+  },
+  {
+    "id": "storia-27",
+    "category": "storia",
+    "text": "Daniel Wheeler brevettò nel 1817 un tostatore a tamburo che permise di produrre il malto black patent."
+  },
+  {
+    "id": "storia-28",
+    "category": "storia",
+    "text": "L'invenzione della refrigerazione artificiale, con Carl von Linde negli anni 1870, cambiò per sempre la produzione delle lager."
+  },
+  {
+    "id": "storia-29",
+    "category": "storia",
+    "text": "Carl von Linde sviluppò le sue macchine frigorifere anche grazie al sostegno di birrifici come Spaten."
+  },
+  {
+    "id": "storia-30",
+    "category": "storia",
+    "text": "Gabriel Sedlmayr di Spaten e Anton Dreher di Vienna viaggiarono in Inghilterra per studiare le tecniche di maltazione."
+  },
+  {
+    "id": "storia-31",
+    "category": "storia",
+    "text": "Anton Dreher creò lo stile Vienna Lager intorno al 1841."
+  },
+  {
+    "id": "storia-32",
+    "category": "storia",
+    "text": "Il Proibizionismo negli Stati Uniti durò dal 1920 al 1933."
+  },
+  {
+    "id": "storia-33",
+    "category": "storia",
+    "text": "Durante il Proibizionismo molti birrifici americani sopravvissero producendo gelati, malto \"per panificazione\" e bibite."
+  },
+  {
+    "id": "storia-34",
+    "category": "storia",
+    "text": "Nel 1978 il presidente Carter firmò la legge che rese legale l'homebrewing a livello federale negli Stati Uniti."
+  },
+  {
+    "id": "storia-35",
+    "category": "storia",
+    "text": "In Italia la produzione casalinga di birra per uso personale è consentita senza licenza, purché non venga venduta."
+  },
+  {
+    "id": "storia-36",
+    "category": "storia",
+    "text": "La Campaign for Real Ale (CAMRA) nacque nel Regno Unito nel 1971 per difendere le birre tradizionali."
+  },
+  {
+    "id": "storia-37",
+    "category": "storia",
+    "text": "Sierra Nevada Pale Ale, del 1980, ha contribuito a diffondere il luppolo Cascade nel mondo."
+  },
+  {
+    "id": "storia-38",
+    "category": "storia",
+    "text": "Anchor Steam di San Francisco è spesso considerata una delle pioniere della rinascita della birra artigianale americana."
+  },
+  {
+    "id": "storia-39",
+    "category": "storia",
+    "text": "Fritz Maytag rilevò Anchor Brewing nel 1965, salvandola dalla chiusura."
+  },
+  {
+    "id": "storia-40",
+    "category": "storia",
+    "text": "Michael Jackson, il \"Beer Hunter\", con i suoi libri degli anni '70 contribuì a far conoscere gli stili birrari nel mondo."
+  },
+  {
+    "id": "storia-41",
+    "category": "storia",
+    "text": "Il sistema degli stili birrari moderni deve molto al lavoro di Michael Jackson e poi al BJCP."
+  },
+  {
+    "id": "storia-42",
+    "category": "storia",
+    "text": "Il BJCP (Beer Judge Certification Program) nacque negli Stati Uniti nel 1985."
+  },
+  {
+    "id": "storia-43",
+    "category": "storia",
+    "text": "In Belgio la cultura della birra è stata riconosciuta dall'UNESCO come patrimonio culturale immateriale nel 2016."
+  },
+  {
+    "id": "storia-44",
+    "category": "storia",
+    "text": "Westvleteren, una delle birre trappiste più ricercate, è stata a lungo venduta quasi solo all'abbazia su prenotazione."
+  },
+  {
+    "id": "storia-45",
+    "category": "storia",
+    "text": "Orval è prodotta nell'abbazia di Notre-Dame d'Orval, la cui leggenda parla di un anello d'oro restituito da una trota."
+  },
+  {
+    "id": "storia-46",
+    "category": "storia",
+    "text": "Chimay, nel Belgio meridionale, produce birra dal 1862."
+  },
+  {
+    "id": "storia-47",
+    "category": "storia",
+    "text": "La birra Peroni nacque a Vigevano nel 1846, prima di trasferirsi a Roma."
+  },
+  {
+    "id": "storia-48",
+    "category": "storia",
+    "text": "Birra Moretti fu fondata a Udine nel 1859 da Luigi Moretti."
+  },
+  {
+    "id": "storia-49",
+    "category": "storia",
+    "text": "Il \"baffo\" di Birra Moretti deriva da una fotografia scattata negli anni '40 a un signore in una trattoria."
+  },
+  {
+    "id": "storia-50",
+    "category": "storia",
+    "text": "Nel 1842 la birra di Plzeň diventò la prima lager dorata: prima le lager erano scure."
+  },
+  {
+    "id": "storia-51",
+    "category": "storia",
+    "text": "Il vetro trasparente diventò economico nell'Ottocento: le birre dorate divennero \"belle da vedere\" e conquistarono il mondo."
+  },
+  {
+    "id": "storia-52",
+    "category": "storia",
+    "text": "Fino all'Ottocento gran parte della birra si beveva da boccali opachi di peltro, ceramica o legno."
+  },
+  {
+    "id": "storia-53",
+    "category": "storia",
+    "text": "Nella Londra del Settecento la porter era la birra più bevuta e veniva invecchiata in enormi tini."
+  },
+  {
+    "id": "storia-54",
+    "category": "storia",
+    "text": "Gli inglesi chiamavano \"entire\" la porter ottenuta da un unico mosto, invece di miscelare birre diverse."
+  },
+  {
+    "id": "storia-55",
+    "category": "storia",
+    "text": "Le prime IPA arrivavano in India dopo mesi di viaggio intorno al Capo di Buona Speranza."
+  },
+  {
+    "id": "storia-56",
+    "category": "storia",
+    "text": "George Hodgson, birraio di Bow a Londra, fu tra i primi a esportare pale ale in India nel Settecento."
+  },
+  {
+    "id": "storia-57",
+    "category": "storia",
+    "text": "I vichinghi bevevano birra e idromele: nella mitologia norrena il Valhalla è pieno di bevande."
+  },
+  {
+    "id": "storia-58",
+    "category": "storia",
+    "text": "Nel Medioevo in Inghilterra gli \"ale-conner\" erano ispettori incaricati di controllare qualità e prezzo della birra."
+  },
+  {
+    "id": "storia-59",
+    "category": "storia",
+    "text": "In molte città medievali il birraio era spesso una donna: le \"alewives\" producevano e vendevano la birra."
+  },
+  {
+    "id": "storia-60",
+    "category": "storia",
+    "text": "Nel 1857 Louis Pasteur iniziò a dimostrare che la fermentazione è opera di microrganismi viventi."
+  },
+  {
+    "id": "storia-61",
+    "category": "storia",
+    "text": "Eduard Buchner ricevette il Nobel per la chimica nel 1907 per aver dimostrato la fermentazione senza cellule vive."
+  },
+  {
+    "id": "storia-62",
+    "category": "storia",
+    "text": "La parola \"enzima\" fu coniata nel 1877 da Wilhelm Kühne e significa \"nel lievito\"."
+  },
+  {
+    "id": "storia-63",
+    "category": "storia",
+    "text": "I Celti producevano birra di frumento e orzo già prima della conquista romana."
+  },
+  {
+    "id": "storia-64",
+    "category": "storia",
+    "text": "Plinio il Vecchio cita una pianta, probabilmente il luppolo, come ortaggio: i germogli si mangiavano."
+  },
+  {
+    "id": "storia-65",
+    "category": "storia",
+    "text": "I germogli di luppolo selvatico, i \"bruscandoli\", sono ancora oggi un ingrediente di risotti e frittate in Veneto."
+  },
+  {
+    "id": "storia-66",
+    "category": "storia",
+    "text": "Il primo birrificio industriale in Italia si sviluppò nel XIX secolo soprattutto nel Nord, vicino all'arco alpino."
+  },
+  {
+    "id": "storia-67",
+    "category": "storia",
+    "text": "Nel Seicento in Inghilterra i salari dei lavoratori agricoli includevano spesso una razione di birra."
+  },
+  {
+    "id": "storia-68",
+    "category": "storia",
+    "text": "Durante la Seconda guerra mondiale la birra fu considerata un bene essenziale per il morale delle truppe britanniche."
+  },
+  {
+    "id": "storia-69",
+    "category": "storia",
+    "text": "La prima birra in lattina venduta fu prodotta dalla Krueger Brewing Company del New Jersey nel 1935."
+  },
+  {
+    "id": "proverbio-1",
+    "category": "proverbio",
+    "text": "Chi sanitizza bene, imbottiglia meglio."
+  },
+  {
+    "id": "proverbio-2",
+    "category": "proverbio",
+    "text": "Mosto che bolle non teme infezione; mosto tiepido sì."
+  },
+  {
+    "id": "proverbio-3",
+    "category": "proverbio",
+    "text": "La pazienza del birraio si misura in settimane, non in giorni."
+  },
+  {
+    "id": "proverbio-4",
+    "category": "proverbio",
+    "text": "Densità stabile, birraio tranquillo."
+  },
+  {
+    "id": "proverbio-5",
+    "category": "proverbio",
+    "text": "Chi ha fretta di imbottigliare, raccoglie vetri."
+  },
+  {
+    "id": "proverbio-6",
+    "category": "proverbio",
+    "text": "Il lievito fa la birra, il birraio fa solo il mosto."
+  },
+  {
+    "id": "proverbio-7",
+    "category": "proverbio",
+    "text": "Senza acqua buona non c'è birra buona."
+  },
+  {
+    "id": "proverbio-8",
+    "category": "proverbio",
+    "text": "Un malto fresco vale più di dieci ricette."
+  },
+  {
+    "id": "proverbio-9",
+    "category": "proverbio",
+    "text": "Cotta annotata, cotta ripetibile."
+  },
+  {
+    "id": "proverbio-10",
+    "category": "proverbio",
+    "text": "Chi misura il pH non teme l'astringenza."
+  },
+  {
+    "id": "proverbio-11",
+    "category": "proverbio",
+    "text": "Meglio un giorno in più in fermentatore che una bottiglia in meno sullo scaffale."
+  },
+  {
+    "id": "proverbio-12",
+    "category": "proverbio",
+    "text": "Il fondo del fermentatore non si beve, si ricicla."
+  },
+  {
+    "id": "proverbio-13",
+    "category": "proverbio",
+    "text": "Luppolo in bollitura amareggia, luppolo a freddo profuma."
+  },
+  {
+    "id": "proverbio-14",
+    "category": "proverbio",
+    "text": "Ogni birra ha il suo tempo, come ogni stagione ha il suo stile."
+  },
+  {
+    "id": "proverbio-15",
+    "category": "proverbio",
+    "text": "D'estate saison, d'inverno stout, e il birraio è contento in ogni stagione."
+  },
+  {
+    "id": "proverbio-16",
+    "category": "proverbio",
+    "text": "Pulisci oggi, cotta serena domani."
+  },
+  {
+    "id": "proverbio-17",
+    "category": "proverbio",
+    "text": "Chi travasa con l'ossigeno, beve cartone."
+  },
+  {
+    "id": "proverbio-18",
+    "category": "proverbio",
+    "text": "La schiuma è la corona della birra: va conquistata, non spruzzata."
+  },
+  {
+    "id": "proverbio-19",
+    "category": "proverbio",
+    "text": "Una birra condivisa è una birra raddoppiata."
+  },
+  {
+    "id": "proverbio-20",
+    "category": "proverbio",
+    "text": "Tre soci, un fermentatore: tutti contenti se i conti sono chiari."
+  },
+  {
+    "id": "proverbio-21",
+    "category": "proverbio",
+    "text": "Patti chiari, birra lunga."
+  },
+  {
+    "id": "proverbio-22",
+    "category": "proverbio",
+    "text": "Chi divide la spesa, moltiplica gli amici."
+  },
+  {
+    "id": "proverbio-23",
+    "category": "proverbio",
+    "text": "Conto saldato, brindisi meritato."
+  },
+  {
+    "id": "proverbio-24",
+    "category": "proverbio",
+    "text": "Il birraio saggio segna, il birraio stolto ricorda."
+  },
+  {
+    "id": "proverbio-25",
+    "category": "proverbio",
+    "text": "Dove c'è birra fatta in casa, c'è casa."
+  },
+  {
+    "id": "proverbio-26",
+    "category": "proverbio",
+    "text": "La miglior birra è quella che hai fatto tu, la seconda è quella che ti offrono."
+  },
+  {
+    "id": "proverbio-27",
+    "category": "proverbio",
+    "text": "Chi non assaggia, non impara."
+  },
+  {
+    "id": "proverbio-28",
+    "category": "proverbio",
+    "text": "Mosto ben raffreddato, lievito fortunato."
+  },
+  {
+    "id": "proverbio-29",
+    "category": "proverbio",
+    "text": "Lievito felice, birra felice."
+  },
+  {
+    "id": "proverbio-30",
+    "category": "proverbio",
+    "text": "Il termometro non mente, il birraio a volte sì."
+  },
+  {
+    "id": "proverbio-31",
+    "category": "proverbio",
+    "text": "Ricetta semplice, risultato sincero."
+  },
+  {
+    "id": "proverbio-32",
+    "category": "proverbio",
+    "text": "Non c'è IPA senza luppolo, né birraio senza dubbi."
+  },
+  {
+    "id": "proverbio-33",
+    "category": "proverbio",
+    "text": "Il malto dà l'anima, il luppolo il carattere, il lievito la personalità."
+  },
+  {
+    "id": "proverbio-34",
+    "category": "proverbio",
+    "text": "Birra giovane, giudizio sospeso."
+  },
+  {
+    "id": "proverbio-35",
+    "category": "proverbio",
+    "text": "Lager di fretta, lager imperfetta."
+  },
+  {
+    "id": "proverbio-36",
+    "category": "proverbio",
+    "text": "Al freddo la lager si affina, al caldo il birraio si agita."
+  },
+  {
+    "id": "proverbio-37",
+    "category": "proverbio",
+    "text": "Chi semina orzo raccoglie birra."
+  },
+  {
+    "id": "proverbio-38",
+    "category": "proverbio",
+    "text": "Bollitura scoperta, DMS sconfitto."
+  },
+  {
+    "id": "proverbio-39",
+    "category": "proverbio",
+    "text": "Il gorgogliatore chiacchiera, il densimetro parla."
+  },
+  {
+    "id": "proverbio-40",
+    "category": "proverbio",
+    "text": "Bottiglia scura, birra sicura."
+  },
+  {
+    "id": "proverbio-41",
+    "category": "proverbio",
+    "text": "Tappo storto, birra piatta."
+  },
+  {
+    "id": "proverbio-42",
+    "category": "proverbio",
+    "text": "Spazio di testa giusto, carbonazione giusta."
+  },
+  {
+    "id": "proverbio-43",
+    "category": "proverbio",
+    "text": "Chi imbottiglia sporco, beve aceto."
+  },
+  {
+    "id": "proverbio-44",
+    "category": "proverbio",
+    "text": "Il primo sorso è dell'occhio, il secondo del naso, il terzo del cuore."
+  },
+  {
+    "id": "proverbio-45",
+    "category": "proverbio",
+    "text": "Birra fatta con amore, non ha bisogno di filtri."
+  },
+  {
+    "id": "proverbio-46",
+    "category": "proverbio",
+    "text": "Meglio un luppolo fresco oggi che un sacco vecchio domani."
+  },
+  {
+    "id": "proverbio-47",
+    "category": "proverbio",
+    "text": "Ogni errore è un ingrediente della prossima cotta."
+  },
+  {
+    "id": "proverbio-48",
+    "category": "proverbio",
+    "text": "Chi ha il malto ha il pane, chi ha il luppolo ha la festa."
+  },
+  {
+    "id": "proverbio-49",
+    "category": "proverbio",
+    "text": "Una cotta al mese toglie la malinconia di torno."
+  },
+  {
+    "id": "proverbio-50",
+    "category": "proverbio",
+    "text": "Dove finisce la cotta, comincia l'attesa."
+  },
+  {
+    "id": "proverbio-51",
+    "category": "proverbio",
+    "text": "L'attesa del birraio è la gioia del bevitore."
+  },
+  {
+    "id": "proverbio-52",
+    "category": "proverbio",
+    "text": "Il birraio non invecchia: matura."
+  },
+  {
+    "id": "proverbio-53",
+    "category": "proverbio",
+    "text": "Non giudicare una birra dall'etichetta, giudicala dal bicchiere."
+  },
+  {
+    "id": "proverbio-54",
+    "category": "proverbio",
+    "text": "Chi beve birra da solo assaggia, chi la beve in compagnia festeggia."
+  },
+  {
+    "id": "proverbio-55",
+    "category": "proverbio",
+    "text": "Il buon birraio pulisce più di quanto produca."
+  },
+  {
+    "id": "proverbio-56",
+    "category": "proverbio",
+    "text": "Grano macinato oggi, efficienza domani."
+  },
+  {
+    "id": "proverbio-57",
+    "category": "proverbio",
+    "text": "Mash a bassa temperatura, birra secca; mash alto, birra morbida."
+  },
+  {
+    "id": "proverbio-58",
+    "category": "proverbio",
+    "text": "Al birraio non manca mai una scusa per una nuova cotta."
+  },
+  {
+    "id": "proverbio-59",
+    "category": "proverbio",
+    "text": "Una bottiglia aperta è un consiglio, una bottiglia regalata è un'amicizia."
+  },
+  {
+    "id": "proverbio-60",
+    "category": "proverbio",
+    "text": "Se la birra è venuta male, la prossima verrà meglio. Se è venuta bene, rifalla uguale."
+  }
+]

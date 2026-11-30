@@ -1,0 +1,416 @@
+[
+  {
+    "family": "IPA e pale ale",
+    "intro": "Luppolo protagonista: agrumi, resina, frutta tropicale e un amaro deciso che taglia grassi e piccante.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Nachos con guacamole e salsa piccante",
+          "why": "L'amaro e gli agrumi del luppolo reggono il piccante e rinfrescano."
+        },
+        {
+          "name": "Formaggi stagionati (cheddar, pecorino)",
+          "why": "L'amaro taglia il grasso e la sapidità del formaggio, gli aromi resistono al sapore forte."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Pasta al ragù piccante (all'arrabbiata)",
+          "why": "Piatto saporito e piccante: serve una birra con carattere e amaro deciso."
+        },
+        {
+          "name": "Pad thai o noodles speziati",
+          "why": "Lime, coriandolo e peperoncino si sposano con il luppolo agrumato."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Hamburger con cheddar",
+          "why": "L'amaro pulisce il grasso della carne e del formaggio, il malto richiama la crosta grigliata."
+        },
+        {
+          "name": "Pollo piccante alla griglia (alette)",
+          "why": "Il piccante esalta l'amaro e il luppolo rinfresca il palato."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Carrot cake",
+          "why": "Le spezie e la crema al formaggio stanno bene con il luppolo fruttato e la base di malto."
+        },
+        {
+          "name": "Cheesecake al frutto della passione",
+          "why": "I frutti tropicali del dolce richiamano i luppoli americani."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Birre di frumento",
+    "intro": "Morbide e frizzanti, con note di banana, chiodo di garofano o agrumi e coriandolo: amano piatti freschi e speziati.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Insalata di mare",
+          "why": "La scorza d'arancia e il coriandolo esaltano i crostacei come un filo di agrume."
+        },
+        {
+          "name": "Mozzarella di bufala",
+          "why": "La morbidezza del frumento accompagna la cremosità, le bollicine puliscono."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Pasta zucchine e gamberi",
+          "why": "Piatto delicato e fresco come la birra: nessuno dei due copre l'altro."
+        },
+        {
+          "name": "Risotto al limone",
+          "why": "Gli agrumi del piatto richiamano le note fruttate e speziate della birra."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Weisswurst e bretzel",
+          "why": "L'abbinamento bavarese di tradizione: salsiccia delicata e pane salato."
+        },
+        {
+          "name": "Pollo al curry",
+          "why": "Le spezie del curry trovano eco nel chiodo di garofano e nel coriandolo della birra."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Banana split",
+          "why": "La banana richiama gli esteri fruttati del lievito delle weiss."
+        },
+        {
+          "name": "Torta allo yogurt e agrumi",
+          "why": "Dolce soffice e acidulo, perfetto con una birra morbida e frizzante."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Belghe e forti",
+    "intro": "Corpose e alcoliche, con frutta secca, spezie e caramello: vogliono piatti ricchi e formaggi importanti.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Formaggi stagionati a crosta lavata",
+          "why": "Birra potente per formaggi potenti: l'alcol e le spezie reggono il sapore deciso."
+        },
+        {
+          "name": "Paté di fegato con crostini",
+          "why": "Il corpo morbido e le note di frutta secca accompagnano il paté come un vino passito."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Tagliatelle al ragù d'anatra",
+          "why": "Carne grassa e saporita: il corpo e la frutta scura della birra la valorizzano."
+        },
+        {
+          "name": "Gnocchi al gorgonzola e noci",
+          "why": "La dolcezza maltata e le noci si richiamano, l'alcol pulisce la crema."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Carbonade fiamminga",
+          "why": "Il piatto belga per eccellenza, stufato nella birra scura: abbinamento di casa."
+        },
+        {
+          "name": "Cosciotto di agnello alle erbe",
+          "why": "Le spezie e gli esteri del lievito belga stanno bene con l'agnello."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Panettone o pandoro",
+          "why": "Uvetta, canditi e burro trovano eco nella frutta secca e nel caramello delle birre forti."
+        },
+        {
+          "name": "Tarte tatin",
+          "why": "Mele caramellate e birra caramellata: dolce con dolce, intensità pari."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Ambrate e maltate",
+    "intro": "Malto in evidenza (caramello, pane tostato, biscotto) e amaro moderato: perfette con carni e cucina di tradizione.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Tagliere di salumi umbri",
+          "why": "Il malto caramellato addolcisce il sale e le spezie dei salumi."
+        },
+        {
+          "name": "Bruschetta con fegatini",
+          "why": "Il pane tostato della birra richiama la bruschetta, il corpo regge il fegato."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Strangozzi al tartufo",
+          "why": "Le note tostate e di nocciola accompagnano il profumo terroso del tartufo."
+        },
+        {
+          "name": "Lasagne al forno",
+          "why": "Corpo e caramello reggono il ragù e la besciamella senza appesantire."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Porchetta",
+          "why": "Il malto richiama la crosta croccante, le bollicine sgrassano la carne."
+        },
+        {
+          "name": "Arrosto di maiale con patate",
+          "why": "Il caramello della birra fa da salsa alla carne arrosto."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Crostata di mele e cannella",
+          "why": "Mele cotte e cannella trovano eco nel caramello e nel biscotto del malto."
+        },
+        {
+          "name": "Torcolo umbro",
+          "why": "Dolce semplice con uvetta e pinoli, accompagnato dalla morbidezza maltata."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Saison",
+    "intro": "Secche, speziate e molto frizzanti: tra le birre più versatili a tavola, dal pesce alle carni bianche.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Caprino alle erbe",
+          "why": "Le note pepate e erbacee della saison si sposano con il formaggio di capra."
+        },
+        {
+          "name": "Tartare di salmone",
+          "why": "Secca e frizzante, pulisce il grasso del salmone e lo rinfresca."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Risotto allo zafferano",
+          "why": "Lo speziato della birra accompagna lo zafferano senza coprirlo."
+        },
+        {
+          "name": "Pasta pesto e patate",
+          "why": "Le erbe del pesto richiamano le note erbacee del lievito."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Pollo arrosto alle erbe",
+          "why": "Carne delicata e erbe aromatiche: la saison è come un vino bianco secco."
+        },
+        {
+          "name": "Cozze alla marinara",
+          "why": "Abbinamento belga classico: secchezza e bollicine per i molluschi."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Torta di ricotta e limone",
+          "why": "Dolce fresco e poco zuccherato, adatto a una birra secca."
+        },
+        {
+          "name": "Biscotti allo zenzero",
+          "why": "Lo zenzero richiama le spezie della saison."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Chiare e lager",
+    "intro": "Birre leggere, secche e dissetanti: accompagnano piatti delicati senza coprirli e puliscono la bocca.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Fritto misto di verdure",
+          "why": "Le bollicine sgrassano la frittura e la bocca resta pulita a ogni boccone."
+        },
+        {
+          "name": "Prosciutto crudo e melone",
+          "why": "Il malto leggero e dolce richiama il melone, l'amaro delicato bilancia il sale del prosciutto."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Spaghetti alle vongole",
+          "why": "Birra secca e poco amara: non copre il sapore del mare e rinfresca."
+        },
+        {
+          "name": "Risotto agli asparagi",
+          "why": "Le note erbacee dei luppoli nobili si sposano con l'asparago."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Pizza margherita",
+          "why": "L'abbinamento più classico: la birra pulisce mozzarella e olio, il malto richiama la pasta."
+        },
+        {
+          "name": "Frittura di pesce",
+          "why": "Carbonazione vivace e finale secco tolgono l'unto senza coprire il pesce."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Crostata di frutta fresca",
+          "why": "Un dolce leggero e poco zuccherato non sovrasta una birra delicata."
+        },
+        {
+          "name": "Sorbetto al limone",
+          "why": "Freschezza con freschezza: chiude il pasto in modo leggero."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Scure e tostate",
+    "intro": "Caffè, cioccolato e tostato: abbinamenti per affinità con sapori intensi, affumicati e dolci al cacao.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Ostriche",
+          "why": "Abbinamento classico irlandese: la sapidità delle ostriche esalta il tostato della stout."
+        },
+        {
+          "name": "Formaggi erborinati (gorgonzola)",
+          "why": "Il tostato e il dolce del malto bilanciano la forza e la sapidità dell'erborinato."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Pappardelle al ragù di cinghiale",
+          "why": "Sapore selvatico e intenso che regge il corpo e il tostato della birra."
+        },
+        {
+          "name": "Risotto ai funghi porcini",
+          "why": "Le note terrose e tostate si richiamano a vicenda."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Costine di maiale BBQ",
+          "why": "L'affumicato e la salsa dolce si sposano con le note di caffè e caramello bruciato."
+        },
+        {
+          "name": "Stufato di manzo alla birra",
+          "why": "Cotto nella birra scura, ne condivide gli aromi: affinità perfetta."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Torta al cioccolato fondente",
+          "why": "Cioccolato con cioccolato: il tostato della birra esalta il cacao."
+        },
+        {
+          "name": "Tiramisù",
+          "why": "Caffè e cacao del dolce sono gli stessi aromi della stout."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Affumicate",
+    "intro": "Fumo di legno di faggio e malto: si abbinano a carni affumicate e cucina di montagna.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Speck e formaggio affumicato",
+          "why": "Affumicato con affumicato: gli aromi si fondono."
+        },
+        {
+          "name": "Scamorza alla piastra",
+          "why": "Il fumo della birra richiama quello della scamorza."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Canederli allo speck",
+          "why": "Cucina di montagna con speck: il fumo della birra lo esalta."
+        },
+        {
+          "name": "Pasta alla carbonara",
+          "why": "Il guanciale e il pepe reggono una birra affumicata e maltata."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Würstel e crauti",
+          "why": "Tradizione di Bamberga: salsicce e cavolo acido con la Rauchbier."
+        },
+        {
+          "name": "Grigliata mista",
+          "why": "La brace della carne e il fumo della birra si richiamano."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Strudel di mele",
+          "why": "Mela e cannella addolciscono e bilanciano il fumo."
+        },
+        {
+          "name": "Cioccolato fondente al sale",
+          "why": "Fumo, cacao e sale: un abbinamento sorprendente per affinità."
+        }
+      ]
+    }
+  },
+  {
+    "family": "Acide e alla frutta",
+    "intro": "Acidità e frutta: funzionano come un vino frizzante, con piatti grassi da sgrassare e dolci alla frutta.",
+    "dishes": {
+      "antipasto": [
+        {
+          "name": "Burrata con pomodorini",
+          "why": "L'acidità taglia la cremosità della burrata come un filo di aceto."
+        },
+        {
+          "name": "Salmone affumicato",
+          "why": "Acido e affumicato si bilanciano, le bollicine puliscono il grasso."
+        }
+      ],
+      "primo": [
+        {
+          "name": "Risotto ai frutti di bosco",
+          "why": "La frutta del piatto e della birra si richiamano."
+        },
+        {
+          "name": "Insalata di farro con feta",
+          "why": "Piatto fresco e sapido, l'acidità della birra fa da condimento."
+        }
+      ],
+      "secondo": [
+        {
+          "name": "Anatra all'arancia",
+          "why": "Carne grassa e salsa agrumata: l'acidità la sgrassa e la frutta la accompagna."
+        },
+        {
+          "name": "Capesante scottate",
+          "why": "Acidità e freschezza esaltano la dolcezza delle capesante."
+        }
+      ],
+      "dolce": [
+        {
+          "name": "Cheesecake ai frutti rossi",
+          "why": "Frutta rossa con frutta rossa (kriek, framboise): abbinamento per affinità."
+        },
+        {
+          "name": "Panna cotta con coulis di lamponi",
+          "why": "L'acidità alleggerisce la panna e la frutta si richiama."
+        }
+      ]
+    }
+  }
+]
