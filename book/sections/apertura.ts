@@ -22,6 +22,8 @@ export async function apertura(): Promise<string[]> {
       <p>Questo quaderno è pensato per chi fa birra all-grain e vuole ricordarsi tutto: cosa ha messo nel mosto, cosa è successo in fermentazione e com'è venuta la birra nel bicchiere. È quella memoria che trasforma una buona cotta in una cotta ripetibile.</p>
       <h3>Le schede di cotta</h3>
       <p>Ogni cotta ha due pagine affiancate. A sinistra la <b>ricetta e la giornata di cotta</b>: malti, luppoli, acqua, mash, bollitura e densità. A destra il <b>dopo</b>: il diario di fermentazione, l'imbottigliamento e l'assaggio. Ci sono 40 schede: abbastanza per anni di cotte.</p>
+      <h3>Le schede di degustazione</h3>
+      <p>Dopo le schede di cotta trovi 40 schede di degustazione, due per pagina: per le tue birre e per quelle che assaggi in giro. Segni con una crocetta aspetto, schiuma, gusto, amaro, corpo, bollicine e finale, le stesse voci del riquadro di assaggio delle schede di cotta.</p>
       <h3>Il prontuario</h3>
       <p>Formule, tabelle del priming, correzione della densità e conversioni: tutto quello che serve consultare durante la cotta, senza cercare in rete con le mani bagnate.</p>
       <h3>Guida agli stili e birra a tavola</h3>
@@ -41,7 +43,7 @@ export async function apertura(): Promise<string[]> {
       <table><tbody>
       ${[
         ["Prima della cotta: la lista di controllo", "lista"], ["Il prontuario", "prontuario"], ["Guida agli stili", "stili"],
-        ["Birra a tavola", "tavola"], ["Le schede di cotta", "schede"], ["Dieci ricette Luppol", "ricette"],
+        ["Birra a tavola", "tavola"], ["Le schede di cotta", "schede"], ["Le schede di degustazione", "degustazioni"], ["Dieci ricette Luppol", "ricette"],
         ["Indice delle cotte", "indice-cotte"], ["I miei consigli", "consigli"], ["Note", "note"],
       ].map(([t, k]) => `<tr><td>${t}</td><td class="n">{{TOC:${k}}}</td></tr>`).join("")}
       </tbody></table>`),

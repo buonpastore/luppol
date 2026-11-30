@@ -34,6 +34,12 @@ export const blankTable = (heads: string[], rows: number, widths?: string[]) =>
   `<table class="blank"><thead><tr>${heads.map((h, i) => `<th${widths?.[i] ? ` style="width:${widths[i]}"` : ""}>${h}</th>`).join("")}</tr></thead><tbody>${
     `<tr>${heads.map(() => "<td></td>").join("")}</tr>`.repeat(rows)
   }</tbody></table>`;
+/** Scala con crocetta: tre parole di riferimento sotto una linea con tacche. */
+export const scale = (label: string, anchors: readonly string[]) =>
+  `<div class="sc"><b>${label}</b><div><div class="track"></div><div class="anchors">${anchors.map((a) => `<span>${a}</span>`).join("")}</div></div></div>`;
+export const checkbox = (label: string) => `<span class="cb"><i></i>${label}</span>`;
+/** Cinque cerchi da colorare per il voto. */
+export const stars = () => `<span class="stars">${"<i></i>".repeat(5)}</span>`;
 export const lines = (n: number) => `<div class="lines">${"<div></div>".repeat(n)}</div>`;
 
 const req = createRequire(import.meta.url);
@@ -89,6 +95,14 @@ table.blank td { height: 0.24in; }
 .stats b { display: block; font-size: 6.5pt; letter-spacing: 0.06em; text-transform: uppercase; color: #555; }
 .scale { letter-spacing: 1pt; font-size: 9pt; white-space: nowrap; }
 .center { text-align: center; }
+.scales { display: grid; grid-template-columns: 1fr 1fr; gap: 0.05in 0.25in; margin: 0.04in 0 0.08in; }
+.sc { display: grid; grid-template-columns: 0.72in 1fr; align-items: end; gap: 6pt; }
+.sc b { font-size: 8pt; font-weight: 600; padding-bottom: 9pt; }
+.track { height: 9pt; border-bottom: 0.8pt solid #333; background: linear-gradient(#333,#333) 0 100%/0.8pt 6pt no-repeat, linear-gradient(#333,#333) 25% 100%/0.6pt 4pt no-repeat, linear-gradient(#333,#333) 50% 100%/0.8pt 6pt no-repeat, linear-gradient(#333,#333) 75% 100%/0.6pt 4pt no-repeat, linear-gradient(#333,#333) 100% 100%/0.8pt 6pt no-repeat; }
+.anchors { display: flex; justify-content: space-between; font-size: 6.8pt; color: #444; margin-top: 1pt; }
+.cb { display: inline-flex; align-items: center; gap: 3pt; margin-right: 10pt; font-size: 8.5pt; }
+.cb i, .stars i { display: inline-block; width: 8pt; height: 8pt; border: 0.8pt solid #111; }
+.stars i { border-radius: 50%; width: 10pt; height: 10pt; margin-right: 4pt; }
 .title-page .body { justify-content: center; align-items: center; text-align: center; }
 `;
 }

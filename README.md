@@ -1,6 +1,6 @@
 # Luppol: Diario di cotta + app luppol.it
 
-Il libro *Diario di cotta. Il quaderno dell'homebrewer* (Amazon KDP, cartaceo 7×10, bianco e nero)
+Il libro *Diario di cotta. Il quaderno dell'homebrewer* (Amazon KDP, cartaceo 7×10, bianco e nero, 166 pagine: schede di cotta e di degustazione)
 e l'app gratuita che lo accompagna (luppol.it) nascono dagli **stessi dati**.
 Si corregge un valore in un punto solo e cambiano entrambi.
 
@@ -80,7 +80,8 @@ Il build **si ferma** se un testo esce dalla pagina e ti dice quale pagina. In q
 
 ### Pubblicare su Amazon KDP (kdp.amazon.com)
 - [ ] Nuovo **libro cartaceo**. Titolo `Diario di cotta`, sottotitolo `Il quaderno dell'homebrewer`, autore/editore `Luppol`, lingua italiano.
-- [ ] **Parole chiave** (7): `birra fatta in casa`, `homebrewing`, `all grain`, `diario birra`, `quaderno ricette birra`, `regalo birraio`, `birra artigianale`.
+- [ ] **Parole chiave** (7): `birra fatta in casa`, `homebrewing`, `all grain`, `quaderno ricette birra`, `degustazione birra`, `regalo birraio`, `birra artigianale`.
+- [ ] Facoltativo: nel sottotitolo KDP puoi scrivere *Il quaderno dell'homebrewer — schede di cotta e di degustazione*, che aiuta nelle ricerche (in copertina resta il sottotitolo breve).
 - [ ] **Categorie** (KDP ne propone una lista: scegli le più vicine), per esempio *Cooking / Beverages / Beer* e una categoria hobby/fai da te.
 - [ ] **ISBN** gratuito di KDP.
 - [ ] Stampa: **bianco e nero, carta bianca, 7 × 10 in (17,78 × 25,4 cm), senza abbondanza**; copertina **opaca**.

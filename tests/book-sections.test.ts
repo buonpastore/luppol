@@ -20,11 +20,11 @@ describe("sezioni del libro", () => {
     expect(chiusura().length).toBe(6);
   });
 
-  it("il totale è pari e tra 145 e 156 pagine", async () => {
+  it("il totale è pari e tra 160 e 170 pagine", async () => {
     const pages = await allPages();
     expect(pages.length % 2).toBe(0);
-    expect(pages.length).toBeGreaterThanOrEqual(145);
-    expect(pages.length).toBeLessThanOrEqual(156);
+    expect(pages.length).toBeGreaterThanOrEqual(160);
+    expect(pages.length).toBeLessThanOrEqual(170);
   });
 
   it("ogni pagina è una sola .page", async () => {

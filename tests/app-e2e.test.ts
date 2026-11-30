@@ -47,4 +47,10 @@ describe("app luppol.it", () => {
     await p.goto(`${URL}/stili/kolsch`);
     await expect(p.getByRole("heading", { level: 1 }).textContent()).resolves.toContain("Kölsch");
   });
+
+  it("la pagina del libro cita le schede di degustazione", async () => {
+    const p = await browser.newPage();
+    await p.goto(`${URL}/libro`);
+    await expect(p.locator("main").textContent()).resolves.toContain("schede di degustazione");
+  });
 });

@@ -39,9 +39,10 @@ export async function coverHtml(pages: number): Promise<string> {
     <div class="back">
       <div class="brand">${BRAND.toUpperCase()}</div>
       <h2 style="color:${CREAM};border-color:${HOP};font-size:20pt;margin-top:0.15in">Ogni cotta merita di essere ricordata</h2>
-      <p>Cosa hai messo nel mosto, a che temperatura ha fermentato, com'era nel bicchiere. ${TITLE} è il quaderno per chi fa birra all-grain e vuole ripetere le cotte riuscite e capire quelle sbagliate.</p>
+      <p>Cosa hai messo nel mosto, a che temperatura ha fermentato, com'era nel bicchiere. ${TITLE} è il quaderno per chi fa birra all-grain e vuole ripetere le cotte riuscite, capire quelle sbagliate e annotare ogni birra assaggiata.</p>
       <ul>
         <li>40 schede di cotta su due pagine: ricetta, giornata di cotta, fermentazione, imbottigliamento e assaggio</li>
+        <li>40 schede di degustazione, per le tue birre e per quelle che assaggi in giro</li>
         <li>Prontuario: formule, priming, correzione della densità, pH, malti, lieviti</li>
         <li>Guida a 47 stili con densità, alcol, amaro, colore e carbonazione</li>
         <li>Birra a tavola: abbinamenti per ogni portata</li>
@@ -56,7 +57,7 @@ export async function coverHtml(pages: number): Promise<string> {
       <h1>${TITLE}</h1>
       <div class="sub">${SUBTITLE}</div>
       <div class="hop">${hopSvg(3.2, CREAM, INK)}</div>
-      <div class="bullets">40 SCHEDE · PRONTUARIO · 47 STILI · 10 RICETTE</div>
+      <div class="bullets">40 COTTE · 40 DEGUSTAZIONI · 47 STILI · 10 RICETTE</div>
     </div>
   </div>`;
   return `<!doctype html><html lang="it"><head><meta charset="utf-8"><style>${css}</style></head><body>${body}</body></html>`;

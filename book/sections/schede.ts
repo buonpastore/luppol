@@ -1,5 +1,6 @@
 import { quotes } from "../../shared/data";
-import { blankTable, esc, field, lines, page, row } from "../layout";
+import { blankTable, esc, field, lines, page, row, stars } from "../layout";
+import { aromaRow, tastingScales } from "./degustazioni";
 
 export const SCHEDE = 40;
 
@@ -30,9 +31,9 @@ function right(n: number) {
     ${row(field("Zucchero g"), field("Volumi CO₂".replace("₂", "<sub>2</sub>")), field("Bottiglie 33 cl"), field("Bottiglie 66 cl"))}
     <h3>Assaggio</h3>
     ${row(field("Data"), field("Temperatura di servizio"))}
-    <table><tbody>${["Aspetto", "Aroma", "Gusto", "Corpo e bocca"].map((k) =>
-      `<tr><th style="width:1.1in">${k}</th><td class="scale" style="width:1.3in">1 · 2 · 3 · 4 · 5</td><td></td></tr>`).join("")}</tbody></table>
-    ${row(field("Voto finale /10", "1.6in"), field("La rifarei? Sì / No / Con modifiche"))}
+    ${tastingScales()}
+    ${aromaRow()}
+    <div class="frow" style="align-items:center"><em style="font-style:normal;font-size:7.5pt;font-weight:600;margin-right:6pt">Voto</em>${stars()}<span style="flex:1"></span>${field("La rifarei? Sì / No / Con modifiche", "3.4in")}</div>
     <h3>Cosa cambierei la prossima volta</h3>${lines(5)}`, { footer: esc(q.text) });
 }
 

@@ -132,3 +132,11 @@ Il codice dei calcolatori si **copia** da BrewPastore e si adatta. Pubblicazione
 
 Grafica esatta (font, filetti, icone), disposizione fine dei campi nelle schede, testo della descrizione
 Amazon e delle parole chiave, struttura interna del codice.
+
+## Aggiunta del 30/11/2026 — schede di degustazione (approvata da Stefano)
+
+- **40 schede di degustazione, due per pagina (20 pagine)**, dopo le schede di cotta e prima delle ricette. Valgono sia per le birre fatte in casa sia per quelle assaggiate altrove: campo "Birrificio / Cotta n°".
+- Parametri presi dalla sezione Degustazioni di BrewPastore. Voto da 1 a 5 stelle, data, temperatura di servizio. Scale con crocetta e tre parole di riferimento: Aspetto (Limpida · Velata · Torbida), Schiuma (Scarsa · Persistente · Cremosa), Gusto (Secco · Equilibrato · Dolce), Amaro (Basso · Medio · Alto), Corpo (Leggero · Medio · Pieno), Bollicine (Poche · Giuste · Tante), Finale (Corto · Medio · Lungo). Aroma a caselle (Luppolato, Maltato, Fruttato, Speziato) + note. Poi Abbinamenti e Note generali.
+- Le stesse scale sostituiscono la tabella 1–5 nel riquadro "Assaggio" delle schede di cotta.
+- Le schede di degustazione sono citate in copertina (fronte e retro), in "Come usare questo diario", nell'indice, nell'app (pagina del libro) e nelle parole chiave KDP.
+- Il libro passa a **166 pagine**.
