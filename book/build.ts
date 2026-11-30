@@ -37,6 +37,33 @@ export async function renderPdf(pages: string[], outFile: string): Promise<strin
   }
 }
 
+/** Quanto è piena ogni pagina (0–1): altezza occupata dal contenuto sull'altezza utile. */
+export async function measureFill(pages: string[]): Promise<number[]> {
+  const browser = await chromium.launch();
+  try {
+    const tab = await browser.newPage();
+    const dir = resolve("out");
+    mkdirSync(dir, { recursive: true });
+    const html = join(dir, "misura.html");
+    writeFileSync(html, htmlDoc(pages.join("\n")));
+    await tab.goto(pathToFileURL(html).href);
+    await tab.evaluate(() => document.fonts.ready);
+    return await tab.evaluate(() =>
+      [...document.querySelectorAll<HTMLElement>(".page > .body")].map((body) => {
+        const top = body.getBoundingClientRect().top;
+        let bottom = top;
+        body.querySelectorAll<HTMLElement>("*").forEach((el) => {
+          const r = el.getBoundingClientRect();
+          if (r.height > 0 && r.width > 0) bottom = Math.max(bottom, r.bottom);
+        });
+        return (bottom - top) / body.clientHeight;
+      }),
+    );
+  } finally {
+    await browser.close();
+  }
+}
+
 export async function buildInterior(outDir = "out"): Promise<{ pdf: string; pages: number }> {
   const pages = await allPages();
   const pdf = await renderPdf(pages, join(outDir, "interno.pdf"));

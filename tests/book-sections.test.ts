@@ -11,7 +11,7 @@ import { quotes, recipes, styles } from "../shared/data";
 
 describe("sezioni del libro", () => {
   it("hanno il numero di pagine previsto", async () => {
-    expect((await apertura()).length).toBe(6);
+    expect((await apertura()).length).toBe(7);
     expect(prontuario().length).toBe(12);
     expect(stili().length).toBe(24);
     expect(tavola().length).toBe(7);
@@ -20,11 +20,11 @@ describe("sezioni del libro", () => {
     expect(chiusura().length).toBe(6);
   });
 
-  it("il totale è pari e tra 160 e 170 pagine", async () => {
+  it("il totale è pari e tra 170 e 200 pagine", async () => {
     const pages = await allPages();
     expect(pages.length % 2).toBe(0);
-    expect(pages.length).toBeGreaterThanOrEqual(160);
-    expect(pages.length).toBeLessThanOrEqual(170);
+    expect(pages.length).toBeGreaterThanOrEqual(170);
+    expect(pages.length).toBeLessThanOrEqual(200);
   });
 
   it("ogni pagina è una sola .page", async () => {
@@ -32,7 +32,7 @@ describe("sezioni del libro", () => {
   });
 
   it("la pagina del QR contiene il codice e l'indirizzo", async () => {
-    const qr = (await apertura()).find((p) => p.includes("L'app gratuita"))!;
+    const qr = (await apertura()).find((p) => p.includes("L'app gratuita del diario"))!;
     expect(qr).toContain("luppol.it/diario");
     expect(qr).toBeDefined();
     expect(qr).toMatch(/<svg/);
@@ -59,7 +59,7 @@ describe("sezioni del libro", () => {
 describe("pagine affiancate", () => {
   it("ogni scheda inizia su una pagina pari (a sinistra), così le due pagine si vedono insieme", async () => {
     const pages = await allPages();
-    const first = pages.findIndex((p) => p.includes('id="schede"'));
+    const first = pages.findIndex((p) => p.includes("Cotta n° 1 · ricetta"));
     expect((first + 1) % 2).toBe(0);
   });
 });

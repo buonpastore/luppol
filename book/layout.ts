@@ -15,6 +15,8 @@ export interface PageOpts {
   /** Senza numero di pagina (frontespizio, colophon). */
   noFolio?: boolean;
   cls?: string;
+  /** Pagina di testo che deve risultare piena (controllata dai test). */
+  full?: boolean;
 }
 
 /** Una pagina fisica del libro. Il numero viene inserito da allPages() al posto di {{FOLIO}}. */
@@ -22,7 +24,7 @@ export function page(content: string, opts: PageOpts = {}): string {
   const foot = opts.noFolio
     ? ""
     : `<footer>${opts.footer ? `<span class="quote">${opts.footer}</span>` : ""}<span class="folio">{{FOLIO}}</span></footer>`;
-  return `<section class="page ${opts.cls ?? ""}"><div class="body">${content}</div>${foot}</section>`;
+  return `<section class="page ${opts.cls ?? ""}${opts.full ? " must-fill prose" : ""}"><div class="body">${content}</div>${foot}</section>`;
 }
 
 /** Riga da compilare a mano: etichetta + linea. */
@@ -103,6 +105,9 @@ table.blank td { height: 0.24in; }
 .cb { display: inline-flex; align-items: center; gap: 3pt; margin-right: 10pt; font-size: 8.5pt; }
 .cb i, .stars i { display: inline-block; width: 8pt; height: 8pt; border: 0.8pt solid #111; }
 .stars i { border-radius: 50%; width: 10pt; height: 10pt; margin-right: 4pt; }
+.prose .body { font-size: 10.5pt; line-height: 1.5; }
+.prose h3 { font-size: 12pt; margin-top: 0.14in; }
+.prose p { margin-bottom: 0.09in; }
 .title-page .body { justify-content: center; align-items: center; text-align: center; }
 `;
 }

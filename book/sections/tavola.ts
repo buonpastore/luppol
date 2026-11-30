@@ -10,13 +10,13 @@ const family = (p: Pairing) => `<div class="half"><h3>${esc(p.family)}</h3><p cl
 
 export function tavola(): string[] {
   const intro = page(`<a id="tavola"></a><div class="kicker">Birra a tavola</div><h2>Le regole dell'abbinamento</h2>
-    <p>Abbinare birra e cibo è più facile che con il vino: la birra ha bollicine, amaro, dolcezza di malto e tostature, e ognuna di queste cose lavora con il piatto.</p>
-    <h3>Intensità con intensità</h3><p>Una birra leggera sparisce accanto a uno stufato; una imperial stout schiaccia un pesce al vapore. Cerca birre e piatti della stessa "forza".</p>
-    <h3>Affinità</h3><p>Il caramello del malto richiama la crosta della carne arrosto, il tostato richiama il cioccolato e il caffè, il luppolo agrumato richiama le erbe e gli agrumi del piatto.</p>
-    <h3>Contrasto</h3><p>L'acidità e la dolcezza si bilanciano: una birra acida con un formaggio grasso, una birra dolce e forte con un formaggio erborinato salato.</p>
-    <h3>Pulizia</h3><p>Le bollicine e l'amaro "puliscono" la bocca dal grasso e dal fritto: ogni boccone sembra il primo. È il segreto della pizza con la birra.</p>
-    <h3>Il piccante</h3><p>Il piccante amplifica l'amaro e l'alcol: con i piatti piccanti meglio birre poco alcoliche. Le IPA lo esaltano, per chi lo ama.</p>
-    <h3>Temperatura di servizio</h3><p>Lager e birre chiare 4–7 °C, ale e ambrate 8–10 °C, scure e forti 10–14 °C. Troppo freddo spegne i profumi.</p>`);
+    <p>Abbinare birra e cibo è più facile di quanto sembri, e spesso più facile che con il vino: la birra ha bollicine, amaro, dolcezza di malto, tostature e a volte acidità, e ognuna di queste cose lavora con il piatto. Non servono regole rigide: bastano cinque principi e un po' di curiosità.</p>
+    <h3>1. Intensità con intensità</h3><p>È la regola più importante. Una birra leggera sparisce accanto a uno stufato di cinghiale; una imperial stout schiaccia un branzino al vapore. Cerca birre e piatti della stessa "forza": una pils con il pesce crudo, una doppelbock con l'arrosto, un barley wine con un formaggio molto stagionato.</p>
+    <h3>2. Affinità: aromi che si richiamano</h3><p>Il caramello del malto richiama la crosta della carne arrosto e la cipolla caramellata; il tostato richiama il cioccolato, il caffè e la brace; il luppolo agrumato richiama le erbe, il limone e lo zenzero; le note di banana e chiodo di garofano di una weizen richiamano i dolci speziati.</p>
+    <h3>3. Contrasto: opposti che si bilanciano</h3><p>L'acidità bilancia il grasso, il dolce bilancia il salato e il piccante. Una birra acida con una burrata o un'anatra, una birra dolce e forte con un gorgonzola o un pecorino molto saporito: due sapori opposti che insieme trovano un equilibrio.</p>
+    <h3>4. Pulizia: bollicine e amaro</h3><p>Le bollicine e l'amaro "puliscono" la bocca dal grasso e dal fritto, così ogni boccone sembra il primo. È il segreto della pizza con la birra e della frittura di pesce con una lager ben fredda.</p>
+    <h3>5. Attenzione al piccante e al dolce</h3><p>Il piccante amplifica l'amaro e l'alcol: con i piatti molto piccanti meglio birre poco alcoliche e poco amare, a meno che non ami l'effetto "fuoco" di una IPA. Con i dolci la birra deve essere almeno dolce quanto il dessert, altrimenti sembrerà acida e amara.</p>
+    <h3>Temperatura di servizio</h3><p>Lager e birre chiare 4–7 °C, ale e ambrate 8–10 °C, scure e forti 10–14 °C. Troppo freddo spegne i profumi: tira fuori la birra dal frigo qualche minuto prima. Annota gli abbinamenti riusciti nelle schede di degustazione: sono i consigli più preziosi da dare agli amici.</p>`, { full: true });
 
   const famOf = new Map<string, string[]>();
   for (const s of styles) famOf.set(s.pairingFamily!, [...(famOf.get(s.pairingFamily!) ?? []), s.name]);

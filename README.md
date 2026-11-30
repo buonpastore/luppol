@@ -1,6 +1,6 @@
 # Luppol: Diario di cotta + app luppol.it
 
-Il libro *Diario di cotta. Il quaderno dell'homebrewer* (Amazon KDP, cartaceo 7×10, bianco e nero, 166 pagine: schede di cotta e di degustazione)
+Il libro *Diario di cotta. Il quaderno dell'homebrewer* (Amazon KDP, cartaceo 7×10, bianco e nero, schede di cotta e di degustazione)
 e l'app gratuita che lo accompagna (luppol.it) nascono dagli **stessi dati**.
 Si corregge un valore in un punto solo e cambiano entrambi.
 
@@ -78,7 +78,7 @@ Il build **si ferma** se un testo esce dalla pagina e ti dice quale pagina. In q
 - [ ] **Le 10 ricette** (`data/recipes.json`, fonti in `docs/research/ricette-fonti.md`): dosi, temperature, lieviti. Meglio brassarne 2–3 prima dell'uscita.
 - [ ] **Il prontuario** (`book/sections/prontuario.ts`): formule, tabelle, pH, sali.
 - [ ] **Le 40 frasi** in fondo alle schede: sono le prime 40 di `data/quotes.json`. Controllare in particolare la n° 6 (crescita del luppolo "fino a 30 cm al giorno": le fonti danno cifre diverse) e la n° 37 ("Il banana" → "Il sentore di banana").
-- [ ] **Scrivere "I miei consigli"** (`book/sections/chiusura.ts`, cerca `TESTO DI STEFANO`) e togliere la scritta BOZZA.
+- [ ] **Rileggere "I miei consigli"** (`book/sections/chiusura.ts`): due pagine scritte da Claude, da personalizzare con la tua esperienza.
 - [ ] Sfogliare tutto `out/interno.pdf`.
 
 ### Pubblicare su Amazon KDP (kdp.amazon.com)
