@@ -87,7 +87,7 @@ table.blank td { height: 0.24in; }
 .stats div { flex: 1; padding: 2pt 4pt; border-right: 0.6pt solid #888; font-size: 8pt; }
 .stats div:last-child { border-right: 0; }
 .stats b { display: block; font-size: 6.5pt; letter-spacing: 0.06em; text-transform: uppercase; color: #555; }
-.scale { letter-spacing: 3pt; font-size: 9pt; }
+.scale { letter-spacing: 1pt; font-size: 9pt; white-space: nowrap; }
 .center { text-align: center; }
 .title-page { justify-content: center; align-items: center; text-align: center; }
 `;

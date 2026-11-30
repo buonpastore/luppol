@@ -2,7 +2,7 @@ import { fmtIt } from "../../shared/formulas";
 import { calcRecipe } from "../../shared/recipeCalc";
 import { recipes, styles } from "../../shared/data";
 import type { Recipe } from "../../shared/types";
-import { esc, page } from "../layout";
+import { esc, lines, page } from "../layout";
 
 const f = fmtIt;
 
@@ -23,7 +23,8 @@ function recipePage(r: Recipe, i: number) {
       <h3>Luppoli</h3><table><tbody>${r.hops.map((h) => `<tr><td>${esc(h.name)} <span class="muted small">α ${f(h.alpha, 1)}%</span></td><td class="n">${h.g} g</td><td>${h.use === "bollitura" ? `${h.min} min` : h.use}</td></tr>`).join("")}</tbody></table>
       <h3>Lievito e fermentazione</h3><p>${esc(r.yeast.name)}, a ${r.fermTempC} °C. Bollitura ${r.boilMin} minuti. Carbonazione ${f(r.co2Vol, 1)} volumi.</p>
     </div></div>
-    <div class="box small" style="margin-top:0.08in"><b>Note.</b> ${esc(r.notes)}</div>`);
+    <div class="box small" style="margin-top:0.08in"><b>Note.</b> ${esc(r.notes)}</div>
+    <div class="kicker" style="margin-top:0.1in">Le mie note su questa ricetta</div>${lines(8)}`);
 }
 
 export function ricette(): string[] {

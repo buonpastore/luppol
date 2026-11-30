@@ -1,7 +1,7 @@
 import { fmtIt } from "../../shared/formulas";
 import { styles } from "../../shared/data";
 import type { Range, StyleEntry } from "../../shared/types";
-import { esc, page } from "../layout";
+import { esc, lines, page } from "../layout";
 
 const r = (x: Range | undefined, d: number) => (x ? `${fmtIt(x[0], d)}–${fmtIt(x[1], d)}` : "—");
 
@@ -12,7 +12,8 @@ function styleBlock(s: StyleEntry): string {
       <div><b>IBU</b>${r(s.ibu, 0)}</div><div><b>EBC</b>${r(s.ebc, 0)}</div><div><b>CO<sub>2</sub> vol</b>${r(s.co2, 1)}</div>
     </div>
     <p><b>Aspetto.</b> ${esc(s.look)} <b>Aroma.</b> ${esc(s.aroma)} <b>Gusto.</b> ${esc(s.taste)}</p>
-    ${s.story ? `<p class="small">${esc(s.story)}</p>` : ""}</div>`;
+    ${s.story ? `<p class="small">${esc(s.story)}</p>` : ""}
+    <div class="kicker" style="margin-top:0.1in">Note e assaggi</div>${lines(5)}</div>`;
 }
 
 export function stili(): string[] {

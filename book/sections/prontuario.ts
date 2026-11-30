@@ -37,7 +37,7 @@ function priming() {
     ${tbl(["Volumi di " + CO2, ...sugars.map((s) => SUGAR_LABEL[s] + " (g)")], rows, [false, true, true, true, true])}
     <h3 style="margin-top:0.15in">Come si calcola</h3>
     <p>Grammi = (volumi voluti − ${CO2} residua) × fattore × litri.</p>
-    <p>La ${CO2} residua dipende dalla temperatura <b>più alta</b> raggiunta in fermentazione: a 16 °C è circa 1,0 volumi, a 20 °C circa 0,86, a 24 °C circa 0,74.</p>
+    <p>La ${CO2} residua dipende dalla temperatura <b>più alta</b> raggiunta in fermentazione: a 16 °C è circa 1,0 volumi, a 20 °C circa 0,86, a 24 °C circa 0,77.</p>
     <p>Fattori in grammi per litro per volume: zucchero bianco ${f(PRIMING_FACTORS.saccarosio, 2)}, destrosio ${f(PRIMING_FACTORS.destrosio, 2)}, miele ${f(PRIMING_FACTORS.miele, 2)}, estratto secco ${f(PRIMING_FACTORS.dme, 2)}.</p>
     <p class="muted small">Sciogli lo zucchero in poca acqua bollita, lascia raffreddare e mescolalo delicatamente alla birra nel secchio di imbottigliamento. Oltre 3 volumi usa bottiglie robuste.</p>`);
 }

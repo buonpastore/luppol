@@ -16,13 +16,14 @@ function left(n: number) {
     <h3>Mash</h3>${row(field("1ª sosta °C × min"), field("2ª sosta °C × min"))}${row(field("3ª sosta °C × min"), field("Mash out °C × min"))}
     <h3>Bollitura e raffreddamento</h3>
     ${row(field("Densità pre-boil"), field("Litri pre-boil"), field("Minuti"))}
-    ${row(field("OG misurata"), field("Litri in fermentatore"), field("Inoculo a °C"), field("Efficienza %"))}`);
+    ${row(field("OG misurata"), field("Litri in fermentatore"), field("Inoculo a °C"), field("Efficienza %"))}
+    <h3>Note della giornata</h3>${lines(3)}`);
 }
 
 function right(n: number) {
   const q = quotes[(n - 1) % quotes.length];
   return page(`<div class="kicker">Cotta n° ${n} · fermentazione, bottiglia e assaggio</div>
-    <h3>Diario di fermentazione</h3>${blankTable(["Data", "°C", "Densità", "Note"], 6, ["0.8in", "0.5in", "0.75in", ""])}
+    <h3>Diario di fermentazione</h3>${blankTable(["Data", "°C", "Densità", "Note"], 8, ["0.8in", "0.5in", "0.75in", ""])}
     ${row(field("FG"), field("Attenuazione %"), field("Alcol %"), field("Dry hop / aggiunte"))}
     <h3>Imbottigliamento</h3>
     ${row(field("Data"), field("Litri"), field("Metodo (priming, fusto…)", "2.3in"))}
@@ -30,9 +31,9 @@ function right(n: number) {
     <h3>Assaggio</h3>
     ${row(field("Data"), field("Temperatura di servizio"))}
     <table><tbody>${["Aspetto", "Aroma", "Gusto", "Corpo e bocca"].map((k) =>
-      `<tr><th style="width:1.1in">${k}</th><td class="scale" style="width:1.1in">1 · 2 · 3 · 4 · 5</td><td></td></tr>`).join("")}</tbody></table>
+      `<tr><th style="width:1.1in">${k}</th><td class="scale" style="width:1.3in">1 · 2 · 3 · 4 · 5</td><td></td></tr>`).join("")}</tbody></table>
     ${row(field("Voto finale /10", "1.6in"), field("La rifarei? Sì / No / Con modifiche"))}
-    <h3>Cosa cambierei la prossima volta</h3>${lines(4)}`, { footer: esc(q.text) });
+    <h3>Cosa cambierei la prossima volta</h3>${lines(5)}`, { footer: esc(q.text) });
 }
 
 export function schede(): string[] {
