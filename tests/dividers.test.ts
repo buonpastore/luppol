@@ -19,4 +19,11 @@ describe("pagine di apertura delle sezioni", () => {
     const divider = pages.findIndex((p) => p.includes('data-section="prontuario"'));
     expect(toc).toContain(`Il prontuario</td><td class="n">${divider + 1}<`);
   });
+
+  it("le pagine di apertura usano il luppolo ad acquerello e i titoli a mano", async () => {
+    const pages = await allPages();
+    const d = pages.find((p) => p.includes('data-section="prontuario"'))!;
+    expect(d).toMatch(/<img[^>]+luppolo-bn\.png/);
+    expect(d).toContain('class="hand"');
+  });
 });

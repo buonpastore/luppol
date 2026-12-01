@@ -15,6 +15,16 @@ Si corregge un valore in un punto solo e cambiano entrambi.
 | `docs/` | Progetto, piano di lavoro, fonti delle ricette |
 | `scripts/` | Estrazione dati da BrewPastore, anteprime, postbuild dell'app |
 
+## Grafica (stile acquerello)
+
+Le immagini stanno in `assets/grafica/`. L'illustrazione attuale (`copertina-diario-provvisoria.webp`, 1086×1448 px) è **provvisoria**: per la stampa serve la versione ad alta risoluzione. Quando arriva:
+
+```bash
+python3 -I scripts/ritaglia-luppolo.py assets/grafica/NUOVO-FILE assets/grafica copertina-diario X0 Y0 X1 Y1
+```
+
+Ritaglia titolo e luppolo togliendo lo sfondo carta: le coordinate sono il rettangolo dentro la cornice disegnata. Poi rifai lo stesso per il solo luppolo (`luppolo`), lancia `python3 -I scripts/immagini-app.py` per le immagini dell'app e `npm run book` per il libro.
+
 ## Comandi
 
 Una volta sola, dopo aver scaricato il progetto:
@@ -87,7 +97,7 @@ Il build **si ferma** se un testo esce dalla pagina e ti dice quale pagina. In q
 - [ ] Facoltativo: nel sottotitolo KDP puoi scrivere *Il quaderno dell'homebrewer: 30 schede di cotta, prontuario e ricette*, che aiuta nelle ricerche (in copertina resta il sottotitolo breve).
 - [ ] **Categorie** (KDP ne propone una lista: scegli le più vicine), per esempio *Cooking / Beverages / Beer* e una categoria hobby/fai da te.
 - [ ] **ISBN** gratuito di KDP.
-- [ ] Stampa: **bianco e nero, carta bianca, 7 × 10 in (17,78 × 25,4 cm), senza abbondanza**; copertina **opaca**.
+- [ ] Stampa: **bianco e nero, carta crema, 7 × 10 in (17,78 × 25,4 cm), senza abbondanza**; copertina **opaca**.
 - [ ] Caricare `out/interno.pdf` come manoscritto e `out/copertina.pdf` come copertina, poi controllare l'anteprima di KDP.
 - [ ] Alla domanda sui contenuti generati con AI rispondere **sì**: testi e ricette sono stati scritti con l'aiuto dell'AI.
 - [ ] **Prezzo: 9,99 €.** Con 108 pagine (sotto le 110) la stampa costa la sola quota fissa di 2,48 €: a te restano circa 3,28 € a copia su Amazon.it. Il libro deve restare **sotto le 110 pagine**: il test `tests/book-sections.test.ts` lo controlla.

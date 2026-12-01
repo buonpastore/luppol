@@ -27,7 +27,9 @@ describe("copertina", () => {
   });
 
   it("usa il luppolo stilizzato in copertina", async () => {
-    expect(await coverHtml(146)).toContain('aria-label="Cono di luppolo"');
+    const html = await coverHtml(108);
+    expect(html).toMatch(/<img[^>]+copertina-diario[^>]+alt="Diario di cotta"/);
+    expect(html).not.toContain("#1d3527"); // niente più verde scuro: carta crema come l'illustrazione
   });
 
   it("descrive il nuovo contenuto senza le degustazioni", async () => {

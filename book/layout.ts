@@ -49,8 +49,16 @@ const fontDir = (pkg: string) => join(dirname(req.resolve(`${pkg}/package.json`)
 const font = (family: string, pkg: string, file: string, weight: number, style = "normal") =>
   `@font-face{font-family:"${family}";src:url("${pathToFileURL(join(fontDir(pkg), file)).href}") format("woff2");font-weight:${weight};font-style:${style};}`;
 
+/** Immagine della cartella assets/grafica, come indirizzo file:// per Chromium. */
+export const asset = (name: string) => pathToFileURL(join(process.cwd(), "assets", "grafica", name)).href;
+
+/** Pennellata grigia sotto i titoli (richiama la pennellata gialla della copertina). */
+const BRUSH = `data:image/svg+xml;utf8,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 10" preserveAspectRatio="none"><path d="M2 7 C 60 3, 160 2, 298 3 L 297 6 C 180 6, 80 8, 4 9 Z" fill="#9a9a9a"/></svg>')}`;
+
 export function printCss(): string {
   return `
+${font("Hand", "@fontsource/caveat", "caveat-latin-600-normal.woff2", 600)}
+${font("Hand", "@fontsource/caveat", "caveat-latin-700-normal.woff2", 700)}
 ${font("Serif", "@fontsource/source-serif-4", "source-serif-4-latin-600-normal.woff2", 600)}
 ${font("Serif", "@fontsource/source-serif-4", "source-serif-4-latin-700-normal.woff2", 700)}
 ${font("Sans", "@fontsource/source-sans-3", "source-sans-3-latin-400-normal.woff2", 400)}
@@ -71,7 +79,9 @@ footer .folio { font-weight: 600; margin-left: auto; }
 .page:nth-child(even) footer { flex-direction: row-reverse; }
 .page:nth-child(even) footer .folio { margin-left: 0; margin-right: auto; }
 h1, h2, h3 { font-family: "Serif", serif; font-weight: 700; margin: 0 0 0.08in; line-height: 1.15; }
-h1 { font-size: 22pt; } h2 { font-size: 15pt; border-bottom: 1.2pt solid #111; padding-bottom: 3pt; margin-bottom: 0.12in; }
+h1 { font-size: 22pt; } h2 { font-family: "Hand", cursive; font-weight: 700; font-size: 21pt; line-height: 1.05; border-bottom: 0; padding-bottom: 6pt; margin-bottom: 0.12in; background: url("${BRUSH}") left bottom / 2.4in 6pt no-repeat; }
+.hand { font-family: "Hand", cursive; font-weight: 700; }
+.frame { position: absolute; inset: 0.32in; border: 1.1pt solid #333; border-radius: 0.22in; pointer-events: none; }
 h3 { font-size: 11.5pt; margin-top: 0.06in; }
 p { margin: 0 0 0.07in; }
 .kicker { font-size: 7.5pt; letter-spacing: 0.12em; text-transform: uppercase; color: #555; font-weight: 600; }
@@ -87,7 +97,7 @@ table.blank td { height: 0.24in; }
 .field em { font-style: normal; font-size: 7.5pt; font-weight: 600; color: #333; white-space: nowrap; }
 .field i { flex: 1; border-bottom: 0.6pt solid #777; height: 0.2in; }
 .lines div { border-bottom: 0.6pt solid #999; height: 0.25in; }
-.box { border: 0.8pt solid #111; padding: 6pt 8pt; margin: 0 0 0.1in; }
+.box { border: 0.8pt solid #111; border-radius: 7pt; padding: 6pt 8pt; margin: 0 0 0.1in; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.15in; }
 .half { flex: 1; min-height: 0; overflow: hidden; }
 .quarter { flex: 1; min-height: 0; overflow: hidden; }

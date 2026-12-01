@@ -19,7 +19,7 @@ describe("build dell'app", () => {
   });
 
   it("usa il luppolo del libro come icona del sito", () => {
-    expect(readFileSync("dist/favicon.svg", "utf8")).toContain('aria-label="Cono di luppolo"');
-    expect(readFileSync("dist/index.html", "utf8")).toMatch(/rel="icon"[^>]*favicon\.svg/);
+    expect(existsSync("dist/favicon.png")).toBe(true);
+    expect(readFileSync("dist/index.html", "utf8")).toMatch(/rel="icon"[^>]*favicon\.png/);
   });
 });

@@ -59,8 +59,8 @@ describe("app luppol.it", () => {
   it("mostra il luppolo del libro nell'intestazione e nella pagina di benvenuto", async () => {
     const p = await browser.newPage();
     await p.goto(`${URL}/diario`);
-    await expect(p.locator("header").getByRole("img", { name: "Cono di luppolo" }).count()).resolves.toBe(1);
-    await expect(p.locator("main").getByRole("img", { name: "Cono di luppolo" }).count()).resolves.toBe(1);
+    await expect(p.locator("header").getByRole("img", { name: "Luppolo" }).count()).resolves.toBe(1);
+    await expect(p.locator("main").getByRole("img", { name: "Luppolo" }).count()).resolves.toBe(1);
   });
 
   it("ogni sezione spiega a cosa serve", async () => {

@@ -1,15 +1,16 @@
 import QRCode from "qrcode";
-import { BRAND, QR_URL, SUBTITLE, TITLE, page } from "../layout";
-import { hopSvg } from "../../shared/hop";
+import { BRAND, QR_URL, SUBTITLE, TITLE, asset, page } from "../layout";
 
 export async function apertura(): Promise<string[]> {
   const svg = await QRCode.toString(QR_URL, { type: "svg", margin: 0, errorCorrectionLevel: "M", color: { dark: "#000000", light: "#ffffff" } });
   const year = new Date().getFullYear();
   return [
-    page(`<div style="margin-bottom:0.25in">${hopSvg(1.3, "#111", "#fff")}</div><div class="kicker">${BRAND}</div><h1 style="font-size:34pt;margin-top:0.2in">${TITLE}</h1>
-      <p style="font-size:13pt">${SUBTITLE}</p>
-      <div style="margin-top:0.8in;width:2.6in;border-top:1pt solid #111;padding-top:8pt" class="small">Questo diario appartiene a</div>
-      <div style="width:2.6in;border-bottom:0.6pt solid #777;height:0.35in"></div>`, { noFolio: true, cls: "title-page" }),
+    page(`<div class="frame"></div><h1 class="hand" style="font-size:54pt;line-height:0.95;margin:0">${TITLE}</h1>
+      <p class="hand" style="font-size:20pt;margin:0.1in 0 0.15in">${SUBTITLE}</p>
+      <img src="${asset("luppolo-bn.png")}" alt="Luppolo" style="width:3in">
+      <div class="kicker" style="margin-top:0.25in">${BRAND}</div>
+      <div style="margin-top:0.45in;width:2.8in;border-top:1pt solid #111;padding-top:6pt" class="hand"><span style="font-size:15pt">Questo diario appartiene a</span></div>
+      <div style="width:2.8in;border-bottom:0.6pt solid #777;height:0.35in"></div>`, { noFolio: true, cls: "title-page" }),
 
     page(`<div style="margin-top:auto" class="small">
       <p><b>${TITLE}</b> — ${SUBTITLE}</p>

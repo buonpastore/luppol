@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { Hop } from "../components/Hop";
 
 export function Diario() {
   return (
     <section>
-      <Hop size={110} ink="var(--ink-hop)" gap="var(--cream)" className="hero-hop" />
+      <img className="hero-hop" src={`${import.meta.env.BASE_URL}luppolo.png`} alt="Luppolo" width={220} height={215} />
       <p className="kicker">L'app del libro</p>
       <h1>Diario di cotta</h1>
       <p className="lead">Benvenuto! Questa è l'app gratuita che accompagna il quaderno <em>Diario di cotta</em> di Luppol: niente registrazione, solo gli strumenti che servono durante la cotta.</p>

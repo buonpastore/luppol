@@ -4,8 +4,7 @@ import { stili } from "./stili";
 import { schede } from "./schede";
 import { ricette } from "./ricette";
 import { chiusura } from "./chiusura";
-import { lines, page } from "../layout";
-import { hopSvg } from "../../shared/hop";
+import { asset, lines, page } from "../layout";
 
 export interface Section { key: string; title: string; text: string; pages: () => string[] }
 
@@ -24,9 +23,9 @@ export const SECTIONS: Section[] = [
 ];
 
 function divider(s: Section, n: number) {
-  return page(`<div data-section="${s.key}"></div>${hopSvg(0.9, "#111", "#fff")}
+  return page(`<div data-section="${s.key}"></div><div class="frame"></div><img src="${asset("luppolo-bn.png")}" alt="Luppolo" style="width:1.7in">
     <div class="kicker" style="margin-top:0.3in">Parte ${n}</div>
-    <h1 style="font-size:30pt;margin:0.1in 0 0.2in">${s.title}</h1>
+    <h1 class="hand" style="font-size:44pt;margin:0.05in 0 0.2in">${s.title}</h1>
     <p style="max-width:4.2in;font-size:11pt;line-height:1.5">${s.text}</p>`, { cls: "divider title-page", noFolio: true });
 }
 

@@ -72,6 +72,13 @@ describe("pagine affiancate", () => {
 
 describe("frontespizio", () => {
   it("ha il luppolo stilizzato", async () => {
-    expect((await apertura())[0]).toContain('aria-label="Cono di luppolo"');
+    expect((await apertura())[0]).toMatch(/<img[^>]+luppolo-bn\.png[^>]+alt="Luppolo"/);
+  });
+});
+
+describe("stile", () => {
+  it("incorpora il carattere scritto a mano per i titoli", async () => {
+    const { printCss } = await import("../book/layout");
+    expect(printCss()).toMatch(/font-family:"Hand"/);
   });
 });
